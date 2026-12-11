@@ -1,6 +1,7 @@
 # DCASE 2026 Task 1: two architecture modifications to the CP-JKU baseline, plus a study of editing and distilling the trained classifier
 
 CS-GY 6933 Machine Listening, final project.
+
 **Team members:** Fnu Karuna Venkatesh, Yunhao Dong and Shaahid Ahmed Nadeem.
 
 This repository holds the code, run logs and result tables. It is not the report; the report and slides are separate Brightspace submissions.
