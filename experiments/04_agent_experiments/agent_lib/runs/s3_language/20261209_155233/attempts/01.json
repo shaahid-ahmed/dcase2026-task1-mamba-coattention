@@ -1,0 +1,28 @@
+{
+  "class_texts": [
+    "solo percussion music",
+    "solo instrument music",
+    "multiple instrument music",
+    "percussion instrument sample",
+    "string instrument sample",
+    "wind instrument sample",
+    "piano or keyboard instrument sample",
+    "synth or electronic instrument sample",
+    "solo speech",
+    "conversation or crowd speech",
+    "processed or synthetic speech",
+    "object or house appliance sound",
+    "vehicle sound",
+    "mechanism, engine or machine sound",
+    "human sounds and actions",
+    "animal sound",
+    "natural elements and explosions",
+    "experimental sound effect",
+    "electronic or designed sound effect",
+    "nature soundscape",
+    "indoor soundscape",
+    "urban soundscape",
+    "synthetic or artificial soundscape"
+  ],
+  "use_meta": true
+}

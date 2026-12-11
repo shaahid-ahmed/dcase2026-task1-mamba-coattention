@@ -1,0 +1,18 @@
+fold 0 audio shrink s=0.25 TEST +0.32 | closed-form +0.46 | CF vs shrink McN {'gain_b': 13, 'loss_c': 10, 'p': 0.6776394844055176}
+fold 0 text  shrink s=0.0 TEST +0.00 | closed-form +0.50 | CF vs shrink McN {'gain_b': 33, 'loss_c': 22, 'p': 0.1770013647703581}
+fold 0 both  shrink s=0.25 TEST -0.23 | closed-form +0.05 | CF vs shrink McN {'gain_b': 18, 'loss_c': 12, 'p': 0.36159460805356514}
+fold 1 audio shrink s=0.0 TEST +0.00 | closed-form +0.18 | CF vs shrink McN {'gain_b': 7, 'loss_c': 3, 'p': 0.34375}
+fold 1 text  shrink s=0.0 TEST +0.00 | closed-form -0.05 | CF vs shrink McN {'gain_b': 1, 'loss_c': 2, 'p': 1.0}
+fold 1 both  shrink s=0.0 TEST +0.00 | closed-form +0.09 | CF vs shrink McN {'gain_b': 76, 'loss_c': 74, 'p': 0.9349614855143192}
+fold 2 audio shrink s=0.0 TEST +0.00 | closed-form +0.55 | CF vs shrink McN {'gain_b': 43, 'loss_c': 31, 'p': 0.20067820312938567}
+fold 2 text  shrink s=0.0 TEST +0.00 | closed-form +0.05 | CF vs shrink McN {'gain_b': 23, 'loss_c': 22, 'p': 1.0}
+fold 2 both  shrink s=0.125 TEST +0.00 | closed-form +0.55 | CF vs shrink McN {'gain_b': 29, 'loss_c': 17, 'p': 0.10380535550410741}
+fold 3 audio shrink s=0.0625 TEST +0.27 | closed-form +0.68 | CF vs shrink McN {'gain_b': 22, 'loss_c': 13, 'p': 0.175465248990804}
+fold 3 text  shrink s=0.0 TEST +0.00 | closed-form +0.32 | CF vs shrink McN {'gain_b': 17, 'loss_c': 10, 'p': 0.24778856337070465}
+fold 3 both  shrink s=0.25 TEST +0.23 | closed-form +0.64 | CF vs shrink McN {'gain_b': 37, 'loss_c': 28, 'p': 0.3210841356849955}
+fold 4 audio shrink s=0.0625 TEST +0.09 | closed-form +0.46 | CF vs shrink McN {'gain_b': 11, 'loss_c': 3, 'p': 0.057373046875}
+fold 4 text  shrink s=0.0 TEST +0.00 | closed-form +0.73 | CF vs shrink McN {'gain_b': 28, 'loss_c': 12, 'p': 0.01658900337497471}
+fold 4 both  shrink s=0.25 TEST +0.59 | closed-form +0.59 | CF vs shrink McN {'gain_b': 13, 'loss_c': 13, 'p': 1.0}
+POOLED audio: shrink +0.14 (vs base {'gain_b': 39, 'loss_c': 24, 'p': 0.07692583360960925}) | CF minus shrink +0.33 McN {'gain_b': 96, 'loss_c': 60, 'p': 0.0049129646209700485}
+POOLED text: shrink +0.00 (vs base {'gain_b': 0, 'loss_c': 0, 'p': 1.0}) | CF minus shrink +0.31 McN {'gain_b': 102, 'loss_c': 68, 'p': 0.01115584272602236}
+POOLED both: shrink +0.12 (vs base {'gain_b': 74, 'loss_c': 61, 'p': 0.30168250274562936}) | CF minus shrink +0.26 McN {'gain_b': 173, 'loss_c': 144, 'p': 0.11566187704376228}

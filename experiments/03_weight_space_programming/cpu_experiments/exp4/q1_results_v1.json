@@ -1,0 +1,1944 @@
+{
+ "splits": {
+  "base/both/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "base/audio/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/both/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/audio/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "xswap/both/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/both/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/audio/fold0": {
+   "md5": "f5c24a27f48ab7c179bfcb7020031246",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "balmed/both/fold0": {
+   "md5": "8ed8b189579b0959521dd38d66fbb726",
+   "rows": 11769,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 813
+  },
+  "balmed/audio/fold0": {
+   "md5": "8ed8b189579b0959521dd38d66fbb726",
+   "rows": 11769,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 813
+  },
+  "base/both/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "base/audio/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/both/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/audio/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "xswap/both/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/both/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/audio/fold1": {
+   "md5": "94486ce8e071906a16b49cccb5e3a1ff",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "balmed/both/fold1": {
+   "md5": "dba19f81da205636532c42c56c3716d7",
+   "rows": 11770,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 814
+  },
+  "balmed/audio/fold1": {
+   "md5": "dba19f81da205636532c42c56c3716d7",
+   "rows": 11770,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 814
+  },
+  "base/both/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "base/audio/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/both/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/audio/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "xswap/both/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/both/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/audio/fold2": {
+   "md5": "9bff6cc6b94d8cdd1145a12b84c9f381",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "balmed/both/fold2": {
+   "md5": "fc62b950ddd37a809842c7676bbcb268",
+   "rows": 11770,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 814
+  },
+  "balmed/audio/fold2": {
+   "md5": "fc62b950ddd37a809842c7676bbcb268",
+   "rows": 11770,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 814
+  },
+  "base/both/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "base/audio/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/both/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/audio/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "xswap/both/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/both/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/audio/fold3": {
+   "md5": "55c629df90a6fbf947ebe370c7bb0987",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "balmed/both/fold3": {
+   "md5": "d4f1d51a07df6b6f05ba813fb63aa538",
+   "rows": 11781,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 825
+  },
+  "balmed/audio/fold3": {
+   "md5": "d4f1d51a07df6b6f05ba813fb63aa538",
+   "rows": 11781,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 825
+  },
+  "base/both/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "base/audio/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/both/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix03/audio/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "xswap/both/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/both/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "mix02h07/audio/fold4": {
+   "md5": "243f312340e6f26936f5aa29d7b65a17",
+   "rows": 10956,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 0
+  },
+  "balmed/both/fold4": {
+   "md5": "7736230127481e2f4a797671602a17ec",
+   "rows": 11770,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 814
+  },
+  "balmed/audio/fold4": {
+   "md5": "7736230127481e2f4a797671602a17ec",
+   "rows": 11770,
+   "same_test": true,
+   "same_val": true,
+   "same_train_bsd10k": true,
+   "extra_nonBSD10k_train_rows": 814
+  }
+ },
+ "fold_test_partition": {
+  "pairwise_disjoint": true,
+  "union": 10956,
+  "n": 10956,
+  "fold0_test_in_other_folds_trainval": 8768,
+  "fold1_test_in_other_folds_trainval": 8764,
+  "fold2_test_in_other_folds_trainval": 8764,
+  "fold3_test_in_other_folds_trainval": 8764,
+  "fold4_test_in_other_folds_trainval": 8764
+ },
+ "vs_init": {
+  "base/fold0": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.5128565621131279,
+    "rel_l2": 1.1321798428007965
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.00010462501777098078,
+    "rel_l2": 1.4844882658650917
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.837369499880803,
+    "rel_l2": 0.5745014316476762
+   },
+   "all_params_rel_dist_from_init": 0.5950819253921509
+  },
+  "mix03/fold0": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.5624291836493952,
+    "rel_l2": 1.0574527733730812
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.002238435876978949,
+    "rel_l2": 1.466975904894216
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.8703621510219558,
+    "rel_l2": 0.5104553256641362
+   },
+   "all_params_rel_dist_from_init": 0.5177521109580994
+  },
+  "xswap/fold0": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.5512355683237927,
+    "rel_l2": 1.0761182936844327
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.0010508437426382264,
+    "rel_l2": 1.473247334781433
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.8652388988633449,
+    "rel_l2": 0.5230573443629148
+   },
+   "all_params_rel_dist_from_init": 0.5399134159088135
+  },
+  "mix02h07/fold0": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.6730547715778719,
+    "rel_l2": 0.884641346113544
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0019520740090932334,
+    "rel_l2": 1.4399977123761736
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.9297185480083499,
+    "rel_l2": 0.37676964098692445
+   },
+   "all_params_rel_dist_from_init": 0.3834875226020813
+  },
+  "balmed/fold0": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.5068638540225389,
+    "rel_l2": 1.1432056117305418
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.0021224976515273795,
+    "rel_l2": 1.4890343185337913
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.830052246943128,
+    "rel_l2": 0.5893503932987513
+   },
+   "all_params_rel_dist_from_init": 0.615940272808075
+  },
+  "base/fold1": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.003533528022442336,
+    "rel_l2": 1.4691625210360282
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.004434949688946664,
+    "rel_l2": 1.4688061544457522
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6212633416158504,
+    "rel_l2": 0.8723272753833364
+   },
+   "all_params_rel_dist_from_init": 0.9016488194465637
+  },
+  "mix03/fold1": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0008086831596951,
+    "rel_l2": 1.4744713669419476
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0032648172547036225,
+    "rel_l2": 1.4731598897710223
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6100755739649727,
+    "rel_l2": 0.8837387537737666
+   },
+   "all_params_rel_dist_from_init": 0.8984262347221375
+  },
+  "xswap/fold1": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.0008406088701907948,
+    "rel_l2": 1.4694449412265376
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0034181591261083933,
+    "rel_l2": 1.466975972913832
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6234609806454933,
+    "rel_l2": 0.8694881912765274
+   },
+   "all_params_rel_dist_from_init": 0.8967558741569519
+  },
+  "mix02h07/fold1": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0021053277050350917,
+    "rel_l2": 1.461343066061245
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.002529024435662881,
+    "rel_l2": 1.4612670879485792
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6379582075427743,
+    "rel_l2": 0.8519267605732325
+   },
+   "all_params_rel_dist_from_init": 0.871764063835144
+  },
+  "balmed/fold1": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0018324030344938804,
+    "rel_l2": 1.4778785552771831
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.00014651865190888313,
+    "rel_l2": 1.4793098477154039
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6072657213167688,
+    "rel_l2": 0.8893474413385491
+   },
+   "all_params_rel_dist_from_init": 0.926798939704895
+  },
+  "base/fold2": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.000990655046140385,
+    "rel_l2": 1.4854845767840497
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.0021607963651826653,
+    "rel_l2": 1.4864158308202764
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.5978488600284672,
+    "rel_l2": 0.8993076225440342
+   },
+   "all_params_rel_dist_from_init": 0.93370521068573
+  },
+  "mix03/fold2": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.000671828408171959,
+    "rel_l2": 1.4696715671164355
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.0011629867558819293,
+    "rel_l2": 1.4701846817375197
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6173971048958679,
+    "rel_l2": 0.8753303766923103
+   },
+   "all_params_rel_dist_from_init": 0.8884404301643372
+  },
+  "xswap/fold2": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0032697180864656745,
+    "rel_l2": 1.4802290979527368
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.00021008214048439557,
+    "rel_l2": 1.4825656854979874
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.604569293216068,
+    "rel_l2": 0.8911046394870025
+   },
+   "all_params_rel_dist_from_init": 0.9201580286026001
+  },
+  "mix02h07/fold2": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0012080630646120311,
+    "rel_l2": 1.4581489893781763
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.003075735181726414,
+    "rel_l2": 1.4571382150918344
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6449406716156977,
+    "rel_l2": 0.8438015938017807
+   },
+   "all_params_rel_dist_from_init": 0.8638557195663452
+  },
+  "balmed/fold2": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.00042447391848376227,
+    "rel_l2": 1.4863461517431382
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0024092678384170837,
+    "rel_l2": 1.485375032506828
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6008484635509961,
+    "rel_l2": 0.8967661833068826
+   },
+   "all_params_rel_dist_from_init": 0.9362636804580688
+  },
+  "base/fold3": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.0002405844396258944,
+    "rel_l2": 1.4704013568773375
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0011030827189871942,
+    "rel_l2": 1.4697660038648066
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6184071681680523,
+    "rel_l2": 0.8754234379958282
+   },
+   "all_params_rel_dist_from_init": 0.9038298726081848
+  },
+  "mix03/fold3": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0011697413988704466,
+    "rel_l2": 1.463693666747528
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0008634645306997402,
+    "rel_l2": 1.4640860537630707
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.629753539495952,
+    "rel_l2": 0.8611541502011478
+   },
+   "all_params_rel_dist_from_init": 0.8756768107414246
+  },
+  "xswap/fold3": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.002040102753424038,
+    "rel_l2": 1.4920734029558795
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0017310894284437623,
+    "rel_l2": 1.4924901983047563
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.5816847966469132,
+    "rel_l2": 0.9172599964037529
+   },
+   "all_params_rel_dist_from_init": 0.9539677500724792
+  },
+  "mix02h07/fold3": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 6.481550449399276e-05,
+    "rel_l2": 1.460589945563099
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.0023676466399822436,
+    "rel_l2": 1.462335736905425
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6429147213524121,
+    "rel_l2": 0.8462360465600236
+   },
+   "all_params_rel_dist_from_init": 0.8667445182800293
+  },
+  "balmed/fold3": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.0004676624881928879,
+    "rel_l2": 1.4891824432311458
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0015867791624090267,
+    "rel_l2": 1.4881795327799339
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.5889847437995048,
+    "rel_l2": 0.9102024873606325
+   },
+   "all_params_rel_dist_from_init": 0.951697587966919
+  },
+  "base/fold4": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0015324030842838174,
+    "rel_l2": 1.4755434108822505
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.000549302067891912,
+    "rel_l2": 1.477037950814114
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.613102946326747,
+    "rel_l2": 0.8816629803891515
+   },
+   "all_params_rel_dist_from_init": 0.9113940596580505
+  },
+  "mix03/fold4": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0006561586781984057,
+    "rel_l2": 1.467358862785269
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.0001582751881496566,
+    "rel_l2": 1.4680726290999788
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6248382353684312,
+    "rel_l2": 0.8668448114612537
+   },
+   "all_params_rel_dist_from_init": 0.879976749420166
+  },
+  "xswap/fold4": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.0025723661440752465,
+    "rel_l2": 1.4732598910662524
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.0012620318003865858,
+    "rel_l2": 1.4710789689003043
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6175894782485357,
+    "rel_l2": 0.876261267227849
+   },
+   "all_params_rel_dist_from_init": 0.9033051133155823
+  },
+  "mix02h07/fold4": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": 0.0016289960001209796,
+    "rel_l2": 1.467041646140026
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": 0.002324114276937142,
+    "rel_l2": 1.4668074352785425
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.6315975553378355,
+    "rel_l2": 0.8595412302184803
+   },
+   "all_params_rel_dist_from_init": 0.8804171681404114
+  },
+  "balmed/fold4": {
+   "first_layer_audio_vs_reconstructed_init": {
+    "corr": -0.0006129565588172952,
+    "rel_l2": 1.485013148059161
+   },
+   "first_layer_audio_vs_control_init(seed12345)": {
+    "corr": -0.00223147466449571,
+    "rel_l2": 1.4862161017508204
+   },
+   "all_params_vs_reconstructed_init": {
+    "corr": 0.5973124193807056,
+    "rel_l2": 0.9004517388481673
+   },
+   "all_params_rel_dist_from_init": 0.9383803009986877
+  }
+ },
+ "pairs": {
+  "fold0:base-mix03": {
+   "first_layer_audio": {
+    "corr": 0.3574087845794737,
+    "rel_l2": 1.1359142271225586
+   },
+   "first_layer_text": {
+    "corr": 0.36208995406042066,
+    "rel_l2": 1.1309725286722268
+   },
+   "all_params": {
+    "corr": 0.7432244207675188,
+    "rel_l2": 0.7176378659100383
+   },
+   "all_params_after_WM": {
+    "corr": 0.5858506858983122,
+    "rel_l2": 0.9108228389485947
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.19151883499322006,
+    "rel_l2": 1.273345584031379
+   },
+   "wm_identity_frac": 0.23281826568265682
+  },
+  "fold0:base-xswap": {
+   "first_layer_audio": {
+    "corr": 0.36917952190902736,
+    "rel_l2": 1.124452167134701
+   },
+   "first_layer_text": {
+    "corr": 0.37897560108192535,
+    "rel_l2": 1.1154218475801185
+   },
+   "all_params": {
+    "corr": 0.7410651045519666,
+    "rel_l2": 0.7196329711325712
+   },
+   "all_params_after_WM": {
+    "corr": 0.5859179473116524,
+    "rel_l2": 0.910020792953709
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.18623897992977145,
+    "rel_l2": 1.2766609708998296
+   },
+   "wm_identity_frac": 0.22324723247232472
+  },
+  "fold0:base-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.40629314345864526,
+    "rel_l2": 1.1115428885343608
+   },
+   "first_layer_text": {
+    "corr": 0.4155341579343071,
+    "rel_l2": 1.098419563777997
+   },
+   "all_params": {
+    "corr": 0.7875042805045801,
+    "rel_l2": 0.6527010700973025
+   },
+   "all_params_after_WM": {
+    "corr": 0.6441908660265372,
+    "rel_l2": 0.8441059137985754
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.27031685249583204,
+    "rel_l2": 1.225885781190971
+   },
+   "wm_identity_frac": 0.4433809963099631
+  },
+  "fold0:base-balmed": {
+   "first_layer_audio": {
+    "corr": 0.3270465993609561,
+    "rel_l2": 1.1601344449070434
+   },
+   "first_layer_text": {
+    "corr": 0.333122255107154,
+    "rel_l2": 1.1551915420542436
+   },
+   "all_params": {
+    "corr": 0.7106242645775555,
+    "rel_l2": 0.7609142397749736
+   },
+   "all_params_after_WM": {
+    "corr": 0.5634186443466462,
+    "rel_l2": 0.9345396108426605
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.1482011376740444,
+    "rel_l2": 1.3051931434005444
+   },
+   "wm_identity_frac": 0.16040129151291513
+  },
+  "fold0:mix03-xswap": {
+   "first_layer_audio": {
+    "corr": 0.3771505148071793,
+    "rel_l2": 1.1162659191972935
+   },
+   "first_layer_text": {
+    "corr": 0.38185332549312934,
+    "rel_l2": 1.1119217332571958
+   },
+   "all_params": {
+    "corr": 0.7660977861870265,
+    "rel_l2": 0.6847017536388645
+   },
+   "all_params_after_WM": {
+    "corr": 0.6152699486396855,
+    "rel_l2": 0.8777051550103023
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.22205972262933155,
+    "rel_l2": 1.2474688445380715
+   },
+   "wm_identity_frac": 0.36196955719557194
+  },
+  "fold0:mix03-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.4384253897176274,
+    "rel_l2": 1.0701288930292248
+   },
+   "first_layer_text": {
+    "corr": 0.43767738574484893,
+    "rel_l2": 1.0692543747292809
+   },
+   "all_params": {
+    "corr": 0.8181764024071281,
+    "rel_l2": 0.6030899521904315
+   },
+   "all_params_after_WM": {
+    "corr": 0.6910565063459466,
+    "rel_l2": 0.7860780678407971
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.34043057462251064,
+    "rel_l2": 1.1574352297002508
+   },
+   "wm_identity_frac": 0.5327490774907749
+  },
+  "fold0:mix03-balmed": {
+   "first_layer_audio": {
+    "corr": 0.35242477260761074,
+    "rel_l2": 1.1412240792081956
+   },
+   "first_layer_text": {
+    "corr": 0.35307541351082256,
+    "rel_l2": 1.1407456957028117
+   },
+   "all_params": {
+    "corr": 0.7371384727789042,
+    "rel_l2": 0.7270922646875898
+   },
+   "all_params_after_WM": {
+    "corr": 0.5831479006758834,
+    "rel_l2": 0.9145338822275502
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.17244859234406687,
+    "rel_l2": 1.2889322281674804
+   },
+   "wm_identity_frac": 0.2598016605166052
+  },
+  "fold0:xswap-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.4309530944399545,
+    "rel_l2": 1.0799464680107755
+   },
+   "first_layer_text": {
+    "corr": 0.4364304898793957,
+    "rel_l2": 1.0719506488432964
+   },
+   "all_params": {
+    "corr": 0.8130809968808282,
+    "rel_l2": 0.611971403581487
+   },
+   "all_params_after_WM": {
+    "corr": 0.680182805293208,
+    "rel_l2": 0.8001338086267262
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.32120971418001304,
+    "rel_l2": 1.176266147655163
+   },
+   "wm_identity_frac": 0.505419741697417
+  },
+  "fold0:xswap-balmed": {
+   "first_layer_audio": {
+    "corr": 0.3437296680264637,
+    "rel_l2": 1.1475343502317183
+   },
+   "first_layer_text": {
+    "corr": 0.36167845288064954,
+    "rel_l2": 1.1323744338629689
+   },
+   "all_params": {
+    "corr": 0.7328454878853242,
+    "rel_l2": 0.731300333079277
+   },
+   "all_params_after_WM": {
+    "corr": 0.582170175822546,
+    "rel_l2": 0.9143809268800894
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.17897904955209945,
+    "rel_l2": 1.2828810531573407
+   },
+   "wm_identity_frac": 0.2700645756457565
+  },
+  "fold0:mix02h07-balmed": {
+   "first_layer_audio": {
+    "corr": 0.39943368423019765,
+    "rel_l2": 1.1203209559708796
+   },
+   "first_layer_text": {
+    "corr": 0.3987986023388487,
+    "rel_l2": 1.1188333055773947
+   },
+   "all_params": {
+    "corr": 0.7811419257121612,
+    "rel_l2": 0.6634262776497617
+   },
+   "all_params_after_WM": {
+    "corr": 0.635174313670135,
+    "rel_l2": 0.8554752114719819
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.2608424914789561,
+    "rel_l2": 1.2356913281139588
+   },
+   "wm_identity_frac": 0.4252767527675277
+  },
+  "fold1:base-mix03": {
+   "first_layer_audio": {
+    "corr": 0.0014875133555720139,
+    "rel_l2": 1.413232078793345
+   },
+   "first_layer_text": {
+    "corr": 0.005798106670729781,
+    "rel_l2": 1.4101587768227095
+   },
+   "all_params": {
+    "corr": 0.5241038718882557,
+    "rel_l2": 0.975981391969229
+   },
+   "all_params_after_WM": {
+    "corr": 0.5736429360757274,
+    "rel_l2": 0.9238477617446255
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09705844139517358,
+    "rel_l2": 1.3439133186751184
+   },
+   "wm_identity_frac": 0.007380073800738007
+  },
+  "fold1:base-xswap": {
+   "first_layer_audio": {
+    "corr": 0.007898017372929245,
+    "rel_l2": 1.4086516478869926
+   },
+   "first_layer_text": {
+    "corr": 0.004620535326069773,
+    "rel_l2": 1.4109339245522738
+   },
+   "all_params": {
+    "corr": 0.5353461383528477,
+    "rel_l2": 0.9639496904982103
+   },
+   "all_params_after_WM": {
+    "corr": 0.5828411444727273,
+    "rel_l2": 0.9133578451149978
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10668611301184563,
+    "rel_l2": 1.3366872149286249
+   },
+   "wm_identity_frac": 0.0062269372693726935
+  },
+  "fold1:base-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.006406120236764999,
+    "rel_l2": 1.4101226762383603
+   },
+   "first_layer_text": {
+    "corr": 0.0011203325244488085,
+    "rel_l2": 1.4137025292129257
+   },
+   "all_params": {
+    "corr": 0.5465763675433816,
+    "rel_l2": 0.9523815131638861
+   },
+   "all_params_after_WM": {
+    "corr": 0.5919108652033467,
+    "rel_l2": 0.9035383607273108
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09467754573855892,
+    "rel_l2": 1.3461105527242614
+   },
+   "wm_identity_frac": 0.00680350553505535
+  },
+  "fold1:base-balmed": {
+   "first_layer_audio": {
+    "corr": 0.008401415234096108,
+    "rel_l2": 1.408569712833674
+   },
+   "first_layer_text": {
+    "corr": 0.00016852391689920067,
+    "rel_l2": 1.414791745758875
+   },
+   "all_params": {
+    "corr": 0.5211831492738092,
+    "rel_l2": 0.9786512963748712
+   },
+   "all_params_after_WM": {
+    "corr": 0.5712137406527003,
+    "rel_l2": 0.9261271132966032
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10664806285715958,
+    "rel_l2": 1.3370354270304277
+   },
+   "wm_identity_frac": 0.009455719557195572
+  },
+  "fold1:mix03-xswap": {
+   "first_layer_audio": {
+    "corr": 0.010544396266954883,
+    "rel_l2": 1.4069425189966291
+   },
+   "first_layer_text": {
+    "corr": 0.013508591538128199,
+    "rel_l2": 1.4047479981608568
+   },
+   "all_params": {
+    "corr": 0.5268787357483893,
+    "rel_l2": 0.973035074330709
+   },
+   "all_params_after_WM": {
+    "corr": 0.5757500570265551,
+    "rel_l2": 0.921457469591097
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10780891743538137,
+    "rel_l2": 1.336044320976958
+   },
+   "wm_identity_frac": 0.00680350553505535
+  },
+  "fold1:mix03-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.010806063731626436,
+    "rel_l2": 1.4074307995120243
+   },
+   "first_layer_text": {
+    "corr": 0.001778426415765629,
+    "rel_l2": 1.4136205680895644
+   },
+   "all_params": {
+    "corr": 0.5380316283173209,
+    "rel_l2": 0.9612571042077276
+   },
+   "all_params_after_WM": {
+    "corr": 0.5848947369448013,
+    "rel_l2": 0.9112086365205718
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.0963752060899179,
+    "rel_l2": 1.3453375253215218
+   },
+   "wm_identity_frac": 0.007495387453874539
+  },
+  "fold1:mix03-balmed": {
+   "first_layer_audio": {
+    "corr": 0.008235186992610591,
+    "rel_l2": 1.4084770587680304
+   },
+   "first_layer_text": {
+    "corr": 0.009643174887811199,
+    "rel_l2": 1.4077150003743717
+   },
+   "all_params": {
+    "corr": 0.5131969812257937,
+    "rel_l2": 0.9875821219409976
+   },
+   "all_params_after_WM": {
+    "corr": 0.5623329575619389,
+    "rel_l2": 0.9365402825934998
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.1014162562169956,
+    "rel_l2": 1.3406981961522897
+   },
+   "wm_identity_frac": 0.00934040590405904
+  },
+  "fold1:xswap-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.006141011345478409,
+    "rel_l2": 1.4100983308603907
+   },
+   "first_layer_text": {
+    "corr": 0.0014418479942537221,
+    "rel_l2": 1.4133983880634933
+   },
+   "all_params": {
+    "corr": 0.5487512425416462,
+    "rel_l2": 0.9500214527248342
+   },
+   "all_params_after_WM": {
+    "corr": 0.593475526384629,
+    "rel_l2": 0.9017267989214298
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.100014223835082,
+    "rel_l2": 1.3418988809275034
+   },
+   "wm_identity_frac": 0.008994464944649446
+  },
+  "fold1:xswap-balmed": {
+   "first_layer_audio": {
+    "corr": 0.006166459030547668,
+    "rel_l2": 1.4103927682626891
+   },
+   "first_layer_text": {
+    "corr": 0.006840791901002549,
+    "rel_l2": 1.4102559556847956
+   },
+   "all_params": {
+    "corr": 0.5230457620628556,
+    "rel_l2": 0.9768030679099703
+   },
+   "all_params_after_WM": {
+    "corr": 0.5722848190678486,
+    "rel_l2": 0.925033356330339
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09817873439585115,
+    "rel_l2": 1.3436247949997309
+   },
+   "wm_identity_frac": 0.009109778597785978
+  },
+  "fold1:mix02h07-balmed": {
+   "first_layer_audio": {
+    "corr": 0.009266618350157624,
+    "rel_l2": 1.409146193456004
+   },
+   "first_layer_text": {
+    "corr": 0.007556806684318308,
+    "rel_l2": 1.410855734064551
+   },
+   "all_params": {
+    "corr": 0.534409942552352,
+    "rel_l2": 0.9654384979710573
+   },
+   "all_params_after_WM": {
+    "corr": 0.5819591513704431,
+    "rel_l2": 0.9148835306097415
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10093246054322336,
+    "rel_l2": 1.3426649320319715
+   },
+   "wm_identity_frac": 0.007034132841328413
+  },
+  "fold2:base-mix03": {
+   "first_layer_audio": {
+    "corr": 0.010676068986217263,
+    "rel_l2": 1.4078985139035283
+   },
+   "first_layer_text": {
+    "corr": 0.007680779097993416,
+    "rel_l2": 1.40941429136194
+   },
+   "all_params": {
+    "corr": 0.5115571505201052,
+    "rel_l2": 0.9890976351949347
+   },
+   "all_params_after_WM": {
+    "corr": 0.5616468296274921,
+    "rel_l2": 0.9371176153012996
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09991997976195721,
+    "rel_l2": 1.3431358324790872
+   },
+   "wm_identity_frac": 0.00761070110701107
+  },
+  "fold2:base-xswap": {
+   "first_layer_audio": {
+    "corr": 0.015262068004681502,
+    "rel_l2": 1.4034143346493568
+   },
+   "first_layer_text": {
+    "corr": 0.011526671698612283,
+    "rel_l2": 1.4060505398586531
+   },
+   "all_params": {
+    "corr": 0.5019311930799635,
+    "rel_l2": 0.9980614309043497
+   },
+   "all_params_after_WM": {
+    "corr": 0.5536580008435869,
+    "rel_l2": 0.9448207088482701
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09932492807468939,
+    "rel_l2": 1.3421836776522649
+   },
+   "wm_identity_frac": 0.007956642066420664
+  },
+  "fold2:base-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.005808398029754697,
+    "rel_l2": 1.4138399064227203
+   },
+   "first_layer_text": {
+    "corr": -0.002764653972877635,
+    "rel_l2": 1.4190829494007227
+   },
+   "all_params": {
+    "corr": 0.5320892427805355,
+    "rel_l2": 0.9676312913388332
+   },
+   "all_params_after_WM": {
+    "corr": 0.57787721431954,
+    "rel_l2": 0.9191079858057557
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09164432047243495,
+    "rel_l2": 1.3521011657514865
+   },
+   "wm_identity_frac": 0.00841789667896679
+  },
+  "fold2:base-balmed": {
+   "first_layer_audio": {
+    "corr": 0.009121615348703196,
+    "rel_l2": 1.4077611155750887
+   },
+   "first_layer_text": {
+    "corr": 0.010510193851455692,
+    "rel_l2": 1.406728352661574
+   },
+   "all_params": {
+    "corr": 0.49792011429923205,
+    "rel_l2": 1.0020873465252644
+   },
+   "all_params_after_WM": {
+    "corr": 0.5500103262452933,
+    "rel_l2": 0.9486878771450451
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10074283403640207,
+    "rel_l2": 1.341102359391436
+   },
+   "wm_identity_frac": 0.005650369003690037
+  },
+  "fold2:mix03-xswap": {
+   "first_layer_audio": {
+    "corr": 0.010568054467639983,
+    "rel_l2": 1.407611497165781
+   },
+   "first_layer_text": {
+    "corr": 0.008164452054231545,
+    "rel_l2": 1.4087851924217647
+   },
+   "all_params": {
+    "corr": 0.5176703066528379,
+    "rel_l2": 0.9825822999686987
+   },
+   "all_params_after_WM": {
+    "corr": 0.5669793122507089,
+    "rel_l2": 0.9310669338606395
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09674855883111683,
+    "rel_l2": 1.3450746887958978
+   },
+   "wm_identity_frac": 0.006918819188191882
+  },
+  "fold2:mix03-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.0055553027682944305,
+    "rel_l2": 1.410933000372741
+   },
+   "first_layer_text": {
+    "corr": 0.0016787852322339228,
+    "rel_l2": 1.4138334454240877
+   },
+   "all_params": {
+    "corr": 0.549392093981506,
+    "rel_l2": 0.9494167388821663
+   },
+   "all_params_after_WM": {
+    "corr": 0.594658650349515,
+    "rel_l2": 0.9004840908715447
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09929420676186936,
+    "rel_l2": 1.3429189328016704
+   },
+   "wm_identity_frac": 0.007149446494464945
+  },
+  "fold2:mix03-balmed": {
+   "first_layer_audio": {
+    "corr": 0.006656236969353169,
+    "rel_l2": 1.4110453167027077
+   },
+   "first_layer_text": {
+    "corr": 0.005751787644257657,
+    "rel_l2": 1.4108772742908184
+   },
+   "all_params": {
+    "corr": 0.5133889446122314,
+    "rel_l2": 0.9876536177709183
+   },
+   "all_params_after_WM": {
+    "corr": 0.5633861143443832,
+    "rel_l2": 0.9357058124751167
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09952524205805552,
+    "rel_l2": 1.3437695978215194
+   },
+   "wm_identity_frac": 0.006111623616236162
+  },
+  "fold2:xswap-mix02h07": {
+   "first_layer_audio": {
+    "corr": -0.0032023614453316096,
+    "rel_l2": 1.4195010636739875
+   },
+   "first_layer_text": {
+    "corr": 0.007806286621369434,
+    "rel_l2": 1.4109935574718844
+   },
+   "all_params": {
+    "corr": 0.538321547231555,
+    "rel_l2": 0.9609747576186207
+   },
+   "all_params_after_WM": {
+    "corr": 0.5846857223862628,
+    "rel_l2": 0.9114607972592668
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09950310592153729,
+    "rel_l2": 1.3455321165828007
+   },
+   "wm_identity_frac": 0.007841328413284132
+  },
+  "fold2:xswap-balmed": {
+   "first_layer_audio": {
+    "corr": 0.011181655686927907,
+    "rel_l2": 1.406377335232447
+   },
+   "first_layer_text": {
+    "corr": -0.0031901890141309616,
+    "rel_l2": 1.4165023148609701
+   },
+   "all_params": {
+    "corr": 0.5035135997511223,
+    "rel_l2": 0.9966119294395199
+   },
+   "all_params_after_WM": {
+    "corr": 0.5554416549243488,
+    "rel_l2": 0.9430801771568551
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09827439808648292,
+    "rel_l2": 1.3430317197062034
+   },
+   "wm_identity_frac": 0.00761070110701107
+  },
+  "fold2:mix02h07-balmed": {
+   "first_layer_audio": {
+    "corr": 0.002547559856740129,
+    "rel_l2": 1.4166016287771406
+   },
+   "first_layer_text": {
+    "corr": 0.006520077059014004,
+    "rel_l2": 1.4127537189621107
+   },
+   "all_params": {
+    "corr": 0.5348670894248179,
+    "rel_l2": 0.9650421139571694
+   },
+   "all_params_after_WM": {
+    "corr": 0.5806341596847501,
+    "rel_l2": 0.9164127334797805
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09752582068351051,
+    "rel_l2": 1.3483053303541013
+   },
+   "wm_identity_frac": 0.00934040590405904
+  },
+  "fold3:base-mix03": {
+   "first_layer_audio": {
+    "corr": -0.001016247400691552,
+    "rel_l2": 1.415124187247962
+   },
+   "first_layer_text": {
+    "corr": 0.005583570027189322,
+    "rel_l2": 1.4107649330052834
+   },
+   "all_params": {
+    "corr": 0.5376984727456783,
+    "rel_l2": 0.9618745565362353
+   },
+   "all_params_after_WM": {
+    "corr": 0.5848820877916346,
+    "rel_l2": 0.9115183808846403
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09439066613409425,
+    "rel_l2": 1.346037882600017
+   },
+   "wm_identity_frac": 0.00507380073800738
+  },
+  "fold3:base-xswap": {
+   "first_layer_audio": {
+    "corr": 0.006497522683352629,
+    "rel_l2": 1.4122269722284728
+   },
+   "first_layer_text": {
+    "corr": 0.01314011050789311,
+    "rel_l2": 1.40558965028501
+   },
+   "all_params": {
+    "corr": 0.49884993040958003,
+    "rel_l2": 1.0011683404097431
+   },
+   "all_params_after_WM": {
+    "corr": 0.5521464999859285,
+    "rel_l2": 0.9464473309483122
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.1048820302844523,
+    "rel_l2": 1.34102237733806
+   },
+   "wm_identity_frac": 0.006342250922509225
+  },
+  "fold3:base-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.006762954142076665,
+    "rel_l2": 1.4099779938038586
+   },
+   "first_layer_text": {
+    "corr": 0.0007697653496945271,
+    "rel_l2": 1.4151225862229135
+   },
+   "all_params": {
+    "corr": 0.5479965285459376,
+    "rel_l2": 0.950836598829515
+   },
+   "all_params_after_WM": {
+    "corr": 0.593893990713115,
+    "rel_l2": 0.9012833887139552
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10891495598615726,
+    "rel_l2": 1.3356266022442473
+   },
+   "wm_identity_frac": 0.006918819188191882
+  },
+  "fold3:base-balmed": {
+   "first_layer_audio": {
+    "corr": 0.007305498465601438,
+    "rel_l2": 1.410795724705181
+   },
+   "first_layer_text": {
+    "corr": 0.009557844262670758,
+    "rel_l2": 1.4086248739550924
+   },
+   "all_params": {
+    "corr": 0.504749807491763,
+    "rel_l2": 0.995457265617438
+   },
+   "all_params_after_WM": {
+    "corr": 0.5557629232035467,
+    "rel_l2": 0.9428318250467224
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.0994375556281548,
+    "rel_l2": 1.3440739496333216
+   },
+   "wm_identity_frac": 0.007034132841328413
+  },
+  "fold3:mix03-xswap": {
+   "first_layer_audio": {
+    "corr": 0.008057871369839594,
+    "rel_l2": 1.4127499262887282
+   },
+   "first_layer_text": {
+    "corr": 0.006504259245010972,
+    "rel_l2": 1.4120812341149247
+   },
+   "all_params": {
+    "corr": 0.5074709025025331,
+    "rel_l2": 0.9931924584353564
+   },
+   "all_params_after_WM": {
+    "corr": 0.5566645978973507,
+    "rel_l2": 0.9423899357357576
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09241667891482538,
+    "rel_l2": 1.3520925583913983
+   },
+   "wm_identity_frac": 0.007956642066420664
+  },
+  "fold3:mix03-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.005885589472427535,
+    "rel_l2": 1.4101173558338695
+   },
+   "first_layer_text": {
+    "corr": 0.0022526766332585674,
+    "rel_l2": 1.412853129371028
+   },
+   "all_params": {
+    "corr": 0.558068069550148,
+    "rel_l2": 0.9401873077526343
+   },
+   "all_params_after_WM": {
+    "corr": 0.603208297263945,
+    "rel_l2": 0.8908891981023583
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.1092944089496022,
+    "rel_l2": 1.3347831251925566
+   },
+   "wm_identity_frac": 0.007956642066420664
+  },
+  "fold3:mix03-balmed": {
+   "first_layer_audio": {
+    "corr": 0.011885427059796257,
+    "rel_l2": 1.4089345008283298
+   },
+   "first_layer_text": {
+    "corr": 0.001988413784862605,
+    "rel_l2": 1.4161397695910318
+   },
+   "all_params": {
+    "corr": 0.5130796068072927,
+    "rel_l2": 0.987942875935241
+   },
+   "all_params_after_WM": {
+    "corr": 0.5626922980927869,
+    "rel_l2": 0.9364198160558848
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10324731167114395,
+    "rel_l2": 1.3428243352903626
+   },
+   "wm_identity_frac": 0.007034132841328413
+  },
+  "fold3:xswap-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.016570832952860312,
+    "rel_l2": 1.4080891043854424
+   },
+   "first_layer_text": {
+    "corr": 0.010991494220899274,
+    "rel_l2": 1.4107116243156088
+   },
+   "all_params": {
+    "corr": 0.5174151549330143,
+    "rel_l2": 0.982723259093168
+   },
+   "all_params_after_WM": {
+    "corr": 0.5644854758964067,
+    "rel_l2": 0.9336134719134818
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.09711475163033392,
+    "rel_l2": 1.350145451577013
+   },
+   "wm_identity_frac": 0.007380073800738007
+  },
+  "fold3:xswap-balmed": {
+   "first_layer_audio": {
+    "corr": 0.0054161235065735775,
+    "rel_l2": 1.4104582859264165
+   },
+   "first_layer_text": {
+    "corr": 0.01259199839100219,
+    "rel_l2": 1.4053030212171636
+   },
+   "all_params": {
+    "corr": 0.4773348853481647,
+    "rel_l2": 1.0224412821600732
+   },
+   "all_params_after_WM": {
+    "corr": 0.5315274499162383,
+    "rel_l2": 0.9679926165003195
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.08790789753226985,
+    "rel_l2": 1.350715068596815
+   },
+   "wm_identity_frac": 0.006342250922509225
+  },
+  "fold3:mix02h07-balmed": {
+   "first_layer_audio": {
+    "corr": 0.005790541138923907,
+    "rel_l2": 1.414385807437802
+   },
+   "first_layer_text": {
+    "corr": -0.00135136574284195,
+    "rel_l2": 1.4205028796798402
+   },
+   "all_params": {
+    "corr": 0.5228138026922656,
+    "rel_l2": 0.9775322033073602
+   },
+   "all_params_after_WM": {
+    "corr": 0.5700818107500276,
+    "rel_l2": 0.9279419042983671
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10296122194558571,
+    "rel_l2": 1.3443653733829912
+   },
+   "wm_identity_frac": 0.00841789667896679
+  },
+  "fold4:base-mix03": {
+   "first_layer_audio": {
+    "corr": 0.002451574385306467,
+    "rel_l2": 1.4128963039611877
+   },
+   "first_layer_text": {
+    "corr": 0.0014936491215941708,
+    "rel_l2": 1.4137790605156353
+   },
+   "all_params": {
+    "corr": 0.5299623002186942,
+    "rel_l2": 0.9700527831674579
+   },
+   "all_params_after_WM": {
+    "corr": 0.5781043115670046,
+    "rel_l2": 0.9191049258041427
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10432022850427107,
+    "rel_l2": 1.3389020902734987
+   },
+   "wm_identity_frac": 0.007841328413284132
+  },
+  "fold4:base-xswap": {
+   "first_layer_audio": {
+    "corr": 0.006546997123722375,
+    "rel_l2": 1.4097033551877503
+   },
+   "first_layer_text": {
+    "corr": 0.013863182607795742,
+    "rel_l2": 1.404308246666128
+   },
+   "all_params": {
+    "corr": 0.5240964044790001,
+    "rel_l2": 0.9755751973038038
+   },
+   "all_params_after_WM": {
+    "corr": 0.5747333833066715,
+    "rel_l2": 0.9222160774897623
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.11543796757090591,
+    "rel_l2": 1.330233419053641
+   },
+   "wm_identity_frac": 0.007264760147601476
+  },
+  "fold4:base-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.007781892752338353,
+    "rel_l2": 1.4090923299125637
+   },
+   "first_layer_text": {
+    "corr": 0.0007631433123675887,
+    "rel_l2": 1.4141908258127351
+   },
+   "all_params": {
+    "corr": 0.5346308148303546,
+    "rel_l2": 0.9648360651006218
+   },
+   "all_params_after_WM": {
+    "corr": 0.5815965834102331,
+    "rel_l2": 0.9148726904701858
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10011899376317175,
+    "rel_l2": 1.3420017096433274
+   },
+   "wm_identity_frac": 0.006572878228782288
+  },
+  "fold4:base-balmed": {
+   "first_layer_audio": {
+    "corr": 0.00970094446825457,
+    "rel_l2": 1.4076748347250874
+   },
+   "first_layer_text": {
+    "corr": 0.008761052895529482,
+    "rel_l2": 1.4084685870453955
+   },
+   "all_params": {
+    "corr": 0.5078701498622038,
+    "rel_l2": 0.9921605624799752
+   },
+   "all_params_after_WM": {
+    "corr": 0.5594890637194041,
+    "rel_l2": 0.9387001946835271
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10222752149996277,
+    "rel_l2": 1.3403677226971102
+   },
+   "wm_identity_frac": 0.008071955719557196
+  },
+  "fold4:mix03-xswap": {
+   "first_layer_audio": {
+    "corr": 0.011172992817853989,
+    "rel_l2": 1.406371890948264
+   },
+   "first_layer_text": {
+    "corr": 0.005067549920236891,
+    "rel_l2": 1.4110859213103126
+   },
+   "all_params": {
+    "corr": 0.5340925099189234,
+    "rel_l2": 0.9656475895955481
+   },
+   "all_params_after_WM": {
+    "corr": 0.581735510538782,
+    "rel_l2": 0.9149950296428899
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10735982044451745,
+    "rel_l2": 1.336238375901002
+   },
+   "wm_identity_frac": 0.0058809963099631
+  },
+  "fold4:mix03-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.0037161164079615064,
+    "rel_l2": 1.4115791903513382
+   },
+   "first_layer_text": {
+    "corr": 0.0020603305574091414,
+    "rel_l2": 1.4127432591290667
+   },
+   "all_params": {
+    "corr": 0.5445211330756659,
+    "rel_l2": 0.9545504026064572
+   },
+   "all_params_after_WM": {
+    "corr": 0.5910345331940898,
+    "rel_l2": 0.9045171525217736
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10456269937269312,
+    "rel_l2": 1.3382317230076095
+   },
+   "wm_identity_frac": 0.007495387453874539
+  },
+  "fold4:mix03-balmed": {
+   "first_layer_audio": {
+    "corr": 0.0048748574851254865,
+    "rel_l2": 1.4122419562650468
+   },
+   "first_layer_text": {
+    "corr": 0.0009229321273546366,
+    "rel_l2": 1.4158551817534168
+   },
+   "all_params": {
+    "corr": 0.516894476069385,
+    "rel_l2": 0.9839482984868223
+   },
+   "all_params_after_WM": {
+    "corr": 0.5665416203311613,
+    "rel_l2": 0.932163123538232
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10529229292290972,
+    "rel_l2": 1.3394096834822729
+   },
+   "wm_identity_frac": 0.007380073800738007
+  },
+  "fold4:xswap-mix02h07": {
+   "first_layer_audio": {
+    "corr": 0.004076255361953314,
+    "rel_l2": 1.4113953449324745
+   },
+   "first_layer_text": {
+    "corr": 0.007019020189187464,
+    "rel_l2": 1.409618437807438
+   },
+   "all_params": {
+    "corr": 0.5384348132273504,
+    "rel_l2": 0.9608212556822217
+   },
+   "all_params_after_WM": {
+    "corr": 0.586071750619274,
+    "rel_l2": 0.9098982305921647
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10360090578759584,
+    "rel_l2": 1.3390331156678956
+   },
+   "wm_identity_frac": 0.00841789667896679
+  },
+  "fold4:xswap-balmed": {
+   "first_layer_audio": {
+    "corr": 0.007827729371373944,
+    "rel_l2": 1.4095194750266087
+   },
+   "first_layer_text": {
+    "corr": 0.002986490313650787,
+    "rel_l2": 1.4126911750036124
+   },
+   "all_params": {
+    "corr": 0.51070736673346,
+    "rel_l2": 0.989372563871738
+   },
+   "all_params_after_WM": {
+    "corr": 0.562071846177271,
+    "rel_l2": 0.9360273984760115
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.1022114821978188,
+    "rel_l2": 1.340974105475755
+   },
+   "wm_identity_frac": 0.0054197416974169745
+  },
+  "fold4:mix02h07-balmed": {
+   "first_layer_audio": {
+    "corr": 0.0062617906179434635,
+    "rel_l2": 1.4112065276068202
+   },
+   "first_layer_text": {
+    "corr": 0.005306780710574208,
+    "rel_l2": 1.4125497176874429
+   },
+   "all_params": {
+    "corr": 0.52114595360184,
+    "rel_l2": 0.9790317616335068
+   },
+   "all_params_after_WM": {
+    "corr": 0.5699992274590377,
+    "rel_l2": 0.9278091489286522
+   },
+   "first_layer_audio_after_WM": {
+    "corr": 0.10173444440196248,
+    "rel_l2": 1.3419943943407167
+   },
+   "wm_identity_frac": 0.006918819188191882
+  },
+  "base:fold0-fold1(reference, not combinable)": {
+   "first_layer_audio": {
+    "corr": 0.013651307678963403,
+    "rel_l2": 1.4054001144121766
+   },
+   "all_params": {
+    "corr": 0.5169863004983625,
+    "rel_l2": 0.9828274902141331
+   }
+  },
+  "base:fold1-fold2(reference, not combinable)": {
+   "first_layer_audio": {
+    "corr": 0.01297934067221882,
+    "rel_l2": 1.4059519400159919
+   },
+   "all_params": {
+    "corr": 0.5142769640142482,
+    "rel_l2": 0.9856035903850735
+   }
+  },
+  "base:fold2-fold3(reference, not combinable)": {
+   "first_layer_audio": {
+    "corr": 0.0071355870844141975,
+    "rel_l2": 1.4102610769673147
+   },
+   "all_params": {
+    "corr": 0.5125707704736786,
+    "rel_l2": 0.9873450992656198
+   }
+  },
+  "base:fold3-fold4(reference, not combinable)": {
+   "first_layer_audio": {
+    "corr": 0.004717452149527524,
+    "rel_l2": 1.4110848963774214
+   },
+   "all_params": {
+    "corr": 0.5244838924791065,
+    "rel_l2": 0.9751589312924551
+   }
+  }
+ },
+ "wm_identity_frac": {}
+}

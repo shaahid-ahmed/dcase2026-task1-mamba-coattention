@@ -1,0 +1,22 @@
+Blind weight-reading, analyst A. Interpreter: bst .venv python -I (used only as interpreter). Files read: pkg/model_{1,2,3}.npz only.
+All scripts + outputs in /private/tmp/wsp_blind/work_A/
+
+s01_shapes.py            -> out01_shapes.txt          array shapes/dtypes/stats for all 3 models
+s02_relations.py         -> out02_relations.txt       init-bound check of m3; cross-model / cross-branch correlations of same-role arrays
+s03_bn_inversion.py      -> out03_bn_inversion.txt    solve BN running_mean = W E[in] + b (lstsq/NNLS) -> recover layer-input means (R2~0.9995, all >0 => post-ReLU residual stream)
+s04_activation_test.py   -> out04_activation.txt      inner activation test (ReLU R2~0.995 vs GELU/SiLU/ELU/tanh); input-projection check
+fwd.py / tfwd.py                                       reconstructed forward pass (numpy / torch), BN-stat recorder
+s05_calib.py             -> out05_calib.txt           iid Gaussian inputs at BN_in stats -> internal vars underestimated 5-8x (real inputs are correlated)
+s06_invert.py            -> out06_invert.txt          DeepInversion-style: optimize 1024 synthetic inputs per branch to match ALL branch BN mean/var -> synth_inputs.npz
+s07_final_gate.py        -> out07_final_gate.txt      gate rows (corr +0.974, bias sum != 0 => not 2-way softmax); final layer row sums, bias sums, spectra
+s08_inputstats.py        -> out08_inputstats.txt      input stats: A vs m2 same distribution (mean r=.987); B: same coordinate system (var r=.71) but orthogonal mean
+s09_classgeom.py         -> out09_classgeom.txt       class-row clustering; Gram-matrix agreement m1 vs m2 r=0.77
+s10_headvariants.py      -> out10_headvariants.txt    head BN stats as held-out test: no ReLU after branch BN128 (R2 .999 vs <.8); fusion variants
+s11_joint_invert.py      -> out11_joint.txt           joint (paired) inversion of model 1 under sigmoid/softmax/mean/sum fusion -> synth_joint_m1.npz
+s12_outputs_m2.py        -> out12_outputs_m2.txt      logits on calibrated synthetic inputs (model 2)
+s13_function_compare.py  -> out13_function_compare.txt class input-gradient directions m1A vs m2 (diag cos .51, 22/23 argmax match); B vs A alignment; branch influence; gate behaviour
+s14_groups.py            -> out14_groups.txt          consensus class grouping from 6 measures; implication/hierarchy probe
+s15_adjacency_and_sim.py -> out15_adj_sim.txt         adjacent-index similarity permutation test (p=.0012); toy CE vs BCE calibration sim
+s16_faithful_sim.py      -> out16_faithful_sim.txt    calibration sim with reconstructed head arch, CE vs BCE, 3 lrs x 3 seeds
+s17_spectra_align.py     -> out17_spectra_align.txt   effective ranks, first-layer input-subspace overlaps (A/B/m2), cross-layer alignment, sparsity, BN gammas
+s18_head_relu_variants.py-> out18_head_relu.txt       ReLU placement in head MLP (all three ReLU required)

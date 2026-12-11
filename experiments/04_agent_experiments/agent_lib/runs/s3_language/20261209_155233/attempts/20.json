@@ -1,0 +1,120 @@
+{
+  "class_texts": [
+    [
+      "solo percussion music",
+      "unaccompanied drum rhythm played on a drum kit",
+      "loop of hand percussion playing a rhythm"
+    ],
+    [
+      "solo instrument music",
+      "one instrument playing a melodic solo",
+      "a solo musician playing chords or singing a tune alone"
+    ],
+    [
+      "multiple instrument music",
+      "a full musical arrangement with a tune, bass and drums",
+      "several musicians playing a piece together"
+    ],
+    [
+      "percussion instrument sample",
+      "a short single percussive hit from a drum",
+      "one resonant bell, gong or mallet instrument strike"
+    ],
+    [
+      "string instrument sample",
+      "an isolated guitar or harp string being plucked",
+      "an isolated note bowed on a violin or cello"
+    ],
+    [
+      "wind instrument sample",
+      "a single note played on woodwind",
+      "a single note blown on a brass instrument"
+    ],
+    [
+      "piano or keyboard instrument sample",
+      "a sampled piano key pressed and released",
+      "a single note on an organ or harpsichord"
+    ],
+    [
+      "synth or electronic instrument sample",
+      "a sustained synthesizer patch played on one key",
+      "an electronic sampler playing an isolated synth bass or lead note"
+    ],
+    [
+      "solo speech",
+      "one speaker saying a phrase to the microphone",
+      "a solo reading or spoken monologue"
+    ],
+    [
+      "conversation or crowd speech",
+      "two people holding a dialogue",
+      "many speaking voices and crowd chatter"
+    ],
+    [
+      "processed or synthetic speech",
+      "human speech transmitted through a radio or telephone",
+      "a robot voice or computer-generated spoken sentence"
+    ],
+    [
+      "object or house appliance sound",
+      "indoor foley of a person handling a small object",
+      "a household fixture or appliance opening, clicking or rattling"
+    ],
+    [
+      "vehicle sound",
+      "one road vehicle's engine approaching, idling or passing",
+      "a single train, boat or aircraft in motion"
+    ],
+    [
+      "mechanism, engine or machine sound",
+      "a power tool drilling, sawing or mowing",
+      "industrial machinery with gears, motors and mechanical motion"
+    ],
+    [
+      "human sounds and actions",
+      "the sound of footsteps, a clap or other human movement",
+      "a person breathing, sobbing, coughing or sneezing"
+    ],
+    [
+      "animal sound",
+      "a distinct bird call, bark, bleat or meow",
+      "an insect buzzing, animal growling or other single creature sound"
+    ],
+    [
+      "natural elements and explosions",
+      "a single natural event such as a splash, gust or crack",
+      "a distinct burst of fire, explosion or rumble of thunder"
+    ],
+    [
+      "experimental sound effect",
+      "an audio recording transformed with unconventional effects",
+      "recorded sound played backwards or warped in time"
+    ],
+    [
+      "electronic or designed sound effect",
+      "a designed beep for a button or notification",
+      "a cartoon boing, sci-fi zap or animated whoosh"
+    ],
+    [
+      "nature soundscape",
+      "ambient field recording of a forest, with distant birds and wind",
+      "a continuous natural environment along a stream, on the coast or in the country"
+    ],
+    [
+      "indoor soundscape",
+      "steady room tone recorded inside a building",
+      "indoor background activity in a room, factory, office or bar"
+    ],
+    [
+      "urban soundscape",
+      "outdoor street ambience in a town with continuous traffic",
+      "the background environment of an airport, square or urban roadway"
+    ],
+    [
+      "synthetic or artificial soundscape",
+      "an artificially generated ambient environment",
+      "a continuous fictional soundscape made with layers of electronic tones"
+    ]
+  ],
+  "use_meta": true
+}

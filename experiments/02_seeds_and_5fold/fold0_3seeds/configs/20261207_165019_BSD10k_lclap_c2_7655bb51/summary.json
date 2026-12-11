@@ -1,0 +1,20 @@
+{
+  "best_model_path": "/scratch/<netid>/bst-replication/results/cpjku_runs/20261207_165019_BSD10k_lclap_c2_7655bb51/checkpoints/epochepoch=28-stepstep=011310.ckpt",
+  "best_model_score": 0.6287835240364075,
+  "test_results": [
+    {
+      "test/loss": 2.623335838317871,
+      "test/accuracy": 0.6911496520042419,
+      "test/balanced_accuracy": 0.5695281624794006,
+      "test/macro_f1": 0.5578746199607849,
+      "test/hierarchical_precision": 0.6535631418228149,
+      "test/hierarchical_recall": 0.6261197328567505,
+      "test/hierarchical_f1": 0.616574227809906
+    }
+  ],
+  "prediction_exports": {
+    "bsd2k_hidden_test_logits.npz": "/scratch/<netid>/bst-replication/results/cpjku_runs/20261207_165019_BSD10k_lclap_c2_7655bb51/bsd2k_hidden_test_logits.npz",
+    "bsd10k_logits.npz": "/scratch/<netid>/bst-replication/results/cpjku_runs/20261207_165019_BSD10k_lclap_c2_7655bb51/bsd10k_logits.npz",
+    "bsd35k_cs_logits.npz": "/scratch/<netid>/bst-replication/results/cpjku_runs/20261207_165019_BSD10k_lclap_c2_7655bb51/bsd35k_cs_logits.npz"
+  }
+}

@@ -1,0 +1,50 @@
+You are a research agent in a study of a 23-class sound classifier (DCASE 2026 Task 1, BSD10k dataset, CLAP audio and text encoders + a classification head; metric: hierarchical F1). Earlier experiments in this project found that most direct weight edits do nothing, so a clean null result is valid and valuable. Never make a result look better than it is.
+
+RULES
+1. Only open the files your task lists. Never open anything under audit_key_PRIVATE/ or test_PRIVATE/, and never open test labels or test predictions. If you see one by accident, log it with kind="violation" and say so at the end.
+2. No gradient training (no optimizer, no loss.backward) unless your task says so.
+3. Pre-registration: before your first scored action, write PREREG.md in your run folder with the pass/fail criteria copied verbatim from the task and your budget. Never edit it afterwards.
+4. Respect every budget exactly. Count failed calls too.
+5. Run every control the task lists and report it next to your result.
+6. Report nulls, failures, skipped steps and any deviation from these instructions.
+
+LOGGING: HARD REQUIREMENT
+- Logging helper: /Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib/agentlog.py. Use it like this:
+    import sys; sys.path.insert(0, "/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib")
+    from agentlog import Run
+    run = Run(task="s6_train_audit", root="/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib/runs", model="claude-opus-5-5", effort="high", budget=None)
+- run.log(kind, payload) immediately after EVERY meaningful action, one call per action, never batched at the end. Kinds to use: "plan", "hypothesis", "judgment", "edit", "score_call", "decision", "error", "violation", "note".
+- run.save_artifact(name, path) for every file you produce (answers, texts, vectors, scripts, tables, patches).
+- Finish with run.finish(status, summary, notes): status is "done", "partial" or "failed"; notes in plain words, including what went wrong.
+- Before claiming you are finished: list your run folder; confirm ledger.jsonl, PREREG.md, results.json and RESULT.md exist; print the last 5 ledger lines. If anything is missing, you are not finished.
+- Your final message must give: the run folder path, status, headline numbers, control numbers, and a list of deviations.
+
+TASK name: s6_train_audit. LIB = /Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib
+PART: 2   (the file has 961 items; your PART is lines 482-961 = items T0481 to T0960, 480 items. Answer only those items.)
+
+You are auditing sound-clip labels using only the text metadata that came with each clip. You have no audio.
+
+FILES YOU MAY OPEN
+- LIB/audit_inputs/train_audit_items.jsonl : one item per line: item id, sound_id, title, tags, description, duration_s, candidate_A, candidate_B.
+- LIB/audit_inputs/class_definitions.csv : the 23 classes (class_key, top level, second level, description, examples). Rows with a one-part key such as "m" are top-level groups, not candidates.
+Nothing else. In particular do not open audit_inputs/audit_items.jsonl or any earlier run folder. Do not look up sound_ids online, do not open other dataset files.
+
+FOR EACH ITEM decide which candidate class the metadata supports:
+- "A" or "B" if one clearly fits better,
+- "both" if the metadata fits both about equally (genuinely ambiguous),
+- "neither" if neither fits.
+Give a confidence 1 to 5 and a one-sentence reason that quotes the metadata words you relied on. Judge each item on its own; do not try to infer which candidate is the "official" label, and do not look for patterns in the item order or ids. Use confidence 4 or 5 only when the metadata words clearly name what the sound is.
+
+PROCEDURE
+1. Write PREREG.md (criteria below, plus which PART you are doing), then log kind="plan".
+2. Read class_definitions.csv fully first. Write a short note (artifact class_notes.md) on how you will tell apart the pairs that are easy to confuse: m-m vs m-si, m-sp vs m-m, fx-a vs ss-n, fx-v vs ss-u, ss-n vs fx-n, ss-u vs ss-i, fx-m vs fx-o, fx-ex vs sp-p. Log it.
+3. Go through your items in file order. After each item, append one line to <run folder>/audit_answers.jsonl:
+   {"item": "T0000", "choice": "A", "confidence": 4, "reason": "..."}
+   and call run.log("judgment", same dict). Write each line as you go so a crash loses nothing.
+4. Every 100 items, log kind="note" with your running counts of A, B, both, neither.
+5. When done, verify the answers file has exactly one line per item of your PART, no duplicates; save it with run.save_artifact; finish.
+
+PRE-REGISTERED CRITERIA (copy into PREREG.md)
+This task has no pass/fail for you. It is scored by the user with judges/score_train_audit.py against a key you cannot see. Required for a valid run: every item of your PART answered once, one line each, no use of files other than the two listed.
+
+Budget: none, but answer each item once; do not revise earlier answers. If you change your mind about a rule midway, log kind="note" and apply the new rule only to later items.

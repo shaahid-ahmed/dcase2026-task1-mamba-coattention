@@ -1,0 +1,14 @@
+k=  5 chance=0.010  m1A~m2=0.356  m1A~m1B=0.074  m2~m1B=0.121  m3~m1A=0.009
+k= 10 chance=0.020  m1A~m2=0.383  m1A~m1B=0.134  m2~m1B=0.168  m3~m1A=0.018
+k= 20 chance=0.039  m1A~m2=0.466  m1A~m1B=0.236  m2~m1B=0.286  m3~m1A=0.037
+k= 36 chance=0.070  m1A~m2=0.548  m1A~m1B=0.384  m2~m1B=0.397  m3~m1A=0.068
+k= 64 chance=0.125  m1A~m2=0.571  m1A~m1B=0.486  m2~m1B=0.478  m3~m1A=0.125
+Gram cosine (W^T W)  m1A~m2 0.6626909650205531  m1A~m1B 0.5033747634728917  m2~m1B 0.5206690350123118  m3~m1A 0.3116836064781995
+Gram cosine, trace-removed  m1A~m2 0.580843206672624  m1A~m1B 0.3875550271353085  m2~m1B 0.40806321131724876  m3~m1A 0.00019457625435640615
+m1A top-10 singular vals [125.36 119.38 117.32 110.11 108.11 104.29 102.74 101.75 101.21  99.07]  |cos(v_k, beta)| for k<10: [0.794 0.017 0.116 0.158 0.127 0.062 0.03  0.086 0.069 0.159]
+m1B top-10 singular vals [119.05 115.39 112.02 110.93 109.16 106.69 105.82 104.87 101.97 100.41]  |cos(v_k, beta)| for k<10: [0.386 0.112 0.298 0.126 0.026 0.116 0.02  0.086 0.074 0.193]
+m2 top-10 singular vals [116.43 110.87 108.12 104.99 102.78 101.52  98.67  97.35  95.12  94.55]  |cos(v_k, beta)| for k<10: [0.777 0.201 0.011 0.223 0.035 0.029 0.075 0.05  0.095 0.125]
+model_1 base 0: proj->b1fc1=0.517  b1fc1->b1fc2=0.631  b1fc2->b2fc1=0.530  b2fc2->b3fc1=0.449  b3fc2->head1=0.474  head1->head2=0.593  proj->b2fc1(skip)=0.437  proj->head1(skip)=0.310  (chance k/n ~ 0.0390625 or 0.01953125 )
+model_1 base 58: proj->b1fc1=0.556  b1fc1->b1fc2=0.636  b1fc2->b2fc1=0.537  b2fc2->b3fc1=0.486  b3fc2->head1=0.490  head1->head2=0.592  proj->b2fc1(skip)=0.468  proj->head1(skip)=0.305  (chance k/n ~ 0.0390625 or 0.01953125 )
+model_2 base 0: proj->b1fc1=0.532  b1fc1->b1fc2=0.654  b1fc2->b2fc1=0.582  b2fc2->b3fc1=0.513  b3fc2->head1=0.489  head1->head2=0.589  proj->b2fc1(skip)=0.447  proj->head1(skip)=0.318  (chance k/n ~ 0.0390625 or 0.01953125 )
+model_3 base 0: proj->b1fc1=0.038  b1fc1->b1fc2=0.021  b1fc2->b2fc1=0.041  b2fc2->b3fc1=0.034  b3fc2->head1=0.039  head1->head2=0.078  proj->b2fc1(skip)=0.038  proj->head1(skip)=0.038  (chance k/n ~ 0.0390625 or 0.01953125 )

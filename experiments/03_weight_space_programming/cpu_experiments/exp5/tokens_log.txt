@@ -1,0 +1,17 @@
+M1 {'max_abs_diff_vs_B0_embedding': 0.0, 'bit_exact': True, 'params': 4031744, 'cpu_ms_per_clip_fwd': 95.09582757949829}
+C1a {'max_abs_diff_vs_B0_embedding': 0.0, 'bit_exact': True, 'params': 396032, 'cpu_ms_per_clip_fwd': 0.10950446128845215}
+  self.encoder = nn.TransformerEncoder(layer, num_layers=num_layers)
+C1b {'max_abs_diff_vs_B0_embedding': 0.0, 'bit_exact': True, 'params': 4031600, 'cpu_ms_per_clip_fwd': 1.7230921983718872}
+C1c {'max_abs_diff_vs_B0_embedding': 0.0, 'bit_exact': True, 'params': 4031744, 'cpu_ms_per_clip_fwd': 71.08010768890381}
+pooled_emb(no tokens)                      cfg=('grad', 0.01, 32.0) cvVal 0.780->0.810 | TEST +0.5 pts (b=1 c=0 p=1.00) W1 +0.0 W2+ +1.0 | rand 0.44999999999999485 shuf -2.299999999999991
+token_stats(mean,max,std)                  cfg=('centroid', 100.0, 1.0) cvVal 0.780->0.790 | TEST -0.5 pts (b=0 c=1 p=1.00) W1 -1.0 W2+ +0.0 | rand 0.0 shuf -2.0000000000000018
+window_stats(mean,max of per-window emb)   cfg=('gn', 0.1, 4.0) cvVal 0.780->0.790 | TEST +1.0 pts (b=4 c=2 p=0.69) W1 +1.0 W2+ +1.0 | rand 0.10000000000000009 shuf -3.400000000000003
+M1_init_seed0                              cfg=('centroid', 0.1, 0.25) cvVal 0.780->0.790 | TEST -0.5 pts (b=0 c=1 p=1.00) W1 -1.0 W2+ +0.0 | rand 0.0 shuf -0.30000000000000027
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  return {"loss": float(loss), "grad_norm_readout": g_read, "grad_norm_upstream": g_up, "upstream_tensors_with_nonzero_grad": n_nonzero, "upstream_tensors": len(ups)}
+grad flow {'zero_init': {'loss': 0.636935830116272, 'grad_norm_readout': 0.16651366651058197, 'grad_norm_upstream': 0.0, 'upstream_tensors_with_nonzero_grad': 0, 'upstream_tensors': 89}, 'closed_form_init': {'loss': 0.5605840086936951, 'grad_norm_readout': 0.16170255839824677, 'grad_norm_upstream': 0.9217527508735657, 'upstream_tensors_with_nonzero_grad': 89, 'upstream_tensors': 89}}
+M1_init_seed1                              cfg=('centroid', 10.0, 1.0) cvVal 0.780->0.790 | TEST -0.5 pts (b=0 c=1 p=1.00) W1 -1.0 W2+ +0.0 | rand 0.0 shuf -2.500000000000002
+M1_init_seed2                              cfg=('grad', 1.0, 64.0) cvVal 0.780->0.790 | TEST +1.0 pts (b=2 c=0 p=0.50) W1 +0.0 W2+ +2.0 | rand 0.0 shuf -5.200000000000005
+C1a_init_seed0                             cfg=('centroid', 10.0, 1.0) cvVal 0.780->0.790 | TEST -0.5 pts (b=0 c=1 p=1.00) W1 -1.0 W2+ +0.0 | rand 0.0 shuf -2.0000000000000018
+C1b_init_seed0                             cfg=('centroid', 100.0, 4.0) cvVal 0.780->0.800 | TEST +0.0 pts (b=0 c=0 p=1.00) W1 +0.0 W2+ +0.0 | rand 0.0 shuf -4.699999999999993
+C1c_init_seed0                             cfg=('centroid', 0.1, 0.25) cvVal 0.780->0.790 | TEST -0.5 pts (b=0 c=1 p=1.00) W1 -1.0 W2+ +0.0 | rand 0.0 shuf -0.30000000000000027

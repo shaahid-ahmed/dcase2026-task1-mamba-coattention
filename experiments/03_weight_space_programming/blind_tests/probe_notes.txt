@@ -1,0 +1,700 @@
+0	A squeaky bathroom tap with water flowing in short bursts, likely including faucet sounds and pouring water.
+1	A short 120 BPM electronic synth loop with a cool, dubstep-influenced feel. It likely features layered synthesized sounds with bass-heavy production.
+2	A short audio clip of a single male evil laugh or cackle.
+3	A glass bottle falls onto the floor and breaks, with the sound of glass splintering and chinking in a slightly echoing space.
+4	A female voice speaks a short spoken message addressed to “asexton,” likely saying a variety of things in a conversational tone.
+5	An outdoor field recording of a dense Brood II cicada chorus, heard as a sustained, eerie drone with amplitude-modulated buzzing. A few birds are audible, and a faint pickup truck rumble appears near the end.
+6	A very brief audio clip of people speaking softly about a crossword puzzle, with mentions of letters, words, and clues.
+7	A short male English speech or announcer-style vocal clip with heavy remix effects. It likely features a voice recording altered with added effects and some background noise or room echo.
+8	A spooky organ melody plays in a circus-like style, creating a horror or carnival atmosphere. The short clip is loopable and has a rough, old recording quality.
+9	A very short female scream or yell, likely a quick horror-style vocal sound.
+10	An automated station announcement in Tarragona, Spain, likely for a regional express train to Barcelona, with stop information.
+11	A short mechanical sound of a Nikon D3300 camera’s built-in flash being lifted or raised.
+12	A short audio clip of a single scissors cutting or slicing sound.
+13	A railway station ambience recording featuring a station announcer and a train departing from the platform.
+14	A blender or mixer is running to make a smoothie or milkshake, likely with fruit and banana being blended with milk. The audio captures kitchen appliance sounds during the mixing process.
+15	A 30-second techno loop of single keypress shots from the Demonic Orchestra setting on the Arkham synth, at 150 BPM. It likely contains chopped, rhythmic synth hits suitable for looping.
+16	A short field recording from a windy natural area in Denmark with sparse winter bird sounds, including some geese and occasional other birds. Human voices and yelling are also audible, along with the sound of wind.
+17	A brief group vocal sound of many people saying “ping” together at the same time. It likely has a short, percussive, human-made drum-like quality.
+18	A soft, quiet female voice speaks soothing bedtime phrases in English, including “goodnight, darling,” “sleep well,” and “close your eyes and sleep.” The audio sounds like a gentle motherly whisper meant to relax someone to sleep.
+19	A short recording of medals being shaken together, producing repeated metallic clanking and clinking sounds. It has a rain-like cascade of metal pings and clangs.
+20	A basic rain ambience with raindrops falling on a roof or ground, creating a wet outdoor weather sound.
+21	A short field recording of a fiddle playing a melody.
+22	A short electronic synth sequence with a low-distortion, hard techno/trance feel. It likely features a driving beat, bass, and layered synths or strings.
+23	An 8.7-second drum loop featuring a tom-tom, ride, and snare variation at 120 BPM.
+24	The audio contains electric guitar sounds.
+25	A short loop-ready recording of a battery-powered electric drill, with the sound of the drill running.
+26	A short looping soprano saxophone melody is heard, likely a simple nonsensical sax phrase. The recording is mono and centered on the sax sound.
+27	A short 90 BPM synth loop with ambient, cinematic atmosphere, featuring layered piano, pads, drones, and drums. It has a sound-designed, looping electronic feel.
+28	A short toy piano sample with a single recorded note, likely played on a keyboard-like toy instrument. The audio contains a clean, isolated piano tone suitable for sampling.
+29	A short 90 BPM hip-hop drum loop with a swung rhythm, likely featuring a sequenced beat pattern.
+30	A field recording from Berlin Hauptbahnhof featuring trains and metros arriving and departing, along with station public announcements.
+31	Ambient hotel lobby sounds with a woman singing softly in the distance, likely featuring Japanese singing.
+32	A short klezmer-style improvisation featuring a pocket-clarinet and accordion.
+33	A binaural field recording of a CN Tower tour, featuring waiting for and riding the elevator up to the viewing deck. A tour guide speaks during the ride, with audible ear-popping and a small crowd in the observation area afterward.
+34	Early morning village ambience in a small forested village, with a barking dog, rooster, insects, and bird calls including swift, swallow, golden oriole, and sparrow. Occasional sounds from people in a nearby house can also be heard.
+35	A brief field recording inside a truck cab in Oure, Denmark, featuring a car radio that is out of tune. The audio contains swooshing, disrupted radio noise recorded in front of a fruit-processing plant.
+36	A very short voice fragment echoes four times in quick succession, each repeat fading until it becomes silent.
+37	A passenger train passes quickly through a wooded park, with natural outdoor reverb in the recording.
+38	A short field recording of a young man shouting something unintelligible in Spanish, with rhythmic elements and some singing.
+39	A short electric piano multisample note with a brief decay and slight vibrato. It sounds like a sampled EP tone intended for use in a sampler.
+40	A short audio clip of a loud laugh, likely a manic-sounding laugh from Minkie Pie.
+41	A single timpani hit at A#2, captured as a percussion one-shot. It likely contains a resonant orchestral timpani strike with natural room ambience.
+42	A short recording of a baby rattle being shaken, likely producing a light rattling sound.
+43	A short spoken clip in Spanish-accented English, likely a voice recording saying “INFINITE GROOVE RADIO DEFINING HOUSE MUSIC WITH GAVIN DUFFY.”
+44	A short abstract percussion loop built from field-recorded found sounds, likely featuring rhythmic percussive textures at 120 BPM.
+45	A woman with a strong Southern accent talks about plans for a horse being broken, while a dog pants and moves through the scene. The audio also includes outdoor pasture ambience.
+46	A sustained recording of an old, heavily detuned piano with a horror-like character, featuring lingering piano tones and string resonance. The sound is suitable for layered compositions and sampler use.
+47	A short audio clip of a small crowd applauding and clapping.
+48	A short excerpt of a marching band performance featuring bugles and drums, likely from a parade.
+49	A piece of paper is slowly being ripped apart, with tearing and ripping sounds.
+50	A short field recording of a windy outdoor atmosphere, with spooky ambient wind sounds around a building.
+51	A loud, angry shout telling someone to get off.
+52	A stereo field recording of a crowd outdoors at Wichita Riverfest with fireworks bursting during the opening celebration. The audio likely includes ambient crowd noise and fireworks sounds.
+53	A very short synthesized kick sound with various tweaked effects, likely featuring punchy percussion-like hits and related effect textures.
+54	A field recording from the Brough of Birsay in Orkney, likely featuring the sea and birds in a relatively calm coastal setting.
+55	A short vocal cheer made from the speaker’s voice recorded five times and layered together.
+56	A very short recording of a toy guitar being played, with separated individual notes.
+57	The audio contains repeated hammer strikes in a workshop setting. It likely features the sound of hammering on a hard surface.
+58	A lively mixed adult crowd of about 150 people cheers and yays in a wood-paneled room, creating a celebratory crowd reaction.
+59	A 3-year-old child is singing the German chant “10 kleine Fische” (“ten little fish”). The audio likely features a short, simple children’s song about fish.
+60	A field recording of a bus ride home featuring a man talking about current events. The audio likely includes ambient bus sounds and casual conversation.
+61	Footsteps on a wooden surface, likely a short foley sound effect for a game.
+62	A brief liquid splatter sound on a floor, with wet splash and spill-like impacts.
+63	A very short human vocal beatbox/percussion sound, likely a rhythmic hip-hop-style drum or kit hit.
+64	A field recording of Munich’s Rathaus-Glockenspiel chiming in Marienplatz, with the bell music and mechanical figures likely heard amid a nearby crowd. The audio also includes ambient tourist chatter and whistles from people nearby.
+65	A short recording of ocean waves breaking at a beach, with surf washing against rocks along the coast.
+66	A quiet organ note is played, centered on D#6, with a sustained, single-key sound. The recording has a soft, resonant chapel-like character.
+67	A processed hip-hop beat loop with multiple variations combined into one file, featuring heavy, punchy, percussive drum patterns. The audio likely includes glitchy, filtered, distorted, and breakbeat/drum-and-bass-style rhythmic elements.
+68	A field recording of Atlantic Ocean waves at the beach, with surf and underwater wave sounds. The audio likely features strong wave crashes and ambient ocean noise.
+69	A short ambient recording with background chatter and talking. It likely captures a general indoor atmosphere with low-level conversational noise.
+70	The audio contains close-up samples of cutlery rattling and striking inside a plastic Tupperware box, with rummaging hand movements creating metallic and plastic noises. It likely features short rhythmic hits from forks, spoons, and knives suitable for percussive use.
+71	A hard strike on a metallophone, producing a bright percussive tone. The clip likely includes pitched metallophone notes similar to glockenspiel or xylophone sounds.
+72	A short recording of a closed hi-hat drum hit from a heavy metal drum kit. It likely features a crisp, tight Zildjian Avedis Quick Beat 14" hi-hat sound.
+73	A single snare drum one-shot featuring a cross-stick strike on a 13-inch Pearl brass piccolo snare. It is recorded with close mics and a stereo XY pair, with the snares set tight and played at high pitch.
+74	A very short drum sample featuring an open hi-hat hit taken from the Amen break, likely part of a sliced breakbeat drum kit.
+75	A short clanking collision sound made by two clay pots striking together.
+76	A short electronic synth loop at 90 BPM, likely featuring layered synth sounds with a dubstep/electro feel and bass elements.
+77	A Spanish male speaker gives a speech about painting, discussing the relationship between color, sound, and words. The audio contains amplified spoken voice with moderate recording quality.
+78	A short 140 BPM dubstep bass loop featuring low sub bass and wobbling bass movement.
+79	A short recording of someone walking on grass, with audible footsteps from shoes.
+80	A brief conversation between a boy and a girl about going to dinner, recorded in a large kitchen.
+81	A close mono recording of a spray can being used, with a brief pressurized spraying sound. It features a hissy steam-like spray and fluid/air release noise.
+82	A short electronic soundscape with ambient, glitchy IDM textures, featuring tonal bleeps and blips, a resonant bassy backdrop, and a brief rhythmic melody.
+83	A binaural field recording of a railway station in Hanover, with ambient crowd and people sounds. It likely captures the general station atmosphere rather than train movement.
+84	A 120 BPM rhythmic metal percussion loop with a cinematic, dramatic feel.
+85	A short abstract percussion loop built from field-recorded found sounds. It likely features rhythmic, experimental percussive textures at 120 BPM.
+86	A short dubstep bass loop at 140 BPM, featuring low sub bass and wobbling bass movement.
+87	A clarinet plays a single sustained G#4 note, likely recorded as a clean multisampled tone.
+88	A very short orchestral stab featuring a Beethoven-style classical motif, likely sampled from an old recording.
+89	A single clarinet note, G-sharp3, is played and recorded as a monophonic instrumental sound. The clip likely contains a short sustained clarinet tone with noticeable timbre errors.
+90	A very brief phone conversation with a male voice saying goodbye in Spanish in an informal tone.
+91	A short synthesized trip-hop/hip-hop beat loop with aisha-style elements, likely featuring layered drums and synth textures.
+92	A short audio clip of a violin playing a tremolo on A4.
+93	A short 120 BPM drum loop with an industrial, EBM, and noise-oriented sound. It likely features a simple synthesized percussion pattern with raw, unprocessed drum tones.
+94	An 8-second four-bar electronic loop at 120 bpm with a minimal electro feel. It likely features a rhythmic, repeating synth-based pattern.
+95	A brief recording of a young female laughing happily.
+96	A single staccato trumpet note is heard, pitched at E#4. It is a short brass one-shot with a soft MIDI velocity.
+97	A raw, realistic kick drum recording from Dirty Tony’s kit pack, presented as a mixed four-mic kick drum sound.
+98	A large crowd is heard with bells pealing during Christmas celebrations in Seville, Spain. The recording captures an outdoor city scene with voices, people, and bell sounds.
+99	A very brief whispered voice clip with spoken letters or words, likely part of a crossword puzzle context. It sounds like a short utterance involving alphabet or clue-related speech.
+100	A male announcer-style voiceover delivers a short commercial or promotional speech. The clip presents a before-and-after remix with de-essing and other audio effects.
+101	A short closed hi-hat drum sample from a heavy metal drum kit, likely a crisp metallic hi-hat hit.
+102	Individual sampled notes from a Fender Rhodes Mark II electric piano, likely centered on the F#2 note. The audio contains a clean, direct recording of the Rhodes tine-and-tube piano tone.
+103	A short audio clip of a plucked harp sound with a wobbling or wavering effect.
+104	A breezy forest field recording from Rold Skov in Denmark, with wind moving through the trees and leaves. Birds and distant traffic are also audible.
+105	A short recording of a male voice saying “oh yeah” with a moaning, sensual tone.
+106	A field recording of wind shaking the leaves of a large poplar tree, with natural outdoor rustling sounds.
+107	Audio of basic Spanish phoneme pronunciations, likely a short sequence of spoken phonemes or syllables.
+108	A woman laughing.
+109	A short recording of tap water flowing from a sink, with a steady stream of water sounds.
+110	A short recording of water bubbling in a glass, with bubbling liquid sounds throughout.
+111	A very short 180 BPM drum fill loop, likely featuring drum machine percussion.
+112	An 18-second audio clip of chime bells playing “Maria’s Dream,” presented uncut.
+113	A short spoken monologue or dialogue by a young female voice, likely a scripted vocal performance.
+114	A loud thunderstorm sound recording with sharp thunder cracks, deep bass rumbles, and rain. It likely includes heavy rain or splashing water with a pitter-patter texture.
+115	A short 90 BPM hip-hop-style loop with a vinyl noise texture.
+116	A short looping string ensemble passage with a classical orchestral feel.
+117	A recording from between two wagons on a German ICE train, featuring strong train vibration and rumbling. It likely captures the mechanical motion and low-frequency noise of the moving train.
+118	A very brief whispered voice clip with spoken letters or words related to crossword puzzle solving. It likely contains a short utterance about letters, clues, or a puzzle.
+119	A short blurred electronic drum loop with percussion and rhythmic electronic beats.
+120	A sustained, detuned piano recording with an old, horror-like character, featuring lingering tones and string resonance. It likely contains a single piano note or chord held long enough to emphasize the out-of-tune, atmospheric sound.
+121	A raw field recording of someone strumming the strings of a broken piano, producing metallic, resonant piano-string sounds. The audio likely captures improvised experimental tones from the damaged instrument.
+122	A short field recording of many people gathered in a tent, with overlapping chatter and voices. The audio likely includes adults and children talking, laughing, and ambient rain sounds.
+123	A short audio clip of an electric bass playing a simple bass sound or phrase.
+124	A short hard electronic loop with a melodic, weird pattern at 128 BPM.
+125	Audio of a squeaky automatic hotel door opening and closing, with nearby hotel background noise.
+126	A single sustained trumpet note at D#5 is heard, recorded cleanly as a monophonic instrumental sample. The clip likely features one note played at a fairly strong dynamic level.
+127	A very short daxophone sample featuring a gliding downward pitch on a wooden idiophone, likely produced by friction.
+128	A short, soft snare drum hit from a drum set, likely a piccolo snare.
+129	A short soft electronic piano piece at 96 BPM, featuring gentle notes played on an electric piano.
+130	A bass-heavy audio clip titled “Maria’s Dream” with a “kriminal bass” sound, presented as an uncut 30-second segment.
+131	The audio contains sounds of a power drill operating, likely with a brief burst of drilling noise.
+132	A short lo-fi drum loop at about 91 BPM with crunchy, processed breakbeat feel. It features recorded live drums with added reverb, compression, and distortion for a gritty, vintage-style sound.
+133	A young female voice says, “This is nothing but random noise!” in a strident, medium-pitched tone. The clip is a brief spoken vocal recording.
+134	A brief recording of a real female laugh.
+135	A very short, high-pitched cartoon-style laugh or voice clip with a chipmunk-like, hyper, funny sound.
+136	A close-recorded air conditioner sound with a smooth whirring, whistling, and howling airflow. The audio likely features steady ambient vent noise with a swirling, windy character.
+137	A short audio clip of acoustic guitar harmonics, likely processed into a compressed, abstract musical texture.
+138	A short 120-bpm ambient drone loop with a rhythmic, droning texture and heavy reverb. It likely sounds like a looping atmospheric background bed with subtle rhythmic movement.
+139	A short hardstyle/hardcore remix featuring a vocal sample of a man saying “base,” with heavy bass and kick-driven beats.
+140	A short sequenced breakbeat drum loop at 87.5 BPM with a live, club-style percussion feel. It likely features punchy beats and breakbeat rhythms suited for pairing with a bassline.
+141	A short hardstyle kick and bass pair with a pitched, distorted kick and reversed choir-sample elements, processed with stereo effects and reverb. It loops at about 140 BPM.
+142	A female voice speaks numbers in English, likely counting from 0 to 20.
+143	A door is knocked on, followed by someone answering. Background traffic is audible, suggesting an outdoor urban setting at night.
+144	A field recording of emergency vehicle sirens captured while traveling between lakes at night. The audio likely includes sirens heard through a homemade hydrophone in freshwater lake surroundings.
+145	The audio contains close-up zipper sounds, with the zipper being opened and closed in different ways. It likely features the rustling mechanical noise of a zipper on clothing or a backpack.
+146	Individual sampled notes from a Fender Rhodes Mark II stage piano, recorded directly from the harp. The clip likely contains a clean electric piano note with a warm tube-preamp character.
+147	A looping ambient wind sound with a creepy, eerie, and haunted atmosphere. It likely features howling, blowing wind meant to evoke a spooky or sinister scene.
+148	A cello plays a single B2 note, with a decrescendo in dynamics over the short clip. The sound is a monophonic instrumental recording captured with a Neumann U87 microphone.
+149	A short recording of an upright Choiseul piano multisample, likely featuring a single piano note or sample. It is recorded with a Zoom H4n.
+150	A short recording of a woman laughing, likely a real laugh captured from a narration mistake.
+151	A short one-shot sample of a harmonic played on a Yamaha Eterna classical acoustic guitar. It features a single plucked harmonic tone with velocity-layered recording detail.
+152	A short recorded Skype voice message from Marisela, a woman from Mexico, speaking during a call.
+153	A short shaker percussion sound with a bright, treble-heavy texture.
+154	Automated station announcements in Spanish recorded at La Colina station in Spain.
+155	A recording of fresh water being poured slowly into a tall glass, with bubbling liquid sounds.
+156	A man speaks a short phrase, saying “OK, here we go!”
+157	Audio of food cooking on a stove, with a pot boiling in a kitchen.
+158	A short audio clip of an upright double bass playing a stopped Bartók-style note, likely with a plucked acoustic bass tone and some room ambience. It may also include brief bass performance noises such as string slides, slaps, or a knock on the instrument body.
+159	An electric circular saw running and cutting wood, with the sound of a motorized carpentry tool.
+160	A short trip-hop style acoustic drum loop is heard, likely featuring a repeating percussion pattern with a laid-back, rhythmic groove.
+161	A low-level field recording of raindrops and wind with ambient outdoor noise. A woman is talking on the phone in the background.
+162	A baptism ceremony in a household in Bamako, Mali, with women, children, voices, talking, music, and festive ambient sounds. The recording likely includes outdoor or household activity and walking sounds.
+163	A short recording of a sewing machine, likely featuring the sound of industrial machinery operating.
+164	Audio of basic Spanish phoneme pronunciations, likely a short sequence of spoken phonemes or syllables.
+165	A short robotic voice clip speaking a common command or keyword for an interface or application.
+166	A field recording of a river or stream beside a road in the Harz Mountains, with the water sounding like white noise. A few cars pass by in the background.
+167	A very short trumpet recording featuring an extended technique, likely a metallic bell or knuckle-like sound. The clip is labeled as the right-channel version of a performance by David Bithell.
+168	A short Foley sound of a mirror shattering into glass fragments, with a sharp breaking impact. It could also be heard as a window breaking.
+169	The audio contains the sound of windows being broken indoors, with glass breaking from various objects. It also includes scratching sounds.
+170	A single thunder clap followed by rain during a storm, with a slightly distorted peak.
+171	A short sound clip featuring a horse galloping, with wind and bird sounds in a polar or cold outdoor setting.
+172	A lush ambient pad soundscape with organ-like tones and spacious, sustained textures. It features a noisy attack that quickly fades into a long, evolving sustain.
+173	Short sounds of screws, nails, and other small hardware rattling and clinking inside a plastic toolbox.
+174	A young female voice repeatedly says “nooo, no” in a shrill, medium-pitched tone.
+175	A short recording of button chord samples from a brown plastic wind organ, with a concertina-like sound driven by a fan blowing the reeds. The clip is in F major.
+176	A short djembe drum loop with rhythmic percussion. It likely contains a brief training-style sample of a tambour djembe recording.
+177	A short 120 BPM percussion drum loop with a steady rhythmic groove, likely featuring HammerHead-style drum sounds.
+178	A field recording of water running through pipes in a large basement, with drainage and hose-like water sounds.
+179	A brief field recording of a single wave lapping onto the shore of a lake, creating a natural water ambience.
+180	A short kitchen sound clip featuring a microwave door opening and closing, with a plastic button press or latch click.
+181	Ambient audio of a Denver 16th Street shuttle/light rail ride, with train movement, door sounds, and a bell or dinging. Faint chatter and other rail transit sounds are also present.
+182	A short robotic voice clip with spoken interface-style commands and keywords, likely including words related to commands, applications, and computer systems.
+183	A field recording of an airport terminal at Washington Dulles, likely capturing ambient terminal sounds and activity.
+184	Field recording of cars passing by on a narrow road, with outdoor wind and road ambience.
+185	A short clip of an electric shaver with repeating motor-like metallic sounds, along with metal bar, bass string, and metal tank noises.
+186	The audio contains footsteps walking on crunchy gravel outdoors.
+187	A short 90 BPM instrumental groove in D minor with a weird harmony, featuring funk/hip-hop-style riffs and tenor sax. It sounds like a construction-style loop or backing phrase meant to drop into a mix.
+188	A backyard field recording with birds chirping throughout and cars passing by on a nearby main road. The scene captures a mix of natural bird sounds and urban traffic ambience.
+189	A very short percussive loop made from edited field recordings of thunder, with a thunder-like, rhythmic sound texture.
+190	A very short synthesized kick sound with tweaked parameters, likely producing a punchy percussion hit and related effect-like variations.
+191	A short recording of an upright double bass playing a stopped finger-plucked note, with some room ambience. It may also include brief bass performance noises such as a slide, slap, or body knock.
+192	An automated station announcement in L'Hospitalet de Llobregat, likely for a Rodalies train to Mataró.
+193	A field recording of birds singing in a pine forest near Las Pardillas in southern Spain, with wind moving through the trees. Cars pass in the background around 1:00 and 4:30.
+194	A zipper being opened or closed, recorded at slow, medium, and fast speeds.
+195	A spoken vocal recording of someone counting numbers zero to ten in a computer-like voice, using inhaled speech. The clip likely includes breathy counting with some vacuum-tube ambience or related experimental sound.
+196	The audio contains paper being torn, with tearing sounds in different durations.
+197	A short spoken clip of a weary, dejected male voice saying “Perfect Timing” in a British accent.
+198	A short looped sound of air being blown across a bottle, producing a flute-like wind-instrument tone.
+199	An ambient organ-like pad soundscape with a spacious, sustained tone and a noisy attack that quickly fades. The clip likely features a smooth, evolving synth pad with a long sustain.
+200	A very short trumpet recording featuring an extended technique with valve clicks and a brief downward gesture. The clip likely contains a single short, soft-to-loud articulated sound rather than a sustained melodic passage.
+201	A field recording of a skateboarder practicing tricks at a municipal park in Granollers. The audio likely includes skateboard rolling and impact sounds in a hot outdoor setting.
+202	A single sustained trumpet note at D#5 is heard, recorded as a clean monophonic instrumental sample. The clip likely focuses on the overall sound quality of that one note.
+203	A very short, faint hi-hat-like click from a circuit-bent Kawasaki toy drum machine.
+204	A young female voice says, “that is so not funny,” in a shrill, annoyed tone.
+205	A very short synthetic button press sound with a swishing, hi-tech feel.
+206	A baseball crowd at a ballpark cheers and then reacts with a disappointed “aw” after a foul ball.
+207	A single gong stroke on the daluo, a Chinese percussion instrument used in Beijing Opera ensembles. The clip contains one brief, resonant metallic удар-like sound.
+208	A short field recording of water trickling through indoor plumbing, captured from inside a university building. The audio likely features close, atmospheric pipe and water sounds.
+209	A very short synthetic button click or press sound, with a hi-tech ambient feel.
+210	Fast, rhythmic typing on a mechanical keyboard as an English passage is entered at high speed.
+211	A short synthesized kick sound with various tweaked effects, likely featuring punchy percussion-like hits and related effect textures.
+212	A muted, overdriven electric guitar note is played on a Gibson SG through a Marshall amp/effect setup. The clip features a palm-muted D1 note with a heavy electric guitar tone.
+213	A short recording of an adult woman’s phone conversation interjections, featuring chuckling, laughter, and spoken reactions like “Tickled I heard that.” It sounds like a brief, humorous one-sided phone dialogue with giggles and conversational vocalizations.
+214	A short audio clip of a wild scream or shouted yell.
+215	The audio contains the sound of water flowing steadily from a tap.
+216	A quiet field recording of traffic with several cars passing in front from right to left. The audio likely captures a calm street environment in Seoul, Korea.
+217	A bassoon plays a short G-sharp 3 note with a staccato attack and non-vibrato tone. The note is performed at a mezzoforte dynamic.
+218	A short recording of an elderly man clearing his throat and spitting, with a phlegmy, revolting sound.
+219	A short, real acoustic button press or switch click sound.
+220	A short tambourine percussion sample with a shaking loop sound.
+221	A short synthesizer clip featuring a polyphonic organ-style patch with a Nord Lead virtual analog sound. It likely contains sustained organ-like tones sampled across the keyboard range.
+222	A short synthetic xylophone sound effect with a cartoon-like feel, suitable for animation or comic scenes.
+223	A short outdoor recording of dry leaves rustling and moving on pavement in a light breeze, with occasional creaking sounds.
+224	A field recording of people walking on mechanical stairs in a metro station, with footsteps and a suitcase rolling or being carried nearby. The ambience suggests an urban transit setting in Seoul, Korea.
+225	Street ambience from a pedestrian street in Seville, with an accordion player and people talking. The recording captures a soundwalk atmosphere with city noise and ambient street sounds.
+226	An audio clip of a sewing machine operating, with mechanical industrial sounds.
+227	The audio contains coins rolling, dropping, and clinking on a wooden table, with several brief impacts and movement sounds.
+228	A short recording of a hand saw cutting through wood.
+229	A short edited tambourine multihit sample with several quick tambourine strikes.
+230	A short field recording of bedsheets, likely capturing the sound of fabric rustling or being handled.
+231	A very short close-up recording of a microwave door being closed, with a brief mechanical click or thud. The sound is captured as a campus field recording in an indoor setting.
+232	A very short audio clip of a broken home keyboard producing instrument-like chord sounds, likely a lo-fi sample.
+233	A single sustained oboe note with vibrato, played at D6.
+234	A gentle, deeply textured ambient pad with a spacious synth-like texture. It features granular, multisampled sound layers that create a soft, evolving atmospheric tone.
+235	A spacious ambient pad sound with an organ-like, multisampled character and a soft soundscape feel. It features a noisy attack that quickly fades into a long sustaining tone.
+236	A dusk field recording of a night-hawk calling over town, with faint distant traffic and occasional wind in the trees.
+237	A brief Tokyo metro train announcement is heard, likely from a train driver or station speaker. It contains spoken transit information in a railway or subway setting.
+238	An automated station announcement at Inca station in Mallorca, likely giving train information for platform 1 and destination Manacor, with a passing train audible in the background.
+239	A field recording of a road in Naebang, Seoul with medium-low traffic, including cars and a motorbike engine. Some people are also walking and talking in the background.
+240	A short orchestral percussion ratchet sound, likely a small ratchet special-effect sample.
+241	The audio contains the sound of high heels walking on carpet, with soft footstep impacts and fabric-muted movement.
+242	Three people are laughing together, including both male and female voices. The clip captures a brief burst of shared laughter after a funny response from a friend.
+243	Clinking teacups are heard being tapped together, producing a light dinging and ringing sound.
+244	A short single-note trombone buzz in the A#1 range, with a brass tone and a sustained one-shot sound.
+245	A single struck 18-inch Zildjian A Custom cymbal hit, played with the tip only. The clip likely contains a short, bright cymbal crash and decay.
+246	A short kitchen sound effect featuring a squishing or squelching dish or pan noise.
+247	A sustained trombone note is heard, playing G2 with a warm brass tone. The clip is a single-note orchestral sample with a steady, held sound.
+248	Outdoor wood-cutting sounds of thick tree branches being chopped with a medium-length axe on a concrete block in a garden. It also includes thinner pieces of wood being dropped onto a tiled patio floor.
+249	A short field recording of a sack being shaken, likely capturing the rustling and shifting sounds of its contents.
+250	A field recording of strong wind rustling through a suburban silver birch tree, with leaves and branches moving in an autumn evening atmosphere. It likely contains natural wind noise and ambient neighborhood background sound.
+251	The audio contains a brief sound of glasses clinking together.
+252	A nighttime outdoor ambience recording from Praia Branca, Brazil, featuring a dense chorus of insects. The soundscape has an electronic-like quality created by several kinds of insect calls.
+253	A short glitchy remix loop with hip-hop, jungle, and trip-hop influences, built around bass, drums, claps, and various pinging or pong-like hits. It likely features chopped rhythmic effects and layered percussive sounds throughout.
+254	A short Roland TR-909 tom drum sample, likely a middle tom hit.
+255	Hard rain falling into a puddle, with steady dripping and splashing precipitation sounds.
+256	A short acoustic button press or switch click sound.
+257	A field recording of a horse grazing, with chewing sounds throughout. Around 12 seconds, the horse snorts, with ambient marshland nature sounds in the background.
+258	A deep-space ambient drone with a long reverb tail and sustained atmospheric noise. The audio likely features evolving, spacious textures with heavy reverberation and subtle pitch-bent movement.
+259	A field recording of ocean waves at Pacific Beach in the evening, with steady beach surf sounds.
+260	A short funk and hip-hop style instrumental featuring a heavily processed Rhodes piano with a 1970s soul feel.
+261	A short stereo recording of a prepared piano low string, wrapped in paper towel and struck with a hammer, producing a detuned percussive piano tone.
+262	A very short acoustic button press or switch click sound.
+263	A short recording of a ceramic plate being displaced or moved, likely producing a brief clink or scrape.
+264	A single violin note, G-sharp3, is played and recorded as a monophonic instrumental sound. The note is performed with intentionally uneven or poor dynamics.
+265	A 120 BPM loop of eerie, distorted synth stabs in G minor with a dark techno feel and heavy reverb. It likely features repetitive, highway-like electronic hits with a horror-tinged atmosphere.
+266	A short ambient sci-fi soundscape with dark, cinematic electronic textures and processed synth noise. It features an evolving futuristic, alien atmosphere.
+267	A very short recording of gas bottles in a hospital setting, with metallic percussion-like sounds and a gong-like resonance.
+268	A brief sound of a sewing machine, likely featuring the mechanical hum or stitching noise of industrial machinery.
+269	A short recording of a female voice laughing in a strange, odd way, with some nonsensical talking before the laugh.
+270	A field recording of small fireworks and pyrotechnic bangs being set off by families with children in a neighborhood square on New Year’s Eve. The audio likely captures a brief series of explosions in a town or city setting.
+271	Ambient field recording from a darts bar in Tokyo at night, with room ambience, electronic darts sounds, and Japanese-language background chatter. The later part includes loud background music and strong air-conditioner noise.
+272	A 30-second field recording from inside a Line 314 bus in Buenos Aires, Argentina. It likely contains the ambient sounds of a bus ride, including vehicle motion and interior passenger noise.
+273	A recording of a cello playing a single A3 note. The note is intentionally performed with bad dynamics.
+274	A single short burst of a pneumatic drill starting up, with a sharp mechanical motor sound. It suggests a brief metalworking or tool-use sound effect.
+275	The audio contains the sound of heavy rain heard from inside a car. It likely features pouring water with a close, enclosed ambience.
+276	A silver quarter is dropped onto a desk, producing a brief coin sound.
+277	A 30-second guitar loop with a blues feel at 80 BPM, centered on an F chord. It likely features rhythmic guitar strumming or picking for soundscape creation.
+278	A distorted guitar plays a chord shape on the 5th string 3rd fret and 4th string 2nd fret with a down strum. The clip likely features a short rhythmic guitar chord hit or pattern.
+279	A field recording of a train crossing at the Georgetown Loop Railway in the Rocky Mountains of Colorado, with train sounds and crossing bells.
+280	A short drum fill with a rock/punk-rock feel, featuring a rhythmic percussion loop or beat.
+281	A short sound effects soundscape created by manipulating recorded samples. It likely features layered, experimental audio textures and ambient sonic processing.
+282	A calm rural soundscape with birdsong and bird chorus over open meadow fields in the countryside. Near the end, a church bell rings in the distance.
+283	A single sustained tenor saxophone note, B4, recorded as a monophonic instrumental sound. It is intentionally played with bad dynamics.
+284	A brief knife slashing sound in flesh, with a sharp cutting or slicing effect.
+285	A short audio clip of harmonic tones modulated by the amplitude of a male speech sample. It likely contains speech-like rhythmic vocal modulation over a harmonic sound.
+286	A short looping piano piece with a creepy, horror-themed atmosphere. It likely features eerie, suspenseful piano tones suited for thriller or Halloween ambience.
+287	A single flute note is heard, played at D-sharp5. The clip is a monophonic instrumental recording with an intentionally thin or low-richness tone.
+288	A short lo-fi piano tape sample with a vintage, mellow sound.
+289	A distorted guitar plays a standard E5 power chord, with the open low E string and the A and D strings fretted at the 2nd fret. The chord is strummed downward.
+290	A street crowd in Kuala Lumpur cheering during a football World Cup viewing, with excited reactions after Italy equalized against France. The audio likely contains lively crowd noise and cheering in an outdoor public gathering.
+291	A loud piano note is played on a Steinway grand piano, recorded in stereo. The clip likely captures a single struck note with natural room resonance.
+292	An offstage person says “Thank you very much,” followed by enthusiastic audience applause and cheering in a small concert hall.
+293	A short 4-bar drum loop with reverb, likely from a hip-hop-style track. It is part of a set of loops from an On Road project at 125 BPM.
+294	A very short glitchy electronic sound clip with random digital artifacts and experimental sound manipulation. It likely contains an abstract, unexpected outtake from an algorithmic synth session.
+295	A short sound of frozen lettuce being ripped or torn apart, with a dry, clean tearing texture. The clip includes a noticeable fade in amplitude followed by a brief boost at the end as the final separation occurs.
+296	A short sound effect of glass breaking and shattering, with shards and a smashing impact.
+297	An ambient electronic soundscape with glitchy IDM-style textures, melodic synth strings, and rhythmic MIDI patterns. The audio likely features layered Nord Lead 2 synth tones with a moody, background atmosphere.
+298	A short field recording inside a campus bar/cafeteria, featuring microwave sounds amid voices, crowd noise, and general room ambience.
+299	A field recording of house painting, featuring the sound of rolling paint onto a wall with a paint roller and tray. It includes bumps and clanks along with sticky latex application sounds.
+300	A short synthesized bass bloop sound, likely a multisampled synth note with a deep sub-bass character.
+301	A brief piano sound is heard, likely a single or short piano note/chord.
+302	A sliding window is opened in a suburban field recording, revealing birdsong from magpies, noisy miners, and parrots. The audio also includes a brief cracking or pinging sound from a metal roof expanding in the sun.
+303	A single trumpet note, A-sharp 4, is played with a tremolo and pronounced dynamic variation. The clip is a short monophonic instrumental recording.
+304	An excited male soldier shouts “Whoo!” in a loud celebratory voice. The clip captures a brief military training shout or cheer.
+305	A short field recording from a children’s sound workshop in Poznań, featuring a trembling dog and voices, including a child’s voice.
+306	A single sustained violin note at C#6 is heard, recorded as a monophonic instrumental sample. The clip focuses on the overall quality of that one note.
+307	A short glitchy audio clip with synthetic speech, scratching, and beatbox-like rhythmic vocal sounds. It likely features a distorted male voice fragment with a repeated phrase or vocal snippet.
+308	A field recording of children playing outdoors with nearby speaker announcements. The audio likely includes screams, footsteps, birds, and spoken information in Korean, English, Chinese, and Japanese.
+309	A very short synthetic button click or press sound, with a clean hi-tech switch-like feel.
+310	A very brief whispered voice clip saying “M-p,” likely part of a crossword or puzzle-related recording. It contains whispered speech with letters or words being spoken.
+311	A short clip of evil male laughter, suited to a horror or fantasy game atmosphere. It sounds menacing and sinister, with a frightening, devious tone.
+312	A field recording of rain with occasional thunder and birds chirping in the background.
+313	The audio likely contains the sound of an antique clock, with ticking and possibly chimes or mechanical clock movement.
+314	The audio contains several zipper opening and closing sounds, likely from clothing or a backpack.
+315	A short lo-fi piano tape sample with a vintage, mellow sound.
+316	A solo violoncello plays a sustained B3 note with a tenuto attack and non-vibrato tone. The performance is at a mezzoforte dynamic.
+317	A street band is performing in Hongdae, Seoul, with English songs playing in the background. People are clapping, and there is talking in Korean.
+318	A 4th of July fireworks finale with loud fireworks bursts and crackles, accompanied by crowd noise and a few personal fireworks. The recording captures an outdoor gathering atmosphere with miscellaneous ambient sounds.
+319	A kitchen recording with the sound of a ventilation hood running over pan-frying, likely including sizzling cooking noises.
+320	A male British voice speaks a number or short numeric phrase for a talking calculator. The clip is a brief spoken number sound used in a calculator app.
+321	A field recording of swifts singing loudly while flying on a very hot summer day during breeding season. Faint street noise is also present.
+322	An 8-second processed breakbeat drum loop at 120 BPM, featuring the classic “Apache” hip-hop sample with a punchy old-school rhythm and snare accents.
+323	A short hip-hop drum loop with a 160 BPM feel, likely featuring a tight rhythmic drum pattern.
+324	A field recording of a car windscreen wiper moving in the rain, likely with the repetitive swishing sound of the wiper mechanism.
+325	A short electric guitar loop with a melodic training-style recording, likely a brief repeating sample.
+326	A binaural synthesized texture with ring modulation, likely featuring layered synth tones and a looping, multisampled structure. The audio appears to span a wide pitch range with notes arranged in minor thirds.
+327	A male British voice speaks numbers for a talking calculator, likely a short spoken number prompt or digit sequence.
+328	A short downtempo, funky processed loop with a deep, banging feel and a 77 BPM pace. It features layered, rain-like sound processing and an abstract, puzzle-like electronic texture.
+329	A short, silly recording of a female voice speaking in a strange, excited tone and mentioning “Mr. Penis.” It sounds like playful, weird talk with some yelling or exaggerated speech.
+330	A short audio clip of a malevolent, evil-sounding laugh with a sarcastic tone.
+331	A windy field recording from a truck cab near Kolding, Denmark, with the sound of grass and trees swishing in the wind. In the background, there is loading activity at a fruit farm, including redcurrants being loaded.
+332	Ambient field recording of a busy market street in Bamako, Mali, with people talking and walking. The audio likely captures street voices and general market activity.
+333	The audio contains a garbage disposal grinding wet food in a kitchen, with a motorized grinding sound.
+334	A short, fast improvised percussion loop at 130 BPM with a groovy, rhythmic beat. It features percussive hits made from everyday objects such as bottles, pipes, metal, plastic, and other found items.
+335	A short field recording from the Miami Metro Zoo featuring an interactive kiosk speaking about rainforest-related information. The audio likely includes ambient zoo sounds and spoken informational content.
+336	A slowly evolving ambient drone pad with lots of movement and a dark, eerie horror-like atmosphere. It sounds like a layered soundscape or multisample pad intended for sampler use.
+337	A short recording of a maraca being shaken a few times, producing a rattling percussion sound.
+338	A whispered game dialogue line asking, “What’s this guy up to?”
+339	A field recording from inside a truck cab featuring a steady drone and noise produced by an electric converter.
+340	A short street recording in Quito, Ecuador of women singing Krishna chants, accompanied by percussion and drums.
+341	A short multisampled basic saw wave note, likely a C2 pitch, with a slightly low-pass filtered tone and a bit of delay.
+342	A double-bass plays a sustained C-sharp in the second octave with tenuto articulation and vibrato. The note is performed at a mezzoforte dynamic.
+343	A short clip of a boy and girl laughing together, with the girl’s laughter more prominent. It sounds like a live-recorded moment during an interview.
+344	A small electrically powered boat slowly passes through a narrow city river, creating calm motor, propeller, water, and echoing wall-reflection sounds. The recording captures an atmospheric riverside ambience with waves and occasional contact against the river walls.
+345	A short processed electric guitar riff loop with a vinyl-like effect.
+346	An automated station announcement in Salou, Spain, likely heard over a train station PA system. The audio includes some wind noise in the background.
+347	A short 110 BPM dubstep bass loop with a wobbling 1/8-note rhythm, featuring a heavy processed synth bass sound. It likely contains descending LFO modulation with sine and saw wave movement, creating a wobble/wub effect.
+348	A short stereo recording of a Steinway grand piano being played. It likely features a single piano note or brief piano sound sample.
+349	A very short audio clip featuring a cup and saucer, likely with a light clink or placement sound.
+350	A short melodic harp-like performance on the Swarmandal, featuring Indian-style strings with plucked and strummed melodic phrases. The clip likely contains a brief riff or melody with a warm, ethnic tonal character.
+351	The audio contains close-up samples of cutlery clattering and rummaging in a plastic Tupperware box, including sounds of forks, spoons, and knives hitting each other. It likely features short metallic and plastic percussive noises suitable for rhythmic use.
+352	A clarinet plays a G5 note, with an intentionally rough attack that produces a multiphonic-like sound. The clip is a short monophonic instrumental recording.
+353	A spacious ambient pad soundscape with organ-like tones and a soft, noisy attack that quickly fades into a long sustain. It likely features layered, evolving synth textures with a calm, atmospheric feel.
+354	A sustained trumpet note with vibrato, played at E#4. The clip is a single brass instrument tone with a steady, expressive orchestral sound.
+355	A short electronic dance loop with a hard techno/trance feel, featuring a synth melody and progression over bass and beat. The sound includes distorted, phased, and flanged synth textures with bent-note effects.
+356	A single violin note, C6, is played as a monophonic sample. The performance is intentionally articulated with bad dynamics.
+357	A short looping piano-like synth phrase with reversed processing and echo, creating a sad, emotional atmosphere.
+358	The audio contains a short sequence of удар-like beat or hit sounds, likely percussive impacts. It has a recorded, processed sound with some low-frequency filtering.
+359	A short vocal clip of a woman speaking a playful line: “Your mama’s favorite dj, dj L.A.”
+360	A woman is laughing, with her voice heavily processed using granular synthesis and Karplus-Strong resonator filtering. The audio likely features a transformed, textured laughing voice.
+361	A very short clip of clean, funky guitar notes on a Strat-style electric guitar, with muted and fretted note articulation. It has a bright, dry tone suited to disco or funk.
+362	A 4-channel field recording of a city center crowd with traffic sounds in Bergen. It likely contains ambient urban noise captured in surround sound.
+363	A quick, close recording of a standard deck of playing cards being shuffled.
+364	A metal tool is dragged across a concrete floor, producing a short scraping sound.
+365	A brief recording of water sloshing and splashing inside a bottle as it is jostled, with a swishing liquid sound.
+366	A very short trumpet extended-technique sound, likely a breathy click or valve articulation, with a low dynamic.
+367	An automated station announcement in Dutch at L’Hospitalet de Llobregat, likely for a Rodalies train to Maçanet-Massanes. It includes train departure information and a gong sound.
+368	A short urban soundscape evoking a European city like Amsterdam, with bells and street-organ-like musical textures. It includes a phasing effect and has a synthetic, designed quality.
+369	A short field recording of a china bowl being thumped on the side with a finger, producing a clear percussive ringing sound.
+370	A 120 BPM rhythmic drum loop with heavy distortion and a long spectral delay tail. It likely features a repeating electronic percussion pattern with a spacious, processed sound.
+371	A creepy whispered synthetic voice is heard, with a dark, horror-like tone. The audio is brief and dry, with a lo-fi artificial quality.
+372	Individual sampled notes from a Fender Rhodes Mark II electric piano, likely a single C#1 note. The audio contains a direct recording of the instrument’s tine-based keyboard tone.
+373	A short seaside field recording with ambient water and people sounds, featuring a loud, silly laugh in the background.
+374	A single snare drum hit from a 14-inch Tama birch snare, played at medium-high pitch with tight snares. It is a close-miked multisample recording of the drum’s batter and snare-side heads.
+375	A short 77 BPM drum-and-percussion loop with a rhythmic machine-like beat and added distortion/effects.
+376	The audio contains the sound of fingers being clicked, with cracking joint sounds.
+377	A short staccato tenor trombone note at A#2, played as a single brass sample.
+378	An 8-second electronic drum-and-bass loop at 120 BPM with a bouncy, rhythmic groove. It likely features glitchy beat elements and a house/trance-influenced hip-hop feel.
+379	A brief group sound of about 40 people making a synchronized biting or snapping teeth-like noise together. The clip likely includes a sharp crack or snap with voices or crowd ambience.
+380	Birds chirp over the sounds of children playing and talking in a park. Traffic can be heard in the background.
+381	A short audio clip of someone retrieving a pair of keys from inside a small cupboard, with faint key jingling sounds.
+382	A female voice speaks a short phrase related to roulette, likely mentioning the number twenty-three and the color red.
+383	A hydrophone recording captures water filling an empty washbasin from a faucet, with dribbling and flowing water sounds heard underwater.
+384	A short clean male human voice vocalization or spoken sound effect. It is suitable for game characters and other fantasy or RPG-style voice use.
+385	The audio contains strong wind and stormy gusts.
+386	A short synthesized bass tone with an acid-like character, featuring squelchy, filtered, and distorted electronic sound.
+387	A short synthesized waterdrop sound effect with a clean, percussive drop-like tone and a bit of reverb. It likely sounds like a brief notification or game-style water drop.
+388	A single hi-hat cymbal one-shot sample, likely a struck bow hit with velocity variation. It features a special-effects cymbal stack with a bright, metallic cymbal tone and natural decay.
+389	A single violin note, F6, recorded as a monophonic instrumental sample. The clip captures the note’s overall quality, including an intentionally played bad attack/rebound.
+390	A short recording of two young men speaking Portuguese at Trindade metro station in Porto. They are discussing what sound they would contribute to a World Music Day installation.
+391	A self-recorded tambourine percussion loop at 150 BPM, likely featuring a repeating tambourine rhythm.
+392	A brief audio clip of people speaking softly while working on a crossword puzzle, with mentions of letters, words, and clues.
+393	A short abstract percussion loop built from field-recorded found sounds, likely featuring snared, percussive textures in a repeating pattern.
+394	The audio likely contains a dog walking in a city park, with panting and walking sounds.
+395	A clean electric guitar single-string sample played on the A string at the third fret, producing a C note.
+396	A nighttime field recording of a thunderstorm with ambient rain and thunder, featuring a very loud, close thunderclap or blast that shakes the house.
+397	A short electronic bass loop at 140 BPM with a driving big beat/breakbeat feel. It likely features a synth bass pattern suited for techno, trance, or dance production.
+398	A field recording of sand martins along the banks of a river, with natural bird sounds and water ambience. Passing plane and occasional cars crossing a cattle grid are also heard.
+399	A water tap sound with a rattling, hissing flow. The audio also includes a brief metallic sliding or swishing cloth-like noise.
+400	A very short trumpet recording featuring valve clicks and an extended technique, likely a brief isolated sound or articulation. The clip is labeled as a short, loudness-marked performance of a fingered pitch.
+401	Audio of basic Spanish phoneme pronunciations, likely a short sequence of spoken phonemes or syllables.
+402	A single sustained cello note, D3, recorded at a medium-forte dynamic. The clip likely contains a clean monophonic cello sample captured with a Neumann U87 microphone.
+403	A short field recording of street ambience in Berlin featuring a car and motor sounds.
+404	A single clarinet note is heard, played at D-sharp6. The clip captures a monophonic instrumental sound with noticeable pitch error.
+405	A short recording of a homemade percussion instrument made from metal springs and a large calabash shell, producing colliding, metallic, and wooden percussive sounds. The clip likely features dynamic strikes or collisions ranging from soft to loud.
+406	A field recording of a Rufous-sided Towhee singing in a wooded edge habitat. The audio features peaceful spring bird song from a bird perched in a tree near heavy forest.
+407	A short field recording of New York City subway ambience, with train noise, crowd sounds, and snippets of people talking.
+408	Audio of basic Spanish phoneme pronunciations, likely a short spoken sequence of individual phonemes or syllables.
+409	A short recording of a Ludwig kick drum, likely a 24-inch 3-ply maple bass drum, producing a single drum hit or resonance.
+410	A 120 BPM electronic synth loop with a rhythmic dance feel, likely featuring a drum-synth pattern from the Waldorf Attack. It sounds like a short construction-kit style loop with a steady 4/4 groove.
+411	A brief group vocal recording of about 40 people in Ghent saying “pataat” together at the same time. It sounds like a coordinated human drumset-style vocal burst.
+412	A short 120-bpm ambient rhythmic drone loop with a droning, reverberant texture and subtle looped motion. It likely sounds like a processed, atmospheric background loop with faint drum-like rhythm and heavy reverb.
+413	A small crowd is laughing, cheering, and applauding in response to a street entertainer’s tricks. The audio captures lively audience reactions and ambient crowd atmosphere.
+414	A field recording of a Thai country road in Chiang Mai, likely featuring ambient outdoor sounds from a rural roadside setting.
+415	A microwave door closes with a short plastic appliance click.
+416	A field recording of a lively crowd on a snowy sledding hill in the woods, with people and children around on both sides. Snow or sleet can be heard hitting the recorder amid the outdoor ambience.
+417	A short audio clip of a crowd laughing, with audible laughter and “haha” reactions.
+418	Muffled laughter and giggling from two people as they try to keep a straight face while recording wind coming down a chimney. The clip likely includes a brief humorous exchange with laughter throughout.
+419	A 133 BPM electro drum loop with an electrified analog kit sound, likely featuring a repeating 8-bar 4/4 pattern.
+420	A short audio clip of zipper sounds played at a slow speed, likely featuring an opening and closing zip sequence.
+421	A short group vocal recording of about 40 people in Ghent saying “trrr” together at the same time. It has the feel of a coordinated human drum-like sound.
+422	Outdoor harbor ambience on a windy breakwater by the Schelde in Vlissingen, with surf and waves against the dam, river and sea sounds, and a passing ferry or ship. Distant engine rumble and occasional birds or helicopter noise are also heard.
+423	The audio contains the sound of a person tearing paper or a sheet.
+424	A short electronic bass loop with a deep, analog/digital sound and a trance-like feel. It likely features a repeating bass sequence at 130 BPM in B-flat.
+425	A short field-recording-based composition featuring sounds from Hailuoto, Finland, blending fragile and violent sonic textures.
+426	The audio contains the sound of windows being broken indoors, with glass shattering from various objects. It also includes scratching sounds.
+427	A distorted acoustic drum loop at 75 BPM, likely featuring a sequenced drum kit pattern. It is an 8-measure 4/4 loop with a punchy, processed sound.
+428	A 120 BPM loop in C minor with a retro video game soundtrack feel. It likely features dark, game-style instrumental music suitable for a boss or dungeon scene.
+429	A hydrophone field recording of a stream underwater, with submerged water sounds and bubbling bubbles.
+430	A short 60 BPM deep dubspace loop with a spacious, rhythmic dub feel. It likely features a minimal one-bar pattern with delay, reverb, and other atmospheric effects.
+431	A field recording of a musician singing and playing guitar inside a Paris Metro Line 5 train, with the sounds of the subway and nearby passengers in the background.
+432	A short electronic loop featuring synthesized sounds, including synth, strings, and keyboard tones.
+433	A single sustained clarinet note is heard.
+434	A teacup is placed onto a saucer, producing a light porcelain clink or clank.
+435	A short, heavy metallic impact sound with a deep bassy thump or boom, likely from a metal object being struck.
+436	A short dubstep bass loop with a deep sub-bass and wobbling low-end movement. It is set at 140 BPM.
+437	A very short synthetic button click or switch press sound with a hi-tech, ambient feel.
+438	Ambient market crowd walla in Croatian, with indistinct voices and general marketplace background chatter.
+439	A 120 BPM electronic synth loop with a rhythmic 4/4 dance feel, created using the Waldorf Attack drum synth. It likely features a constructed kit-style pattern with processed variations and a punchy, looped groove.
+440	The audio contains a zipper being opened or closed and hand clapping sounds, recorded with a microphone and normalized. It also includes a fade-out at the end.
+441	A recording of an alto saxophone playing a single F minor note or scale tone. The sound is a monophonic instrumental sax performance captured with a Neumann U87 microphone.
+442	A short glass-shattering sound effect with cracking and crunching as glass breaks.
+443	An abstract granular soundscape with an artificial, drone-like space atmosphere. It likely features layered pad textures and alien, ambient tones.
+444	A short recording of water running and rinsing, likely from washing dishes or water draining.
+445	An 8-second drum loop at 120 BPM with a rhythmic beat pattern, likely featuring Maschine-style sampled percussion.
+446	A brief recording of a woman speaking in English, likely saying a variety of phrases in a confrontational or heated tone.
+447	A field recording of ocean surf with waves breaking and splashing against rocks along the Dyrhólaey Peninsula near Vík, Iceland. The audio likely features continuous sea waves and stormy water sounds.
+448	A short 175 BPM 808 sub bassline loop with a strong low-end groove, likely paired with techno, jungle, or drum-and-bass style drums and kick.
+449	A male speaker whispers the Japanese phrase “deru kugi wa utareru.” The clip is very short and spoken softly.
+450	A brief male vocal exclamation of “Dude,” delivered as a one-take tag or shout.
+451	A field recording of a pine wood in southern Spain with springtime forest ambience, featuring birds singing, some insect sounds, and distant gunshots.
+452	A beach field recording with ocean waves and surf sounds, with a child playing in the background.
+453	A short stereo recording of a Steinway grand piano playing a single medium E5 note. The sound is a clean, close-miked piano tone with natural room ambience.
+454	A short digital camera auto-focus beep is heard.
+455	A brief sound of knocking on a wooden door.
+456	A short fantasy sword combat sound effect with a sharp beat, likely featuring a sword strike or clash.
+457	A very loud dubstep-inspired drum loop at 140 BPM, featuring crushed drum sounds.
+458	A short percussive sound of a flick or smack on a homemade acoustic instrument made from metal springs and a calabash shell, with a metallic crash and wooden resonance. The clip likely captures a loud dynamic hit with springy, resonant tones.
+459	A short field recording of footsteps in the shop area of London’s British Library, with ambient indoor atmosphere.
+460	A single timpani hit played on E3, with a resonant orchestral percussion tone.
+461	A short stereo recording of a loud Steinway grand piano note or chord. It likely features a resonant, close-miked piano sound with strong bass and treble presence.
+462	A binaural field recording of birds in the Daintree rainforest area of Queensland, Australia. It likely features tropical rainforest bird calls and ambient natural sounds.
+463	A single clarinet note, F3, is played as a short monophonic sample. The attack is pronounced and strong.
+464	A short Roland TR-909 clap sample, likely a single sharp handclap hit.
+465	An 8-second recording of a toilet flushing, with the sound of water in a bathroom.
+466	A short field recording from Seattle’s Public Market Center, capturing market ambiance with people, street sounds, and banjo music.
+467	A young girl named Cloe sings an invented song in Spanish. The audio features a female voice singing for about 29 seconds.
+468	A short 135 BPM dubstep beat loop with a fruity, FL Studio-produced sound. It likely features a repeating electronic drum-and-bass pattern.
+469	A short audio clip of a young voice laughing and saying “hahaha.”
+470	A short, real acoustic button press or switch click sound.
+471	A brief recording of a very squeaky metal stool being moved or rubbed, producing friction and squeaking sounds in a hospital operating theatre.
+472	A very short piano keyboard sound, likely a single piano key being played.
+473	A very short synthetic button press or switch click with a hi-tech, ambient feel.
+474	A brief percussive recording of a homemade instrument made from metal springs and a calabash shell, producing an acoustic metallic crash or smack with wood-like resonance. The clip likely captures a loud flick action with dynamic intensity.
+475	A short kick drum sample with a crumpled, electronic bass-heavy sound, suited for dance or techno music.
+476	A very short clip of synthesized Furby toy speech vocalizations, likely a single “normal” spoken cue from a circuit-bent Furby.
+477	A typical elevator door closing, with a brief mechanical sliding and shutting sound.
+478	A short field recording of fast bubbling sounds, likely from water or a similar liquid.
+479	A field recording of Leicester’s sheltered market, featuring the ambient sounds of a busy crowd and market activity. It likely captures the lively atmosphere of the market as a key city soundscape.
+480	A short 8-bit chiptune-style loop at 110 BPM, with computer-generated game-like sounds.
+481	A short house-style drum loop with a tribal feel, featuring sequenced percussion.
+482	A short field recording of a person casually whistling tunelessly.
+483	A short field recording from a children’s sound workshop in Poznań, featuring children vocalizing playful “la-la-la” and cat-like meow/miaow sounds.
+484	A close recording of pencil drawing on paper, with scratchy sketching sounds and mostly short shading strokes along with a few longer lines.
+485	A brief audio clip of a hit followed by clattering sounds, with multiple random object impacts.
+486	A peaceful spring village ambience with birds chirping and cooing, including house sparrows and pigeons. A car passes near the end.
+487	A short closed hi-hat drum sample from a Roland TR-909, likely a crisp percussive hit.
+488	A single start-up sound of an Atlas Copco LBB41 pneumatic drill, with a brief motorized air-powered tool burst. The clip likely captures one short industrial drill activation.
+489	A brief loud startled vocal reaction, like someone yelling “oh” or “jeez” when something suddenly pops out.
+490	A short field recording from Oban North Pier featuring windy seaside ambience, a boat, and some traffic. The audio likely includes harbor and town sounds with only light wave activity.
+491	A short staccato trumpet note is heard, played at E#4 with a bright brass tone. It is a single, brief orchestral sample.
+492	A short spoken clip quoting the line “Oh my god, Becky, look at her butt.” It likely features a female voice delivering the phrase in a conversational, quote-like tone.
+493	A short male spoken-word recording of someone saying, “Some kind of energy. Maybe even... a life form.”
+494	A short audio clip of a single harmonica riff in the key of G.
+495	A female voice says a day of the week in English.
+496	A tram passes by on a city street in Berlin, with the sound of public-transport movement and street traffic ambience.
+497	A looping wall clock ticking sound with a steady tick pattern. The audio is a noise-reduced, dynamically compressed remix of a previous clock tick recording.
+498	A short, slightly gritty organ layer sound.
+499	A short piano-and-keys loop with chordal progression, likely in a moody Juice WRLD/Nick Mira-style type beat. It is set at 150 BPM in D minor.
+500	A short 60 BPM deep dubspace loop with a spacious, rhythmic electronic feel. It likely features layered convolution, delay, reverb, and other ambient processing in a one-bar repeating pattern.
+501	Children playing and shouting on a playground, with laughter, screams, and ambient outdoor schoolyard sounds.
+502	A female voice reads a theatre announcement, likely a welcoming or curtain-time message for the audience. The audio contains spoken English speech in a gentle announcement style.
+503	A short synthesized bass bloop sound, likely a multisampled subtractive synth note.
+504	A short robotic voice clip speaking common interface and application command words or keywords.
+505	A timpani drum tuned around C# is struck several times, with hits ranging from very soft to very loud. The sounds are played with a yarn mallet near the center of the drumhead.
+506	A short recording of a computer keyboard being typed on, capturing the simple touch sounds of key presses.
+507	A short whispered vocal sound with a creepy, horror-style tone.
+508	A short stereo recording of an acoustic upright double bass playing a normal finger-plucked note around C#4, with some room ambience.
+509	A young female voice says “just do it” in a shrill, medium-pitched tone.
+510	A short electronic drum loop with compressed and EQ’d beats, suitable for hip-hop. It likely features a rhythmic, looped percussion pattern at 95 BPM.
+511	A single sustained trumpet note is heard, centered on G-sharp3. The recording captures a monophonic instrumental sound with close, clean studio-style detail.
+512	An old German upright piano is heard playing sampled notes with a dark, moody tone and plenty of character. The sound is slightly out of tune and has a worn, vintage quality.
+513	A very short acoustic button press or switch click sound.
+514	Ambient interior sounds from Saint Bavo Cathedral in Ghent, Belgium, with footsteps, heel tapping, and quiet conversation.
+515	A public outdoor speech by Bologna’s mayor Virginio Merola to a crowd in Piazza Re Enzo on April 25th, during Italy’s Liberation Day celebrations. The audio likely includes crowd ambience and applause.
+516	A single sustained cello note is heard, likely C2, recorded as a clean monophonic instrumental sample. The clip features one note played at a moderate dynamic level.
+517	A field recording of church bells ringing near a youth centre.
+518	Ambient restaurant sounds on a ferry, with crowd and dining-room activity during a meal crossing. The recording likely includes the general bustle of passengers and shipboard restaurant ambience.
+519	A field recording of autumn forest wind with medium to heavy gusts, creating natural white-noise soundscapes through rustling leaves and trees. It includes occasional birds and a quiet, changing ambient forest atmosphere.
+520	A single note from a toy glockenspiel, recorded as part of an incremental set of note-by-note samples. It likely features a clear mallet-struck metal/plastic glockenspiel tone suitable for sampling.
+521	A short, snappy удар-like sound with a deep bassy boom and thump, likely from a metal object or kick.
+522	A short tambourine hit sample with a bright jingle and slap sound.
+523	A young female voice sharply says “that’s it!” in a brief spoken clip.
+524	The audio contains the sound of a microwave running, likely with a steady appliance hum or operating noise.
+525	A short field recording of a tram in the city, beginning with a brief puff and followed by a long screeching sound.
+526	A short audio clip of a Yamaha CS40M analog synthesizer sound, likely a synthesized effect or sample.
+527	A short robotic voice clip saying a common command or keyword, likely for an interface or application.
+528	A potato chip packet sealer is rattling, producing a crisp, shaking sound.
+529	A group of about 40 people is shouting an attack scream, creating a loud warlike crowd roar.
+530	A short recording of a firework explosion with distant crowd cheering and applause. It likely includes outdoor ambience and a loud celebratory burst.
+531	A single sustained trumpet note, E4, recorded as a clean monophonic sample. The clip likely contains one played note with a steady tone and no accompaniment.
+532	A short one-shot sample of a harmonic note played on a classical acoustic guitar, with a bright plucked string tone and a looped sustain tail.
+533	An old music box plays a short, delicate melody.
+534	A short sound of coins pouring or clinking, suitable for coin pickup, purchase, or sale actions in a game. It conveys a tactile money or currency effect.
+535	A short groovy percussion drum loop at 120 BPM with an improvised beat and steady rhythm.
+536	A short 130 BPM improvised percussion loop with rhythmic hits and beats made from assorted found objects. It likely features clean, groovy, industrial-tinged percussive sounds with a tight, quantized feel.
+537	A brief metal scraping sound of a knife being sharpened.
+538	An audio clip of a male evil laugh with a frightening, scary, and psychotic tone. It likely contains a short horror-style laugh effect.
+539	A very short acoustic button or switch click sound.
+540	A stereo field recording of a hydraulic jackhammer powered by a four-stroke gasoline engine, breaking granite bedrock. The audio likely features loud, rhythmic machinery noise captured with front on-board microphones.
+541	A beer can is slowly dragged across a plaster wall, creating a close-up scraping sound. The recording is in stereo and captures the resulting field noise.
+542	A single snare drum hit from a 14-inch Tama birch snare, played at very low pitch with tight snares. The sample is a head-edge strike captured as a close-miked, multi-mic drum recording.
+543	A close field recording of multiple door knocks on a wooden door, ranging from light tapping to heavy pounding. The audio likely includes repeated knocking sounds captured from inside a house.
+544	A short percussive recording of a homemade instrument made from metal springs and a calabash shell, producing an acoustic metallic flick or smack with a crash-like attack. The sound likely features a springy, wooden, and metallic timbre with a loud dynamic.
+545	An ambient drone pad soundscape with rich overtones and harmonies, likely a sustained synthetic texture. It sounds like a sampled pad note from a multisample instrument, centered on a single key.
+546	A quiet early-morning field recording from Ho Bugt in Denmark, capturing a windy, overcast bay near a pine forest. The audio likely includes seabirds, beach ambience, and wind.
+547	A stereo field recording of many frogs croaking loudly around a pond at the beginning of the mating season, with occasional plopping sounds.
+548	The audio contains the sound of metal doors being opened with keys, including key and door movement noises.
+549	A very short water splash sound, with a brief sploosh-like splash effect.
+550	A short evil-sounding laugh, likely a voiced cackle.
+551	A brief male British voice-over line in English saying “perfect timing” or a similar requested phrase.
+552	A short grime drum loop at 140 BPM featuring a rimshot-driven beat. It likely contains a repeating percussive pattern suitable for looping.
+553	A short minimalist piano motif repeats with slight variations, featuring two short notes followed by one longer tone. The sound is dissonant, repetitive, and tense, with a cinematic, startled feel.
+554	A short electric guitar power chord recording, captured direct through a Zoom processor. It sounds like a metal-style chord sample suitable for building a song.
+555	A very short trumpet recording featuring an extended technique click sound. The clip likely contains a single brief, soft-to-loud articulated trumpet click or valve-related percussive gesture.
+556	A very short hi-hat percussion sample with a sharp electronic drum sound.
+557	A very short audio clip of an electric guitar.
+558	A clarinet plays a single sustained G-sharp 6 note.
+559	A short 1-bar percussion loop at 120 BPM with a wispy whistling sound and accented rhythmic pattern.
+560	A chamber choir rehearsal featuring voices singing a religious choral piece, likely “O Haupt voll Blut und Wunden” associated with Bach’s Passion music. The recording is low-fidelity and sounds like a field-style rehearsal capture.
+561	A short clip of family laughter at home, featuring women, children, and voices.
+562	A field recording of a toilet flushing, followed by the sound of the water reservoir refilling.
+563	A short field recording from an open window capturing children playing and crying at a playground, with a car passing by and faint background rumbling from the nearby flat.
+564	A short clean male human voice vocalization or spoken sound effect. It is suitable for game character voice use.
+565	A short alto saxophone sample featuring a growling articulation, with a smooth, warm jazz tone. It is likely a brief instrumental phrase intended for realistic sampled performance.
+566	A short electronic bass loop at 120 BPM, likely featuring a repeating deep bass pattern.
+567	A short urban highway ambience with rain falling in the background.
+568	A short violin pizzicato sound with vibrato.
+569	A close-miked 13-inch Zildjian K/Z hi-hat cymbal sample, likely a single struck note with a bright metallic cymbal sound. The metadata indicates it is part of a multisampled hi-hat set with velocity variation.
+570	A short drum loop with a hip-hop feel, likely featuring a rhythmic drum pattern from a loop pack.
+571	A short stereo recording of a Steinway grand piano playing a single medium C5 note. The sound is a close-miked piano sample with a clear, natural acoustic tone.
+572	A short kick drum sample with a punchy electronic bass-heavy sound, suitable for dance or techno music.
+573	A brief sound of duct tape being unrolled or peeled, with ripping and tearing tape noises.
+574	An 8-second music loop featuring indie-folk and rock elements, with vocals, acoustic guitar, drums, bass, piano, synth, and whistle. It likely contains layered melodic samples and vocal harmonies in a looping arrangement.
+575	A close-miked snare drum sample with multiple velocity layers, likely featuring a Ludwig Accent Combo 14x6 snare played with varying dynamics. The audio contains layered microphone recordings of the drum hit.
+576	A quiet single organ note is heard, played at F2 with a soft, sustained tone.
+577	A short recording of wooden hammering sounds, likely a few quick strikes on wood.
+578	A short hi-hat cymbal sample featuring a foot chick sound from a 13-inch Zildjian K/Z hi-hat pair. It likely contains a brief, close-miked metallic cymbal closure with a crisp, percussive attack.
+579	A loud single organ note at D#2 is heard, likely sustained in a chapel-like acoustic.
+580	A short abstract percussion loop built from field-recorded found sounds. It likely features rhythmic, experimental percussive textures in a repeating pattern.
+581	A short field recording of an Amsterdam streetcar passing by with its bell ringing. Voices of people passing by are heard later in the clip.
+582	An automated station announcement in Tarragona, Spain, likely for a train service or station stop. The audio includes spoken announcements with some wind noise in the background.
+583	A very short audio clip of basic Spanish phoneme pronunciations.
+584	A loud thunderstorm sound recording with sharp thunder cracks, deep bass rumbles, and rain. It likely includes heavy rain or splashing water alongside the thunder.
+585	A distorted rhythm guitar plays a palm-muted up strum on a chord shape using the 5th string 3rd fret and 4th string 2nd fret.
+586	A female voice says words for each letter of the alphabet. The audio is a brief spoken-word recording of alphabet-related speech.
+587	A short audio clip of someone laughing, likely capturing a humorous reaction or moment.
+588	A short audio clip of a Yamaha CS40M synthesizer, likely featuring a brief synthesized sound or tone.
+589	A short stereo recording of an acoustic snare drum hit, captured with direct and overhead microphones. The sample is dry and unprocessed, with mixed mic sources.
+590	A short stereo field recording of paper being torn apart, with tearing and breaking paper noise.
+591	A very short audio clip featuring a fart sound and a person speaking.
+592	Short vocal utterances made of rhythmic nonsense syllables, including breathy “hee” and “hoo” sounds. The clip is a brief segmented human vocalization.
+593	A young child is giggling and laughing briefly.
+594	A field recording of a current cinema film projector, likely featuring the mechanical and ambient sounds of a movie projector running.
+595	A short sitcom-style laugh track with layered human laughter, including chuckles, giggles, and group laughter. It sounds like a realistic fake audience laugh used for comedy or animation.
+596	A short recording of toy piano notes, likely a single sampled keyboard note or a few closely related notes. The audio contains clean, isolated toy piano sounds recorded in a studio.
+597	A short melancholic piano melody played on a piano sample.
+598	A short recording of heavy rain outdoors, with stormy weather sounds including wind and thunder.
+599	A short staccato oboe note at A#4, played as a single woodwind sample.
+600	A mechanical clock is being wound up, with the sound of winding and clock mechanisms.
+601	An urgent knock on a residential exterior door, recorded on a metal door.
+602	A short field recording of rain and an approaching thunderstorm, with thunder booms and storm atmosphere. Parrots and other birds are heard in the background.
+603	A car passes by, likely with brief road noise as it moves past.
+604	A rhythmic 80 BPM loop featuring a flower-themed sample that has been cut up, pitched, and heavily processed into a groove. It likely contains a short, looping experimental audio texture with layered rhythmic elements.
+605	A short audio clip of a spray bottle being used, likely spraying liquid cleaner such as Windex.
+606	A short male vocal clip singing the lyric “always look at the bright side of life.” It sounds like a cheerful, feel-good sung phrase.
+607	A very short, circuit-bent hi-hat drum sound.
+608	An early morning field recording inside a building hall, featuring birds, background sounds of other people, and a ventilation system.
+609	An 18.6-second loop featuring bass and drums in a 4/4 groove at 110 BPM. It likely contains a repeating four-bar rhythm with drum kit samples and a bass line.
+610	A short dry drum loop built from kitchen sounds, with a rhythmic beat and percussive hits.
+611	A clarinet plays a single A-sharp6 note, with a noticeable crescendo in dynamics over the clip.
+612	A moody ambient piano piece with dark Fender Rhodes tones and an atmospheric feel. The audio likely includes a fluttering neon sign sound in the background.
+613	A brief garbled male voice counts down numbers with heavy electronic modulation and radio-like distortion.
+614	A short electronic bass loop with a rhythmic dance feel at 120 BPM. It features a synthesized drum-synth bass pattern from an analog-style kit.
+615	A soundscape recording from a gallera in Las Terrenas on the Samaná peninsula in the Dominican Republic. It likely contains ambient cockfighting-related sounds and the atmosphere of the venue.
+616	A young child says the word “toothbrush.”
+617	Fast, repetitive water dripping from a tap into a small body of water, with faint muffled background dialogue at moments.
+618	A UK police helicopter hovers very close overhead, captured in a binaural field recording. The audio likely features the helicopter’s rotor noise and movement with a strong 3D spatial effect.
+619	A field recording of bus-related ambient noise, likely capturing the sounds of a bus in public transportation. It includes noisy bus sounds recorded during a workday.
+620	A short recording of a detuned piano sound, likely a simple prepared piano note or chord with an altered, slightly off-tune tone.
+621	A short clarinet melody featuring a walkdown at 103 BPM.
+622	A rainy night recorded from a balcony with water running down a rain gutter, nearby traffic passing on a road, and birds singing.
+623	Morning birdsong in the trees is heard over a flowing Himalayan stream. The soundscape has a calm, meditative outdoor atmosphere.
+624	A vacuum cleaner turns on and runs while moving around briefly. The audio likely includes the sound of cleaning carpet.
+625	A teacher is loudly yelling and screaming at a class, likely calling for the students’ attention.
+626	A short field recording of a single bird cry or screech in the marshes of Doñana, southern Spain. The audio likely features a lone bird call in a natural summer wetland setting.
+627	Ambient sound of the large interior spaces of the British Museum in London, with voices and strong natural reverberation. A general background hum from ventilation and heating systems is also present.
+628	A brief Spanish male vocal utterance containing an insulting term.
+629	A short foley recording of a sharp pencil writing on paper, cut into brief phrases.
+630	A short dubstep bass loop with a heavy wobbling “wub” sound at 110 BPM. It features processed synth bass with LFO modulation, creating a gritty, club-style electronic bassline.
+631	A field recording from Seoul Jungang Market with people talking in Korean, a television playing, and a motorbike passing by.
+632	A transformed spoken voice is heard with heavy time-stretching, starting several times slower and becoming faster toward the end. The audio likely features a warped, speech-like vocal performance with a chaotic, stretched quality.
+633	A waiter uses a money box in a campus cafeteria, with opening and closing sounds likely audible.
+634	A short 122 BPM techno beat loop with synth-driven electronic percussion. It is part of a construction kit intended to be combined with other sections into a fuller techno track.
+635	A single sustained trumpet note is heard, pitched at D#4. The clip is a short monophonic instrumental recording focused on the note’s overall sound quality.
+636	A short audio clip of a cat meowing.
+637	A short recording of a woman in a strange, funny mood, yelling a “Mr. Penis” related phrase.
+638	A distorted semi-human voice is crying and shouting with an angry, anguished tone. The audio likely includes processed speech, crying, and dark noisy electronic textures.
+639	A short stereo field recording captures nighttime ambience in Plaça del Pi in Barcelona’s Gothic district, with distant urban sounds and someone calling out.
+640	A one-shot sample of a Pearl brass piccolo snare drum, likely featuring a rimshot at very high pitch with tight snare response. It is a close-miked drum hit with both top and bottom heads captured.
+641	A short recording of the focus motor noise from a Fuji Finepix F11 camera, likely heard as a brief mechanical focusing sound.
+642	A short field recording of loud banging and hammer-like impacts at a construction site, with street noise in the background.
+643	A sustained E-flat 3 note played at a medium volume on the horn.
+644	A person is walking through snow and over icy surfaces, with an ambulance siren heard in the distance. The recording also includes some handling noise from the recording setup.
+645	The audio contains the sound of windows being broken indoors with various objects, along with scratching sounds.
+646	A group of about seven people are heard outdoors cheering and shouting “Yeeaah.” The recording captures a brief, energetic crowd vocalization.
+647	An 85 BPM drum and percussion loop with a rhythmic beat and distortion effects. It likely features a short repeating pattern from a pocket operator-style machine.
+648	A close recording of a Zetor 6945 engine revving at very low speed and then coming to a stop. The audio likely features a mechanical engine buzz or rumble from farm machinery.
+649	The audio contains the sharp snapping and cracking of a wooden fence panel breaking apart. It likely features close-up wood break sounds with a brief, abrupt impact.
+650	A field recording of a level crossing atmosphere, with cars stopping and engines turning off as a train approaches. The audio likely includes ambient outdoor sounds and the passing train.
+651	A short looping piano instrumental at 75 BPM, likely featuring a repeating melodic or chord pattern.
+652	A short electronic soundscape featuring resonant, processed metallic bell-like tones and synthesized sounds.
+653	A very short trumpet clip featuring extended techniques, likely including breathy, rumbling, and valve-related sounds. It appears to be a brief performance of a specific trumpet articulation or effect at a soft dynamic.
+654	A short one-shot sample of a harmonic played on a classical acoustic guitar, with a sustained, loopable tone. It likely features a single plucked harmonic note recorded closely and cleanly.
+655	A short electronic drum sample featuring a high-frequency sonar-like tone. It likely contains a sharp, synthetic percussive sound suitable for building drum loops.
+656	A short funny home recording of people singing, likely featuring a man and woman with a playful, high-pitched voice.
+657	A short ambient piano loop with layered atmospheric textures, likely featuring soft piano phrases and dreamy ambient effects. The clip suggests a looping instrumental soundscape at 140 BPM.
+658	A very short techno-style electronic loop with an electro feel.
+659	A wine bottle falls onto a living room floor, hits with a slight impact, and shatters into broken glass.
+660	A close-miked snare drum sample recording featuring a Ludwig Accent Combo 14x6 snare played with multiple velocity layers. The audio likely contains layered snare hits captured with several microphones and processed variations.
+661	The audio contains a ticking, repetitive noise with a cloud-like texture.
+662	A brief Punjabi conversation between a few people, likely friends, with spoken voices in a home setting.
+663	A short loopable musical phrase in B minor at 110 bpm, featuring an organ melody line with rhythmic percussion and drum-loop elements.
+664	A short burst of laughter and voices in a lecture hall during a conference talk.
+665	A single snare drum one-shot with the snares off, likely a high-pitched rimshot or drum strike from a 13-inch Pearl brass piccolo snare. It is a close-miked multisample recording with a short, percussive decay.
+666	A very short synthetic electronic gadget noise with bleeps and noisy textures, suitable for sci-fi or action-style sound design.
+667	A short, deep cinematic kick drum hit with a heavy thump, suited to trailer-style dramatic impact.
+668	A stereo field recording of a man using a hand-powered high pruning saw to cut hung-up branches over a footpath in a woodland. It includes the sounds of sawing, cracking wood, rustling leaves, wind, and branches being moved aside.
+669	Individual sampled notes from a Fender Rhodes Mark II electric piano, likely a single C6 note. The audio contains a direct recording of the instrument’s harp through a tube preamp.
+670	A short rhythmic loop with a heavy thudding bass and Latin-style percussion. It has a tense, suspenseful, anxious feel with a strong beat.
+671	A small stream trickles down a hill near Battery Crosby in the Presidio, with nearby ocean waves crashing on the beach and rocks. The recording captures a rainy coastal soundscape in San Francisco.
+672	A short audio clip of mysterious singing, likely featuring mixed male and female voices with a melodic, playful tone.
+673	A female voice says a month name in English.
+674	A short audio clip of a bent bass sound playing over a funny riff.
+675	A short stereo recording of an upright double bass played with finger-plucked and stopped-note articulations. It also includes brief performance noises such as a slide on the strings, a slap, and a knock on the bass body.
+676	A single snare drum hit from a 13-inch Pearl brass piccolo snare, played as a rimshot with the snares off. The recording captures a close-miked, multi-mic sample with a high-pitch tuning.
+677	A 120 BPM ambient rhythmic drone loop with a droning, looped texture and subtle rhythmic movement. It likely sounds like a short atmospheric background loop with layered reverb and drone-like percussion elements.
+678	An automated station announcement in Tarragona, Spain, likely heard on a train platform or station. It is a brief spoken public-address message in Spanish.
+679	A brief outdoor field recording of people sledding in the snow, with a crowd and children nearby. An observer reacts approvingly to one sledder’s run.
+680	A field recording of ocean waves on a windy day, capturing the soundscape of the northern Portuguese Atlantic shore.
+681	A vibraphone recording playing a sequence of notes spanning about three octaves, starting from F3.
+682	A short audio clip of a lit gas stove burner with a steady flame, with a possible gas leak sound from a bottle or pipe.
+683	A short electronic drum loop with glitchy, lo-fi, low-bit video game–style percussion. The loop uses percussive sounds created from C64 samples.
+684	A short sound of a dirty brush being hit, with metallic, plastic, and wire-like contact noises.
+685	An 11-second hard Frenchcore-style kick sample with a heavy bass drum and hardcore/hardstyle influence. It includes layered effects and a prominent kick sound.
+686	A short multisampled synth patch from a Korg MicroKorg and EA-1, with an organ-like tone across a few octaves.
+687	A short stereo recording of a grand piano, likely a Steinway, played with a loud attack. It captures a brief piano note or chord with natural room resonance.
+688	A faucet is turned on and off, with water running from a sink in a bathroom. The recording captures the sound from about 10 feet away.
+689	A brief sound of water being poured quickly.
+690	An eerie male laugh with a horror/sinister tone, likely sounding deep, creepy, and threatening. It suggests a spooky sound effect with dark, dramatic, and suspenseful qualities.
+691	An in-flight airline announcement is heard in both English and Japanese, covering turning off electronic devices, fastening seatbelts, expected flight time, and no smoking. There is also faint background sound of someone reading a newspaper.
+692	A short stereo recording of a loud Steinway grand piano note, likely a single struck pitch. The sound is a close-miked piano sample with clear acoustic resonance.
+693	A short closed hi-hat drum hit with a tight, acoustic cymbal sound. It features a stereo recording with a reverberant bathroom ambience.
+694	A propeller airplane performs a close flyby, likely during an air race or flight demonstration, with the engine sound prominent. A small crowd can be heard applauding in the background.
+695	An automated station announcement in Mataró, Spain, likely announcing the departure of a Rodalies train to Molins de Rei.
+696	A short, hypnotic industrial loop with dark, filtered, processed percussion and resonant machine-like rhythm. It includes some harmonic notes around Cm7b5 at about 100 bpm.
+697	A brief, quiet laugh from people in an auditorium or audience during a concert or theatre performance.
+698	A short bathroom recording of a cat lapping up shower water, with close-up water and foley-like bathroom sounds.
+699	A brief male fight vocalization with a scream of pain, likely from a combat scene in a game.

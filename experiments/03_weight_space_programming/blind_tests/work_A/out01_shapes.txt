@@ -1,0 +1,415 @@
+=== model_1: 158 arrays
+p000 (512, 512) float32 mean=-0.0003366 std=0.04994 min=-0.2227 max=0.2208
+p001 (512,) float32 mean=-0.07036 std=0.04438 min=-0.215 max=0.0556
+p002 (1024, 512) float32 mean=-0.00246 std=0.04146 min=-0.1844 max=0.2064
+p003 (1024,) float32 mean=-1.574e-09 std=1.623e-06 min=-6.581e-06 max=6.8e-06
+p004 (512, 1024) float32 mean=-0.001994 std=0.03151 min=-0.1439 max=0.1488
+p005 (512,) float32 mean=-1.7e-07 std=1.693e-06 min=-5.821e-06 max=5.251e-06
+p006 (1024,) float32 mean=0.9274 std=0.04543 min=0.7981 max=1.069
+p007 (1024,) float32 mean=-0.0584 std=0.03432 min=-0.1612 max=0.06223
+p008 (1024,) float32 mean=-0.7426 std=1.149 min=-4.259 max=3.397
+p009 (1024,) float32 mean=4.195 std=0.8441 min=2.307 max=7.722
+p010 () int64 mean=3597 std=0 min=3597 max=3597
+p011 (512,) float32 mean=0.953 std=0.04333 min=0.8186 max=1.098
+p012 (512,) float32 mean=-0.04227 std=0.03679 min=-0.1601 max=0.06833
+p013 (512,) float32 mean=-0.6778 std=0.8616 min=-2.913 max=2.719
+p014 (512,) float32 mean=3.874 std=0.8287 min=1.808 max=7.911
+p015 () int64 mean=3597 std=0 min=3597 max=3597
+p016 (1024, 512) float32 mean=-0.0003992 std=0.03457 min=-0.1558 max=0.1452
+p017 (1024,) float32 mean=-2.02e-08 std=3.943e-07 min=-1.449e-06 max=1.489e-06
+p018 (512, 1024) float32 mean=0.0003357 std=0.02721 min=-0.1251 max=0.1277
+p019 (512,) float32 mean=6.19e-09 std=8.092e-07 min=-3.351e-06 max=2.903e-06
+p020 (1024,) float32 mean=0.8561 std=0.04805 min=0.6796 max=0.987
+p021 (1024,) float32 mean=-0.01755 std=0.03233 min=-0.1069 max=0.07455
+p022 (1024,) float32 mean=-0.176 std=1.339 min=-3.781 max=3.975
+p023 (1024,) float32 mean=7.688 std=1.692 min=3.095 max=14.49
+p024 () int64 mean=3597 std=0 min=3597 max=3597
+p025 (512,) float32 mean=0.8342 std=0.03773 min=0.7253 max=0.9402
+p026 (512,) float32 mean=-0.04557 std=0.03509 min=-0.1531 max=0.04755
+p027 (512,) float32 mean=0.1271 std=1.138 min=-3.701 max=3.321
+p028 (512,) float32 mean=7.256 std=1.731 min=3.312 max=12.97
+p029 () int64 mean=3597 std=0 min=3597 max=3597
+p030 (1024, 512) float32 mean=0.001971 std=0.02821 min=-0.1284 max=0.1365
+p031 (1024,) float32 mean=2.25e-09 std=1.319e-07 min=-6.612e-07 max=6.919e-07
+p032 (512, 1024) float32 mean=-0.001066 std=0.02421 min=-0.1231 max=0.1092
+p033 (512,) float32 mean=1.892e-08 std=5.313e-07 min=-1.83e-06 max=1.946e-06
+p034 (1024,) float32 mean=0.7728 std=0.05824 min=0.5426 max=0.9489
+p035 (1024,) float32 mean=-0.01239 std=0.03204 min=-0.111 max=0.08168
+p036 (1024,) float32 mean=1.096 std=1.948 min=-4.707 max=6.421
+p037 (1024,) float32 mean=10.9 std=2.822 min=3.298 max=21.61
+p038 () int64 mean=3597 std=0 min=3597 max=3597
+p039 (512,) float32 mean=0.7699 std=0.03877 min=0.6449 max=0.8701
+p040 (512,) float32 mean=-0.06209 std=0.03421 min=-0.1735 max=0.03313
+p041 (512,) float32 mean=-0.315 std=1.707 min=-3.851 max=3.76
+p042 (512,) float32 mean=14.54 std=5.18 min=3.905 max=30.49
+p043 () int64 mean=3597 std=0 min=3597 max=3597
+p044 (256, 512) float32 mean=-0.001095 std=0.03938 min=-0.1917 max=0.197
+p045 (256,) float32 mean=0.007381 std=0.02435 min=-0.04545 max=0.08465
+p046 (128, 256) float32 mean=-0.0002164 std=0.04775 min=-0.2058 max=0.2133
+p047 (128,) float32 mean=5.842e-08 std=1.374e-06 min=-3.43e-06 max=3.208e-06
+p048 (512,) float32 mean=0.9998 std=0.04221 min=0.8319 max=1.114
+p049 (512,) float32 mean=0.006185 std=0.1305 min=-0.3619 max=0.3722
+p050 (512,) float32 mean=-2.705e-05 std=0.008255 min=-0.02212 max=0.02825
+p051 (512,) float32 mean=0.001217 std=0.0001955 min=0.0007378 max=0.001917
+p052 () int64 mean=3597 std=0 min=3597 max=3597
+p053 (128,) float32 mean=0.9967 std=0.03254 min=0.8915 max=1.07
+p054 (128,) float32 mean=-0.005092 std=0.03927 min=-0.102 max=0.09705
+p055 (128,) float32 mean=-0.2445 std=2.942 min=-7.392 max=8.812
+p056 (128,) float32 mean=77.54 std=14.52 min=50.9 max=120.7
+p057 () int64 mean=3597 std=0 min=3597 max=3597
+p058 (512, 512) float32 mean=-0.0006041 std=0.04817 min=-0.2424 max=0.2198
+p059 (512,) float32 mean=-0.06271 std=0.04619 min=-0.263 max=0.05437
+p060 (1024, 512) float32 mean=-0.00283 std=0.04013 min=-0.2009 max=0.1949
+p061 (1024,) float32 mean=-2.29e-08 std=1.272e-06 min=-4.728e-06 max=8.338e-06
+p062 (512, 1024) float32 mean=-0.002109 std=0.03087 min=-0.1534 max=0.1548
+p063 (512,) float32 mean=-4.831e-08 std=1.492e-06 min=-4.437e-06 max=5.092e-06
+p064 (1024,) float32 mean=0.9256 std=0.0451 min=0.7962 max=1.067
+p065 (1024,) float32 mean=-0.05121 std=0.0331 min=-0.1483 max=0.07096
+p066 (1024,) float32 mean=-0.9198 std=1.447 min=-5.48 max=4.222
+p067 (1024,) float32 mean=4.962 std=0.9223 min=2.664 max=8.119
+p068 () int64 mean=3597 std=0 min=3597 max=3597
+p069 (512,) float32 mean=0.9537 std=0.04292 min=0.8214 max=1.117
+p070 (512,) float32 mean=-0.0439 std=0.03239 min=-0.1632 max=0.05859
+p071 (512,) float32 mean=-0.7268 std=0.7841 min=-2.763 max=1.568
+p072 (512,) float32 mean=3.903 std=0.9108 min=1.913 max=7.424
+p073 () int64 mean=3597 std=0 min=3597 max=3597
+p074 (1024, 512) float32 mean=-0.001266 std=0.03443 min=-0.1602 max=0.1688
+p075 (1024,) float32 mean=-1.442e-08 std=3.571e-07 min=-1.463e-06 max=1.304e-06
+p076 (512, 1024) float32 mean=-0.0001592 std=0.02721 min=-0.1274 max=0.1235
+p077 (512,) float32 mean=-5.083e-09 std=7.023e-07 min=-2.008e-06 max=2.43e-06
+p078 (1024,) float32 mean=0.8554 std=0.04809 min=0.7142 max=0.9945
+p079 (1024,) float32 mean=-0.02134 std=0.03128 min=-0.1241 max=0.1073
+p080 (1024,) float32 mean=-0.6033 std=1.277 min=-5.316 max=4.525
+p081 (1024,) float32 mean=8.292 std=1.857 min=3.537 max=14.69
+p082 () int64 mean=3597 std=0 min=3597 max=3597
+p083 (512,) float32 mean=0.8421 std=0.03844 min=0.7105 max=0.9496
+p084 (512,) float32 mean=-0.04555 std=0.03157 min=-0.1314 max=0.04898
+p085 (512,) float32 mean=-0.04659 std=1.005 min=-2.983 max=2.667
+p086 (512,) float32 mean=5.998 std=1.324 min=2.436 max=10.13
+p087 () int64 mean=3597 std=0 min=3597 max=3597
+p088 (1024, 512) float32 mean=0.001082 std=0.029 min=-0.1432 max=0.151
+p089 (1024,) float32 mean=-3.253e-09 std=1.485e-07 min=-7.176e-07 max=6.22e-07
+p090 (512, 1024) float32 mean=-0.001138 std=0.02493 min=-0.1101 max=0.1103
+p091 (512,) float32 mean=-2.326e-08 std=5.199e-07 min=-2.284e-06 max=2.145e-06
+p092 (1024,) float32 mean=0.7783 std=0.05238 min=0.6332 max=0.934
+p093 (1024,) float32 mean=-0.01148 std=0.02884 min=-0.1023 max=0.08476
+p094 (1024,) float32 mean=0.6436 std=1.68 min=-5.642 max=5.25
+p095 (1024,) float32 mean=11.5 std=2.744 min=4.136 max=22.36
+p096 () int64 mean=3597 std=0 min=3597 max=3597
+p097 (512,) float32 mean=0.7666 std=0.03615 min=0.6414 max=0.8598
+p098 (512,) float32 mean=-0.05844 std=0.03008 min=-0.1418 max=0.03644
+p099 (512,) float32 mean=-0.3377 std=1.438 min=-3.689 max=3.084
+p100 (512,) float32 mean=8.132 std=2.029 min=3.066 max=15.33
+p101 () int64 mean=3597 std=0 min=3597 max=3597
+p102 (256, 512) float32 mean=-0.000745 std=0.03916 min=-0.1849 max=0.1957
+p103 (256,) float32 mean=0.009732 std=0.02846 min=-0.04256 max=0.08133
+p104 (128, 256) float32 mean=-0.0001588 std=0.04799 min=-0.1947 max=0.205
+p105 (128,) float32 mean=3.393e-08 std=1.099e-06 min=-3.421e-06 max=3.227e-06
+p106 (512,) float32 mean=0.9999 std=0.04251 min=0.8682 max=1.115
+p107 (512,) float32 mean=0.008836 std=0.09976 min=-0.2832 max=0.3137
+p108 (512,) float32 mean=0.0003259 std=0.007762 min=-0.02222 max=0.01988
+p109 (512,) float32 mean=0.001204 std=0.0002258 min=0.0006911 max=0.00198
+p110 () int64 mean=3597 std=0 min=3597 max=3597
+p111 (128,) float32 mean=0.9777 std=0.03375 min=0.859 max=1.08
+p112 (128,) float32 mean=-0.002392 std=0.03309 min=-0.08865 max=0.07306
+p113 (128,) float32 mean=-0.2888 std=3.619 min=-10.19 max=9.764
+p114 (128,) float32 mean=96.38 std=15.02 min=52.31 max=138.6
+p115 () int64 mean=3597 std=0 min=3597 max=3597
+p116 (128, 256) float32 mean=0.0003115 std=0.04013 min=-0.1906 max=0.2037
+p117 (128,) float32 mean=-0.005349 std=0.04277 min=-0.1054 max=0.08844
+p118 (2, 128) float32 mean=0.003957 std=0.03797 min=-0.08276 max=0.09204
+p119 (2,) float32 mean=-0.0229 std=0.02605 min=-0.04895 max=0.00315
+p120 (256, 128) float32 mean=0.0001133 std=0.06701 min=-0.275 max=0.2172
+p121 (256,) float32 mean=-0.002451 std=0.05838 min=-0.1378 max=0.1377
+p122 (128, 256) float32 mean=-0.0007201 std=0.05539 min=-0.2066 max=0.208
+p123 (128,) float32 mean=0.02005 std=0.03823 min=-0.06765 max=0.08487
+p124 (64, 128) float32 mean=0.0005698 std=0.06953 min=-0.235 max=0.224
+p125 (64,) float32 mean=0.022 std=0.05619 min=-0.08205 max=0.1348
+p126 (128, 64) float32 mean=0.0005347 std=0.08074 min=-0.2383 max=0.2473
+p127 (128,) float32 mean=-1.019e-07 std=1.937e-06 min=-6.388e-06 max=6.285e-06
+p128 (64, 128) float32 mean=-0.006327 std=0.06316 min=-0.2044 max=0.1947
+p129 (64,) float32 mean=8.7e-07 std=1.144e-05 min=-3.211e-05 max=2.568e-05
+p130 (128,) float32 mean=0.985 std=0.03601 min=0.8962 max=1.084
+p131 (128,) float32 mean=0.002636 std=0.0365 min=-0.09135 max=0.09713
+p132 (128,) float32 mean=0.0235 std=1.346 min=-3.142 max=3.423
+p133 (128,) float32 mean=6.434 std=1.96 min=1.872 max=14.59
+p134 () int64 mean=3597 std=0 min=3597 max=3597
+p135 (64,) float32 mean=1.025 std=0.03772 min=0.9351 max=1.112
+p136 (64,) float32 mean=0.06658 std=0.03672 min=-0.03666 max=0.1374
+p137 (64,) float32 mean=-0.3131 std=0.3225 min=-1.159 max=0.472
+p138 (64,) float32 mean=0.8148 std=0.2277 min=0.4478 max=1.472
+p139 () int64 mean=3597 std=0 min=3597 max=3597
+p140 (128, 64) float32 mean=0.001908 std=0.08135 min=-0.2321 max=0.255
+p141 (128,) float32 mean=7.561e-08 std=1.686e-06 min=-4.362e-06 max=4.037e-06
+p142 (64, 128) float32 mean=-0.006713 std=0.06519 min=-0.1948 max=0.2162
+p143 (64,) float32 mean=3.371e-06 std=1.016e-05 min=-2.19e-05 max=2.991e-05
+p144 (128,) float32 mean=0.9809 std=0.0438 min=0.8534 max=1.08
+p145 (128,) float32 mean=-0.00159 std=0.04206 min=-0.1305 max=0.1164
+p146 (128,) float32 mean=0.2709 std=1.707 min=-5.023 max=4.586
+p147 (128,) float32 mean=8.291 std=2.392 min=3.866 max=17.14
+p148 () int64 mean=3597 std=0 min=3597 max=3597
+p149 (64,) float32 mean=1.015 std=0.03921 min=0.8887 max=1.091
+p150 (64,) float32 mean=0.04991 std=0.03735 min=-0.0689 max=0.1173
+p151 (64,) float32 mean=-0.3335 std=0.433 min=-1.156 max=0.6158
+p152 (64,) float32 mean=0.9777 std=0.2359 min=0.4574 max=1.553
+p153 () int64 mean=3597 std=0 min=3597 max=3597
+p154 (32, 64) float32 mean=0.01204 std=0.0982 min=-0.2797 max=0.2933
+p155 (32,) float32 mean=0.0226 std=0.07334 min=-0.09065 max=0.1401
+p156 (23, 32) float32 mean=-0.04417 std=0.1479 min=-0.4349 max=0.2514
+p157 (23,) float32 mean=0.05013 std=0.106 min=-0.1783 max=0.1692
+=== model_2: 96 arrays
+p000 (512, 512) float32 mean=-0.0003548 std=0.04766 min=-0.2193 max=0.208
+p001 (512,) float32 mean=-0.06432 std=0.04121 min=-0.1789 max=0.04845
+p002 (1024, 512) float32 mean=-0.002769 std=0.04027 min=-0.1683 max=0.1992
+p003 (1024,) float32 mean=4.368e-08 std=2.175e-06 min=-9.009e-06 max=9.377e-06
+p004 (512, 1024) float32 mean=-0.001789 std=0.03082 min=-0.1739 max=0.1527
+p005 (512,) float32 mean=7.565e-08 std=2.643e-06 min=-8.786e-06 max=1.325e-05
+p006 (1024,) float32 mean=0.9656 std=0.0393 min=0.842 max=1.125
+p007 (1024,) float32 mean=-0.05256 std=0.03262 min=-0.1495 max=0.04414
+p008 (1024,) float32 mean=-0.838 std=1.221 min=-3.721 max=3.625
+p009 (1024,) float32 mean=4.408 std=0.9185 min=2.251 max=10.14
+p010 () int64 mean=2398 std=0 min=2398 max=2398
+p011 (512,) float32 mean=0.9856 std=0.03983 min=0.8725 max=1.1
+p012 (512,) float32 mean=-0.04617 std=0.03129 min=-0.1445 max=0.05035
+p013 (512,) float32 mean=-0.6412 std=0.8624 min=-2.855 max=2.307
+p014 (512,) float32 mean=4.323 std=0.9129 min=1.597 max=7.61
+p015 () int64 mean=2398 std=0 min=2398 max=2398
+p016 (1024, 512) float32 mean=-0.001349 std=0.03568 min=-0.1618 max=0.1525
+p017 (1024,) float32 mean=7.087e-09 std=6.074e-07 min=-3.444e-06 max=3.5e-06
+p018 (512, 1024) float32 mean=-0.0001192 std=0.02802 min=-0.1338 max=0.124
+p019 (512,) float32 mean=-2.23e-08 std=1.215e-06 min=-4.938e-06 max=4.193e-06
+p020 (1024,) float32 mean=0.9336 std=0.03915 min=0.8094 max=1.042
+p021 (1024,) float32 mean=-0.02093 std=0.02834 min=-0.1118 max=0.08954
+p022 (1024,) float32 mean=-0.6141 std=1.317 min=-4.555 max=3.984
+p023 (1024,) float32 mean=8.668 std=1.885 min=3.54 max=16.24
+p024 () int64 mean=2398 std=0 min=2398 max=2398
+p025 (512,) float32 mean=0.8937 std=0.03188 min=0.8093 max=0.9774
+p026 (512,) float32 mean=-0.05091 std=0.02882 min=-0.1386 max=0.04095
+p027 (512,) float32 mean=-0.03496 std=0.9764 min=-2.776 max=2.665
+p028 (512,) float32 mean=7.08 std=1.446 min=3.404 max=12.48
+p029 () int64 mean=2398 std=0 min=2398 max=2398
+p030 (1024, 512) float32 mean=0.001426 std=0.03179 min=-0.1398 max=0.1433
+p031 (1024,) float32 mean=-8.699e-09 std=2.44e-07 min=-9.769e-07 max=1.03e-06
+p032 (512, 1024) float32 mean=0.001278 std=0.02625 min=-0.1187 max=0.1107
+p033 (512,) float32 mean=-1.264e-08 std=8.45e-07 min=-3.593e-06 max=3.057e-06
+p034 (1024,) float32 mean=0.8968 std=0.03856 min=0.7561 max=1.031
+p035 (1024,) float32 mean=-0.01374 std=0.02828 min=-0.1182 max=0.07981
+p036 (1024,) float32 mean=0.8324 std=1.842 min=-4.885 max=6.858
+p037 (1024,) float32 mean=12.79 std=2.849 min=5.447 max=24.12
+p038 () int64 mean=2398 std=0 min=2398 max=2398
+p039 (512,) float32 mean=0.8269 std=0.03197 min=0.741 max=0.9272
+p040 (512,) float32 mean=-0.06059 std=0.02925 min=-0.142 max=0.01692
+p041 (512,) float32 mean=0.4475 std=1.545 min=-4.03 max=4.209
+p042 (512,) float32 mean=10.13 std=2.621 min=3.66 max=22.42
+p043 () int64 mean=2398 std=0 min=2398 max=2398
+p044 (256, 512) float32 mean=-0.002505 std=0.03982 min=-0.2093 max=0.1676
+p045 (256,) float32 mean=0.009219 std=0.02881 min=-0.04931 max=0.08864
+p046 (128, 256) float32 mean=0.0003387 std=0.04836 min=-0.1826 max=0.1883
+p047 (128,) float32 mean=-1.183e-07 std=1.661e-06 min=-4.165e-06 max=4.011e-06
+p048 (512,) float32 mean=1.004 std=0.03841 min=0.8973 max=1.115
+p049 (512,) float32 mean=0.005014 std=0.1186 min=-0.3309 max=0.3002
+p050 (512,) float32 mean=-7.012e-05 std=0.008248 min=-0.02218 max=0.02724
+p051 (512,) float32 mean=0.001224 std=0.0002021 min=0.0007889 max=0.001949
+p052 () int64 mean=2398 std=0 min=2398 max=2398
+p053 (128,) float32 mean=0.9924 std=0.03037 min=0.921 max=1.061
+p054 (128,) float32 mean=-0.0003068 std=0.0332 min=-0.08679 max=0.07834
+p055 (128,) float32 mean=0.2214 std=2.324 min=-7.657 max=6.829
+p056 (128,) float32 mean=91.6 std=14.61 min=54.37 max=142.3
+p057 () int64 mean=2398 std=0 min=2398 max=2398
+p058 (256, 128) float32 mean=-5.955e-05 std=0.0633 min=-0.1985 max=0.1967
+p059 (256,) float32 mean=0.013 std=0.0618 min=-0.1318 max=0.152
+p060 (128, 256) float32 mean=7.543e-05 std=0.0516 min=-0.2032 max=0.2036
+p061 (128,) float32 mean=0.02341 std=0.04289 min=-0.07958 max=0.109
+p062 (64, 128) float32 mean=-0.0005008 std=0.06631 min=-0.2185 max=0.2263
+p063 (64,) float32 mean=0.02584 std=0.05521 min=-0.1198 max=0.1332
+p064 (128, 64) float32 mean=-0.001358 std=0.08006 min=-0.2271 max=0.2482
+p065 (128,) float32 mean=8.579e-08 std=2.113e-06 min=-6.592e-06 max=6.822e-06
+p066 (64, 128) float32 mean=-0.005534 std=0.06179 min=-0.2044 max=0.2086
+p067 (64,) float32 mean=5.686e-07 std=1.272e-05 min=-3.487e-05 max=4.956e-05
+p068 (128,) float32 mean=0.9883 std=0.03384 min=0.8941 max=1.063
+p069 (128,) float32 mean=0.003942 std=0.03643 min=-0.07859 max=0.1188
+p070 (128,) float32 mean=-0.2685 std=1.445 min=-3.728 max=3.273
+p071 (128,) float32 mean=5.832 std=1.716 min=2.322 max=11.42
+p072 () int64 mean=2398 std=0 min=2398 max=2398
+p073 (64,) float32 mean=1.016 std=0.03635 min=0.9455 max=1.119
+p074 (64,) float32 mean=0.04891 std=0.03146 min=-0.0322 max=0.1293
+p075 (64,) float32 mean=-0.2726 std=0.2998 min=-1.078 max=0.4446
+p076 (64,) float32 mean=0.7624 std=0.1727 min=0.4178 max=1.154
+p077 () int64 mean=2398 std=0 min=2398 max=2398
+p078 (128, 64) float32 mean=-0.0003945 std=0.08099 min=-0.2378 max=0.2577
+p079 (128,) float32 mean=7.584e-09 std=1.797e-06 min=-6.118e-06 max=5.438e-06
+p080 (64, 128) float32 mean=-0.004723 std=0.06394 min=-0.2118 max=0.234
+p081 (64,) float32 mean=-1.332e-06 std=1.162e-05 min=-3.129e-05 max=3.642e-05
+p082 (128,) float32 mean=0.9865 std=0.03991 min=0.8857 max=1.079
+p083 (128,) float32 mean=-0.003255 std=0.03586 min=-0.09891 max=0.1007
+p084 (128,) float32 mean=-0.09907 std=1.667 min=-3.915 max=3.298
+p085 (128,) float32 mean=6.975 std=1.884 min=3.853 max=12.38
+p086 () int64 mean=2398 std=0 min=2398 max=2398
+p087 (64,) float32 mean=1.006 std=0.04848 min=0.8797 max=1.139
+p088 (64,) float32 mean=0.03159 std=0.03431 min=-0.08752 max=0.118
+p089 (64,) float32 mean=-0.2359 std=0.4134 min=-0.8996 max=0.8736
+p090 (64,) float32 mean=0.913 std=0.1692 min=0.576 max=1.454
+p091 () int64 mean=2398 std=0 min=2398 max=2398
+p092 (32, 64) float32 mean=0.005836 std=0.09293 min=-0.2479 max=0.3119
+p093 (32,) float32 mean=0.03803 std=0.07156 min=-0.09179 max=0.163
+p094 (23, 32) float32 mean=-0.03002 std=0.1382 min=-0.4874 max=0.2625
+p095 (23,) float32 mean=-0.01935 std=0.1219 min=-0.1993 max=0.2155
+=== model_3: 158 arrays
+p000 (512, 512) float32 mean=1.83e-05 std=0.02552 min=-0.04419 max=0.04419
+p001 (512,) float32 mean=0 std=0 min=0 max=0
+p002 (1024, 512) float32 mean=3.131e-05 std=0.0255 min=-0.04419 max=0.04419
+p003 (1024,) float32 mean=0 std=0 min=0 max=0
+p004 (512, 1024) float32 mean=-3.747e-05 std=0.01804 min=-0.03125 max=0.03125
+p005 (512,) float32 mean=0 std=0 min=0 max=0
+p006 (1024,) float32 mean=1 std=0 min=1 max=1
+p007 (1024,) float32 mean=0 std=0 min=0 max=0
+p008 (1024,) float32 mean=0 std=0 min=0 max=0
+p009 (1024,) float32 mean=1 std=0 min=1 max=1
+p010 () int64 mean=0 std=0 min=0 max=0
+p011 (512,) float32 mean=1 std=0 min=1 max=1
+p012 (512,) float32 mean=0 std=0 min=0 max=0
+p013 (512,) float32 mean=0 std=0 min=0 max=0
+p014 (512,) float32 mean=1 std=0 min=1 max=1
+p015 () int64 mean=0 std=0 min=0 max=0
+p016 (1024, 512) float32 mean=2.955e-05 std=0.02553 min=-0.04419 max=0.04419
+p017 (1024,) float32 mean=0 std=0 min=0 max=0
+p018 (512, 1024) float32 mean=2.204e-05 std=0.01806 min=-0.03125 max=0.03125
+p019 (512,) float32 mean=0 std=0 min=0 max=0
+p020 (1024,) float32 mean=1 std=0 min=1 max=1
+p021 (1024,) float32 mean=0 std=0 min=0 max=0
+p022 (1024,) float32 mean=0 std=0 min=0 max=0
+p023 (1024,) float32 mean=1 std=0 min=1 max=1
+p024 () int64 mean=0 std=0 min=0 max=0
+p025 (512,) float32 mean=1 std=0 min=1 max=1
+p026 (512,) float32 mean=0 std=0 min=0 max=0
+p027 (512,) float32 mean=0 std=0 min=0 max=0
+p028 (512,) float32 mean=1 std=0 min=1 max=1
+p029 () int64 mean=0 std=0 min=0 max=0
+p030 (1024, 512) float32 mean=2.574e-05 std=0.02552 min=-0.04419 max=0.04419
+p031 (1024,) float32 mean=0 std=0 min=0 max=0
+p032 (512, 1024) float32 mean=-1.862e-05 std=0.01803 min=-0.03125 max=0.03125
+p033 (512,) float32 mean=0 std=0 min=0 max=0
+p034 (1024,) float32 mean=1 std=0 min=1 max=1
+p035 (1024,) float32 mean=0 std=0 min=0 max=0
+p036 (1024,) float32 mean=0 std=0 min=0 max=0
+p037 (1024,) float32 mean=1 std=0 min=1 max=1
+p038 () int64 mean=0 std=0 min=0 max=0
+p039 (512,) float32 mean=1 std=0 min=1 max=1
+p040 (512,) float32 mean=0 std=0 min=0 max=0
+p041 (512,) float32 mean=0 std=0 min=0 max=0
+p042 (512,) float32 mean=1 std=0 min=1 max=1
+p043 () int64 mean=0 std=0 min=0 max=0
+p044 (256, 512) float32 mean=3.341e-05 std=0.02551 min=-0.04419 max=0.04419
+p045 (256,) float32 mean=0 std=0 min=0 max=0
+p046 (128, 256) float32 mean=-0.0001232 std=0.0362 min=-0.0625 max=0.06249
+p047 (128,) float32 mean=0 std=0 min=0 max=0
+p048 (512,) float32 mean=1 std=0 min=1 max=1
+p049 (512,) float32 mean=0 std=0 min=0 max=0
+p050 (512,) float32 mean=0 std=0 min=0 max=0
+p051 (512,) float32 mean=1 std=0 min=1 max=1
+p052 () int64 mean=0 std=0 min=0 max=0
+p053 (128,) float32 mean=1 std=0 min=1 max=1
+p054 (128,) float32 mean=0 std=0 min=0 max=0
+p055 (128,) float32 mean=0 std=0 min=0 max=0
+p056 (128,) float32 mean=1 std=0 min=1 max=1
+p057 () int64 mean=0 std=0 min=0 max=0
+p058 (512, 512) float32 mean=2.903e-05 std=0.02554 min=-0.04419 max=0.04419
+p059 (512,) float32 mean=0 std=0 min=0 max=0
+p060 (1024, 512) float32 mean=-2.07e-05 std=0.02553 min=-0.04419 max=0.04419
+p061 (1024,) float32 mean=0 std=0 min=0 max=0
+p062 (512, 1024) float32 mean=3.53e-05 std=0.01805 min=-0.03125 max=0.03125
+p063 (512,) float32 mean=0 std=0 min=0 max=0
+p064 (1024,) float32 mean=1 std=0 min=1 max=1
+p065 (1024,) float32 mean=0 std=0 min=0 max=0
+p066 (1024,) float32 mean=0 std=0 min=0 max=0
+p067 (1024,) float32 mean=1 std=0 min=1 max=1
+p068 () int64 mean=0 std=0 min=0 max=0
+p069 (512,) float32 mean=1 std=0 min=1 max=1
+p070 (512,) float32 mean=0 std=0 min=0 max=0
+p071 (512,) float32 mean=0 std=0 min=0 max=0
+p072 (512,) float32 mean=1 std=0 min=1 max=1
+p073 () int64 mean=0 std=0 min=0 max=0
+p074 (1024, 512) float32 mean=3.866e-06 std=0.02551 min=-0.04419 max=0.04419
+p075 (1024,) float32 mean=0 std=0 min=0 max=0
+p076 (512, 1024) float32 mean=-8.795e-06 std=0.01805 min=-0.03125 max=0.03125
+p077 (512,) float32 mean=0 std=0 min=0 max=0
+p078 (1024,) float32 mean=1 std=0 min=1 max=1
+p079 (1024,) float32 mean=0 std=0 min=0 max=0
+p080 (1024,) float32 mean=0 std=0 min=0 max=0
+p081 (1024,) float32 mean=1 std=0 min=1 max=1
+p082 () int64 mean=0 std=0 min=0 max=0
+p083 (512,) float32 mean=1 std=0 min=1 max=1
+p084 (512,) float32 mean=0 std=0 min=0 max=0
+p085 (512,) float32 mean=0 std=0 min=0 max=0
+p086 (512,) float32 mean=1 std=0 min=1 max=1
+p087 () int64 mean=0 std=0 min=0 max=0
+p088 (1024, 512) float32 mean=-1.736e-05 std=0.02551 min=-0.04419 max=0.04419
+p089 (1024,) float32 mean=0 std=0 min=0 max=0
+p090 (512, 1024) float32 mean=-2.883e-05 std=0.01805 min=-0.03125 max=0.03125
+p091 (512,) float32 mean=0 std=0 min=0 max=0
+p092 (1024,) float32 mean=1 std=0 min=1 max=1
+p093 (1024,) float32 mean=0 std=0 min=0 max=0
+p094 (1024,) float32 mean=0 std=0 min=0 max=0
+p095 (1024,) float32 mean=1 std=0 min=1 max=1
+p096 () int64 mean=0 std=0 min=0 max=0
+p097 (512,) float32 mean=1 std=0 min=1 max=1
+p098 (512,) float32 mean=0 std=0 min=0 max=0
+p099 (512,) float32 mean=0 std=0 min=0 max=0
+p100 (512,) float32 mean=1 std=0 min=1 max=1
+p101 () int64 mean=0 std=0 min=0 max=0
+p102 (256, 512) float32 mean=-1.173e-05 std=0.02544 min=-0.04419 max=0.04419
+p103 (256,) float32 mean=0 std=0 min=0 max=0
+p104 (128, 256) float32 mean=0.0001834 std=0.03606 min=-0.0625 max=0.0625
+p105 (128,) float32 mean=0 std=0 min=0 max=0
+p106 (512,) float32 mean=1 std=0 min=1 max=1
+p107 (512,) float32 mean=0 std=0 min=0 max=0
+p108 (512,) float32 mean=0 std=0 min=0 max=0
+p109 (512,) float32 mean=1 std=0 min=1 max=1
+p110 () int64 mean=0 std=0 min=0 max=0
+p111 (128,) float32 mean=1 std=0 min=1 max=1
+p112 (128,) float32 mean=0 std=0 min=0 max=0
+p113 (128,) float32 mean=0 std=0 min=0 max=0
+p114 (128,) float32 mean=1 std=0 min=1 max=1
+p115 () int64 mean=0 std=0 min=0 max=0
+p116 (128, 256) float32 mean=-0.0001873 std=0.03606 min=-0.06249 max=0.0625
+p117 (128,) float32 mean=0 std=0 min=0 max=0
+p118 (2, 128) float32 mean=-0.0008078 std=0.05272 min=-0.08819 max=0.08835
+p119 (2,) float32 mean=0 std=0 min=0 max=0
+p120 (256, 128) float32 mean=7.543e-05 std=0.05125 min=-0.08839 max=0.08838
+p121 (256,) float32 mean=0 std=0 min=0 max=0
+p122 (128, 256) float32 mean=-7.555e-05 std=0.03613 min=-0.0625 max=0.0625
+p123 (128,) float32 mean=0 std=0 min=0 max=0
+p124 (64, 128) float32 mean=-0.0004366 std=0.05095 min=-0.08837 max=0.08837
+p125 (64,) float32 mean=0 std=0 min=0 max=0
+p126 (128, 64) float32 mean=-0.001044 std=0.07223 min=-0.125 max=0.125
+p127 (128,) float32 mean=0 std=0 min=0 max=0
+p128 (64, 128) float32 mean=-0.0001118 std=0.05113 min=-0.08837 max=0.08835
+p129 (64,) float32 mean=0 std=0 min=0 max=0
+p130 (128,) float32 mean=1 std=0 min=1 max=1
+p131 (128,) float32 mean=0 std=0 min=0 max=0
+p132 (128,) float32 mean=0 std=0 min=0 max=0
+p133 (128,) float32 mean=1 std=0 min=1 max=1
+p134 () int64 mean=0 std=0 min=0 max=0
+p135 (64,) float32 mean=1 std=0 min=1 max=1
+p136 (64,) float32 mean=0 std=0 min=0 max=0
+p137 (64,) float32 mean=0 std=0 min=0 max=0
+p138 (64,) float32 mean=1 std=0 min=1 max=1
+p139 () int64 mean=0 std=0 min=0 max=0
+p140 (128, 64) float32 mean=-0.0008456 std=0.07221 min=-0.125 max=0.125
+p141 (128,) float32 mean=0 std=0 min=0 max=0
+p142 (64, 128) float32 mean=-0.001248 std=0.05092 min=-0.08836 max=0.08838
+p143 (64,) float32 mean=0 std=0 min=0 max=0
+p144 (128,) float32 mean=1 std=0 min=1 max=1
+p145 (128,) float32 mean=0 std=0 min=0 max=0
+p146 (128,) float32 mean=0 std=0 min=0 max=0
+p147 (128,) float32 mean=1 std=0 min=1 max=1
+p148 () int64 mean=0 std=0 min=0 max=0
+p149 (64,) float32 mean=1 std=0 min=1 max=1
+p150 (64,) float32 mean=0 std=0 min=0 max=0
+p151 (64,) float32 mean=0 std=0 min=0 max=0
+p152 (64,) float32 mean=1 std=0 min=1 max=1
+p153 () int64 mean=0 std=0 min=0 max=0
+p154 (32, 64) float32 mean=0.0005898 std=0.07018 min=-0.1241 max=0.1249
+p155 (32,) float32 mean=0 std=0 min=0 max=0
+p156 (23, 32) float32 mean=0.001308 std=0.1003 min=-0.175 max=0.176
+p157 (23,) float32 mean=0 std=0 min=0 max=0

@@ -1,0 +1,28 @@
+{
+  "class_texts": [
+    "A drummer plays a repeating beat on the drums alone. The hits make a rhythm throughout the clip.",
+    "A single instrument plays a tune by itself. One player carries the melody from note to note.",
+    "A band plays music together. A melody and accompaniment are audible over the beat.",
+    "A single drum hit or struck percussion note rings out, then decays.",
+    "A plucked or bowed string instrument playing individual notes for a sampler.",
+    "An isolated note from a wind instrument, with breath followed by a sustained pitched tone.",
+    "An individual piano or keyboard note struck on the keys and allowed to ring.",
+    "An isolated electronic synthesizer note with a changing oscillator tone.",
+    "One person clearly speaking words aloud, close to the microphone.",
+    "Several people talking. Voices answer each other and overlap in conversation.",
+    "A voice heard through a radio or telephone speaker, or words spoken by a voice synthesizer.",
+    "Someone handles a small object indoors. A door latch clicks, a drawer slides, or dishes clatter.",
+    "A particular vehicle starts up, accelerates, passes by, or brakes.",
+    "A machine is operating. Its motor whirs and its moving parts grind or cycle repeatedly.",
+    "A person makes a bodily sound. Footsteps, breathing, a clap, a cough or a sneeze.",
+    "One animal is audible in the foreground, calling, barking, buzzing or growling.",
+    "A single natural sound in the foreground, such as a splash, thunderclap, gust or crack of ice.",
+    "A sound recording played backward, stretched, distorted or transformed into a strange texture.",
+    "A designed electronic cue for a game or interface, such as a laser zap, alert chime or cartoon whoosh.",
+    "An outdoor nature ambience recorded over time. Birds in the distance, leaves rustling, and a stream form the background.",
+    "Room tone inside a building. Background activity, muffled voices or ventilation fill the enclosed space.",
+    "An outdoor city street ambience. Passing traffic, pedestrians and distant engines make a continuous background.",
+    "An imaginary environment built from layers of synthetic sound. An atmospheric drone fills the scene."
+  ],
+  "use_meta": true
+}

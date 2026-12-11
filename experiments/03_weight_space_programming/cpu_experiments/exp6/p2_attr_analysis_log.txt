@@ -1,0 +1,18 @@
+#04 audio-right/text-wrong: +3/-4 | text-right/audio-wrong: +14/-6 | both-right: +0/-0 | both-wrong: +2/-2
+#06 audio-right/text-wrong: +8/-9 | text-right/audio-wrong: +15/-12 | both-right: +0/-2 | both-wrong: +12/-6
+#07 audio-right/text-wrong: +9/-13 | text-right/audio-wrong: +19/-8 | both-right: +0/-3 | both-wrong: +10/-4
+#08 audio-right/text-wrong: +4/-7 | text-right/audio-wrong: +14/-4 | both-right: +0/-1 | both-wrong: +2/-2
+#13 audio-right/text-wrong: +6/-8 | text-right/audio-wrong: +18/-7 | both-right: +0/-1 | both-wrong: +4/-3
+#15 audio-right/text-wrong: +2/-12 | text-right/audio-wrong: +24/-1 | both-right: +0/-0 | both-wrong: +3/-1
+#16 audio-right/text-wrong: +5/-0 | text-right/audio-wrong: +4/-12 | both-right: +0/-1 | both-wrong: +1/-0
+#17 audio-right/text-wrong: +0/-7 | text-right/audio-wrong: +10/-1 | both-right: +0/-0 | both-wrong: +2/-0
+#18 audio-right/text-wrong: +0/-15 | text-right/audio-wrong: +25/-1 | both-right: +0/-0 | both-wrong: +4/-0
+#19 audio-right/text-wrong: +1/-25 | text-right/audio-wrong: +32/-1 | both-right: +0/-0 | both-wrong: +5/-3
+#20 audio-right/text-wrong: +0/-15 | text-right/audio-wrong: +25/-0 | both-right: +0/-0 | both-wrong: +4/-0
+#21 audio-right/text-wrong: +6/-16 | text-right/audio-wrong: +23/-7 | both-right: +0/-2 | both-wrong: +12/-5
+#22 audio-right/text-wrong: +0/-12 | text-right/audio-wrong: +25/-1 | both-right: +0/-0 | both-wrong: +4/-0
+#23 audio-right/text-wrong: +2/-12 | text-right/audio-wrong: +21/-6 | both-right: +0/-0 | both-wrong: +4/-1
+TRAIN sa=1 st=1: ||fa||=14.23 ||ft||=13.24 gate_a=0.512 a/t contribution=1.130
+TRAIN sa=0.649 st=0.649: ||fa||=10.93 ||ft||=10.84 gate_a=0.510 a/t contribution=1.050
+TRAIN sa=0.649 st=1.0: ||fa||=10.93 ||ft||=13.24 gate_a=0.510 a/t contribution=0.861
+TRAIN sa=1.0 st=0.649: ||fa||=14.23 ||ft||=10.84 gate_a=0.511 a/t contribution=1.378

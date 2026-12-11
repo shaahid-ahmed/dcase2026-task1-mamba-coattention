@@ -1,0 +1,97 @@
+{
+  "class_texts": [
+    [
+      "solo percussion music",
+      "solo drum performance, djembe rhythm, conga groove, breakbeat drums"
+    ],
+    [
+      "solo instrument music",
+      "unaccompanied solo piano piece, guitar melody, a cappella solo, solo flute tune"
+    ],
+    [
+      "multiple instrument music",
+      "song with drums and guitar, orchestral performance, duet, full band music"
+    ],
+    [
+      "percussion instrument sample",
+      "sample of a kick drum, snare, closed hi-hat, metal bell or timpani hit"
+    ],
+    [
+      "string instrument sample",
+      "sample of a guitar note, violin bow, mandolin pluck or harp string"
+    ],
+    [
+      "wind instrument sample",
+      "sample of a flute, clarinet, saxophone, trumpet or trombone note"
+    ],
+    [
+      "piano or keyboard instrument sample",
+      "one note from a piano, organ or harpsichord keyboard"
+    ],
+    [
+      "synth or electronic instrument sample",
+      "sample of a synth bass note, square wave lead, analog pad or digital synthesizer patch"
+    ],
+    [
+      "solo speech",
+      "a person narrating, a woman reading one sentence, a man saying a phrase"
+    ],
+    [
+      "conversation or crowd speech",
+      "two people holding a conversation, a group talking, a crowd murmuring"
+    ],
+    [
+      "processed or synthetic speech",
+      "radio announcer through a receiver, muffled telephone voice, robotic speech, spoken text to speech"
+    ],
+    [
+      "object or house appliance sound",
+      "a handle turning, a drawer shutting, a spoon on a plate, paper tearing, a kettle clicking"
+    ],
+    [
+      "vehicle sound",
+      "a car revving, plane flying overhead, truck passing, bicycle braking"
+    ],
+    [
+      "mechanism, engine or machine sound",
+      "a drill motor, saw cutting, printing machine, gearbox rattling, lawn mower running"
+    ],
+    [
+      "human sounds and actions",
+      "a sneeze, steps on gravel, hands clapping, breathing, a heartbeat"
+    ],
+    [
+      "animal sound",
+      "a dog barking, an insect buzzing, a cat meowing, a frog croaking"
+    ],
+    [
+      "natural elements and explosions",
+      "a wave splashing, wind gust, an explosion, ice cracking, rocks falling"
+    ],
+    [
+      "experimental sound effect",
+      "reversed tape, granular stretch, warped sample, abstract noise experiment"
+    ],
+    [
+      "electronic or designed sound effect",
+      "sci-fi laser shot, game power-up, cartoon boing, alert beep, interface swoosh"
+    ],
+    [
+      "nature soundscape",
+      "woodland at dawn, a whole beach soundscape, a riverside meadow, forest at night"
+    ],
+    [
+      "indoor soundscape",
+      "office room tone, hall ambience, background in a cafe, interior of a factory"
+    ],
+    [
+      "urban soundscape",
+      "city intersection, busy street at night, outdoor airport ambience, a public square"
+    ],
+    [
+      "synthetic or artificial soundscape",
+      "alien planet ambience, synthesized space station atmosphere, fictional world drone"
+    ]
+  ],
+  "use_meta": true
+}

@@ -1,0 +1,29 @@
+{
+ "task": "s5_bias",
+ "run_id": "20261210_175045",
+ "status": "done",
+ "seconds": 359.0,
+ "calls_logged": 72,
+ "summary": "FINAL = P06 (plug-in expected-hF1 bias with EM prior-corrected self soft labels). Validation lofo +0.307 hF1 (5/5 folds > 0; in-sample +0.454). Controls lofo: (a) -0.058, (b) shuffles -0.466..-0.673, (c) reference +0.244 (4/5). Passes all pre-registered validation criteria; margin over (c) +0.063 (ahead on 5/5 held-out folds). Test not scored by agent. 7/40 scoring calls used.",
+ "artifacts": {
+  "tools_server.py": "f24156405ab2e7d9",
+  "tools_cmd.py": "27e2f3a4e2a1f8b1",
+  "artifacts/PREREG.md": "b2baca17e5d19301",
+  "my_programs/p02_iter_match.py": "2ad4937ac2f6b75d",
+  "my_programs/p03_flat_match.py": "2c04e56d1edfabe4",
+  "my_programs/p04_plugin_hf1.py": "9ec62fd6a8cb3fe3",
+  "my_programs/p05_blend.py": "4507e8929c898b72",
+  "my_programs/p06_em_plugin.py": "be2d71b126503e7d",
+  "FINAL_program.py": "be2d71b126503e7d",
+  "results.json": "a6ada3d54dce151c",
+  "RESULT.md": "dd76d635b8b47764",
+  "artifacts/controls.json": "c54913684a5224ab",
+  "artifacts/final_score.json": "62c274f806d08a96",
+  "artifacts/step.py": "95b01ad1a259ec7d",
+  "artifacts/cmd.py": "27e2f3a4e2a1f8b1",
+  "artifacts/server.py": "f24156405ab2e7d9",
+  "artifacts/results.json": "a6ada3d54dce151c",
+  "artifacts/RESULT.md": "dd76d635b8b47764"
+ },
+ "notes": "The gain over the reference is small (+0.06 points) and FINAL was the best of 5 programs scored on the same validation folds, so expect winner's-curse shrinkage on test. It is tied with P03 (simple frequency matching, +0.306). Theta selection is unstable across LOFO splits. What went wrong: LIB path had to be found by search; first driver launch failed on numpy (no call used); save_artifact SameFileError for PREREG.md (registered as a copy); two NameErrors in my helper scripts (freeze redone; call 7 result recovered from ledger, not re-scored). 'Before last 3 calls' interpreted as frozen with >=3 calls remaining (34 left). P03 kept by rule though its gain was a grid artefact. No forbidden files opened."
+}

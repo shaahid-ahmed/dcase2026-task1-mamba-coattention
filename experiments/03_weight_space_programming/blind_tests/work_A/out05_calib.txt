@@ -1,0 +1,27 @@
+== m1A synthetic iid Gaussian input matched to BN_in running stats
+  blk1 BN1024: mean r=+0.987 (pred avg -0.328 vs stored -0.743); var r=+0.754 ratio pred/stored median=0.122
+  blk1 BN512 : mean r=+0.670 (pred avg -0.035 vs stored -0.678); var r=+0.871 ratio pred/stored median=0.164
+  blk2 BN1024: mean r=+0.883 (pred avg -0.016 vs stored -0.176); var r=+0.840 ratio pred/stored median=0.177
+  blk2 BN512 : mean r=+0.706 (pred avg +0.142 vs stored +0.127); var r=+0.639 ratio pred/stored median=0.151
+  blk3 BN1024: mean r=+0.872 (pred avg +0.569 vs stored +1.096); var r=+0.526 ratio pred/stored median=0.142
+  blk3 BN512 : mean r=+0.264 (pred avg +0.053 vs stored -0.315); var r=-0.172 ratio pred/stored median=0.027
+  tail BN128: mean r=+0.868 (pred avg -0.308 vs stored -0.244); var r=+0.804 ratio pred/stored median=0.216
+  frac dead (never active) after proj: 0.0  blk_out mean 0.742
+== m1B synthetic iid Gaussian input matched to BN_in running stats
+  blk1 BN1024: mean r=+0.994 (pred avg -0.432 vs stored -0.920); var r=+0.776 ratio pred/stored median=0.125
+  blk1 BN512 : mean r=+0.550 (pred avg +0.025 vs stored -0.727); var r=+0.831 ratio pred/stored median=0.180
+  blk2 BN1024: mean r=+0.843 (pred avg -0.257 vs stored -0.603); var r=+0.867 ratio pred/stored median=0.194
+  blk2 BN512 : mean r=+0.794 (pred avg +0.222 vs stored -0.047); var r=+0.785 ratio pred/stored median=0.212
+  blk3 BN1024: mean r=+0.887 (pred avg +0.513 vs stored +0.644); var r=+0.828 ratio pred/stored median=0.212
+  blk3 BN512 : mean r=+0.856 (pred avg -0.066 vs stored -0.338); var r=+0.628 ratio pred/stored median=0.136
+  tail BN128: mean r=+0.909 (pred avg -0.418 vs stored -0.289); var r=+0.497 ratio pred/stored median=0.262
+  frac dead (never active) after proj: 0.0  blk_out mean 0.915
+== m2 synthetic iid Gaussian input matched to BN_in running stats
+  blk1 BN1024: mean r=+0.988 (pred avg -0.383 vs stored -0.838); var r=+0.739 ratio pred/stored median=0.109
+  blk1 BN512 : mean r=+0.621 (pred avg -0.013 vs stored -0.641); var r=+0.822 ratio pred/stored median=0.141
+  blk2 BN1024: mean r=+0.816 (pred avg -0.232 vs stored -0.614); var r=+0.837 ratio pred/stored median=0.143
+  blk2 BN512 : mean r=+0.680 (pred avg +0.177 vs stored -0.035); var r=+0.780 ratio pred/stored median=0.154
+  blk3 BN1024: mean r=+0.837 (pred avg +0.731 vs stored +0.832); var r=+0.799 ratio pred/stored median=0.146
+  blk3 BN512 : mean r=+0.591 (pred avg +0.289 vs stored +0.448); var r=+0.438 ratio pred/stored median=0.081
+  tail BN128: mean r=+0.767 (pred avg +0.390 vs stored +0.221); var r=+0.766 ratio pred/stored median=0.162
+  frac dead (never active) after proj: 0.0  blk_out mean 0.729

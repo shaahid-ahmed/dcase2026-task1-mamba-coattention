@@ -1,0 +1,8 @@
+baseline (ReLU after head MLP layers, post-res ReLU, no dropout): fitted loss 0.0112  var ratios: p006:0.98 p011:1.00 p020:1.03 p025:0.90 p034:1.01 p039:0.91 p053:0.88 p068:0.88 p073:1.00 p082:0.88 p087:0.98
+no ReLU after 128->64 head layer: fitted loss 0.0609  var ratios: p006:0.98 p011:0.99 p020:1.04 p025:0.88 p034:1.01 p039:0.87 p053:0.88 p068:1.61 p073:1.01 p082:0.81 p087:0.97
+no ReLU after 256->128 head layer: fitted loss 0.0629  var ratios: p006:0.98 p011:0.96 p020:1.03 p025:0.83 p034:1.00 p039:0.82 p053:0.82 p068:1.49 p073:0.94 p082:1.46 p087:0.92
+no ReLUs in head MLP: fitted loss 0.6491  var ratios: p006:1.03 p011:0.80 p020:1.02 p025:0.65 p034:0.96 p039:0.65 p053:0.61 p068:6.37 p073:0.91 p082:2.38 p087:0.84
+no post-residual ReLU: fitted loss 0.0449  var ratios: p006:0.91 p011:0.84 p020:1.04 p025:0.82 p034:1.30 p039:0.84 p053:1.18 p068:0.86 p073:1.01 p082:1.01 p087:0.99
+dropout 0.1 in blocks: fitted loss 0.0112  var ratios: p006:0.99 p011:1.00 p020:1.03 p025:0.91 p034:1.01 p039:0.91 p053:0.89 p068:0.87 p073:1.03 p082:0.87 p087:1.01
+dropout 0.3 in blocks: fitted loss 0.0134  var ratios: p006:0.97 p011:1.01 p020:1.02 p025:0.92 p034:1.01 p039:0.92 p053:0.88 p068:0.87 p073:1.12 p082:0.86 p087:1.09
+dropout 0.5 in blocks: fitted loss 0.0223  var ratios: p006:0.99 p011:1.03 p020:1.03 p025:0.94 p034:1.01 p039:0.94 p053:0.87 p068:0.86 p073:1.28 p082:0.84 p087:1.23

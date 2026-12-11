@@ -1,0 +1,31 @@
+branch_act chosen by model_2 fit: False
+=== fit model_1 branch B input distribution (branch-B BN stats only)
+   it 0 loss 0.9709
+   it 200 loss 0.0068
+   it 400 loss 0.0055
+   it 599 loss 0.0047
+input-B corr spectrum top10 [45.037 36.66  33.986 31.254 27.353 24.091 21.234 20.635 17.008 16.342] PR 27.746706008911133
+input-A corr spectrum top10 [62.531 54.951 46.916 44.416 34.937 31.063 28.821 25.444 20.404 16.022] PR 16.11777687072754
+corr between fitted A and B input correlation matrices (off-diag): 0.02594137005507946
+=== fusion hypotheses vs model_1 post-fusion BN stats (A,B sampled independently)
+branch_act=True gate=softmax: post-fusion loss=1.9427  p130:mc=+0.945,vr=0.12 p135:mc=+0.999,vr=1.03 p144:mc=+0.965,vr=0.18 p149:mc=+1.000,vr=0.97
+branch_act=True gate=sigmoid: post-fusion loss=1.5633  p130:mc=+0.947,vr=0.15 p135:mc=+0.999,vr=1.03 p144:mc=+0.964,vr=0.21 p149:mc=+1.000,vr=1.00
+branch_act=True gate=none: post-fusion loss=0.2979  p130:mc=+0.948,vr=0.47 p135:mc=+0.999,vr=1.03 p144:mc=+0.954,vr=0.50 p149:mc=+1.000,vr=1.00
+branch_act=False gate=softmax: post-fusion loss=0.3325  p130:mc=+0.996,vr=0.44 p135:mc=+0.999,vr=1.02 p144:mc=+0.998,vr=0.47 p149:mc=+1.000,vr=1.01
+branch_act=False gate=sigmoid: post-fusion loss=0.1394  p130:mc=+0.997,vr=0.60 p135:mc=+0.999,vr=1.02 p144:mc=+0.998,vr=0.62 p149:mc=+1.000,vr=1.04
+branch_act=False gate=none: post-fusion loss=0.1569  p130:mc=+0.997,vr=1.69 p135:mc=+0.999,vr=1.02 p144:mc=+0.998,vr=1.60 p149:mc=+1.000,vr=1.01
+fixed gate A only: post-fusion loss=0.0275
+fixed gate B only: post-fusion loss=0.0283
+fixed gate 0.5/0.5: post-fusion loss=0.3416
+gate (softmax) weight on branch A: mean 0.504 sd 0.041 min 0.346 max 0.632; quantiles [0.4   0.451 0.506 0.555 0.589]
+branch output norms: |hA| mean 6.41, |hB| mean 7.25; cos(mean hA, mean hB)=-0.035
+=== model_1 outputs: logit mean per class [-1.412 -0.381 -2.888 -0.892 -3.022 -2.978 -4.029 -1.587 -2.503 -4.253 -2.46  -0.534 -5.357 -4.255 -0.802 -4.938 -2.365 -0.62  -1.645 -4.031 -2.837 -0.834 -5.096]
+    logit sd per class [3.523 3.554 3.678 2.789 4.379 4.496 3.682 2.998 3.871 3.757 3.216 3.818 3.32  3.905 2.748 3.844 3.496 2.526 2.656 3.586 2.547 2.471 4.015]
+    overall logit mean -2.596; frac logits>0 0.234; mean sum-of-sigmoids per sample 5.98; mean max softmax 0.706; argmax class histogram [1237 1770  311  491  894  778  348  569  996  267  480 1936  137  365 1515  350  966  712  287  384  164 1130  297]
+    mean sigmoid per class [0.323 0.444 0.243 0.367 0.249 0.252 0.154 0.325 0.261 0.166 0.232 0.435 0.085 0.158 0.364 0.115 0.251 0.429 0.311 0.154 0.18  0.356 0.126]
+=== model_2 outputs: logit mean per class [-1.493 -0.416 -2.359 -0.641 -2.629 -2.677 -2.926 -1.276 -1.875 -3.471 -2.148  0.702 -2.722 -2.15  -0.566 -2.738 -1.435 -0.558 -1.434 -4.139 -2.975 -0.326 -4.409]
+    logit sd per class [3.717 2.874 3.034 3.356 3.754 4.03  3.141 3.294 3.809 3.476 3.002 3.09  3.429 3.042 2.803 3.331 3.663 2.132 2.364 4.845 3.477 2.733 3.836]
+    overall logit mean -1.942; frac logits>0 0.258; mean sum-of-sigmoids per sample 6.68; mean max softmax 0.744; argmax class histogram [1059 1076  320  986  771  870  582  477 1372   78  531 1789  184  413 1426  270  959  491  427  625  257 1071  350]
+    mean sigmoid per class [0.305 0.417 0.227 0.373 0.231 0.238 0.184 0.353 0.279 0.206 0.238 0.53  0.24  0.243 0.398 0.213 0.319 0.428 0.308 0.189 0.214 0.41  0.136]
+corr of per-class mean logits m1 vs m2: 0.8807397484779358  corr per-class mean sigmoid: 0.9067267179489136
+corr of per-class mean logits (centered per sample) m1 vs m2: 0.8807397484779358

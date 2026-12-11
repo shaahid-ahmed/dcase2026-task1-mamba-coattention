@@ -1,0 +1,3 @@
+per-class (audio-text) solo acc diff: train vs val  pearson 0.85 spearman 0.80
+per-predicted-class precision diff (audio-text): train vs val pearson 0.67 spearman 0.70
+train mean diff 0.007, val mean diff -0.009

@@ -1,0 +1,28 @@
+{
+  "class_texts": [
+    "drum loop, solo drums, percussion groove, hand drumming, rhythmic pattern",
+    "solo melody, instrumental phrase, solo guitar riff, piano piece, unaccompanied performance",
+    "band recording, full arrangement, song excerpt, ensemble, instrumental backing track",
+    "one shot, drum sample, snare hit, cymbal crash, bell strike, percussion sample pack",
+    "single note, bowed violin sample, plucked guitar string, string instrument multisample",
+    "single note, brass, flute, saxophone, woodwind instrument sample",
+    "piano key, isolated piano note, harpsichord, sampled keyboard, note velocity",
+    "synth note, analog synthesizer patch, electronic bass tone, oscillator, multisample",
+    "monologue, spoken sentence, narrator, one speaker, voice recording",
+    "conversation, crowd chatter, people talking, dialogue, speech babble",
+    "radio voice, telephone speech, vocoder, robot voice, text to speech",
+    "foley, household object, cupboard door, keys jangling, appliance, cutlery",
+    "vehicle pass-by, car engine rev, airplane flyover, train passing, motorcycle start",
+    "machinery, industrial motor, drill, gears turning, chainsaw, machine running",
+    "body foley, footsteps, cough, breath, hands clapping, person walking",
+    "animal call, barking dog, meow, purr, insect buzz, individual bird call",
+    "water splash, thunder crack, fire crackling, explosion, single wind gust",
+    "sound experiment, reversed recording, time stretched, granular processing, strange texture",
+    "game sound effect, interface beep, sci-fi laser, cartoon boing, notification",
+    "field recording, nature ambience, forest atmosphere, woodland birds, countryside background",
+    "interior ambience, room tone, office background, inside a hall, reverberant room",
+    "city ambience, street atmosphere, busy road background, outdoor traffic bed",
+    "artificial ambience, fantasy atmosphere, space drone, imaginary landscape, synthetic environment"
+  ],
+  "use_meta": true
+}

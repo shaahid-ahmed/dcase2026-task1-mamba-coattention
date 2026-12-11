@@ -1,0 +1,72 @@
+{
+ "control": {
+  "dataset_label": 0.801,
+  "other": 0.156,
+  "both": 0.025,
+  "neither": 0.018,
+  "n": 282
+ },
+ "control | annot_conf<=3": {
+  "dataset_label": 0.742,
+  "other": 0.204,
+  "both": 0.032,
+  "neither": 0.022,
+  "n": 93
+ },
+ "control | annot_conf>=4": {
+  "dataset_label": 0.831,
+  "other": 0.132,
+  "both": 0.021,
+  "neither": 0.016,
+  "n": 189
+ },
+ "control | multi_window": {
+  "dataset_label": 0.755,
+  "other": 0.214,
+  "both": 0.019,
+  "neither": 0.013,
+  "n": 159
+ },
+ "control | single_window": {
+  "dataset_label": 0.862,
+  "other": 0.081,
+  "both": 0.033,
+  "neither": 0.024,
+  "n": 123
+ },
+ "error": {
+  "dataset_label": 0.355,
+  "other": 0.535,
+  "both": 0.043,
+  "neither": 0.067,
+  "n": 282
+ },
+ "error | annot_conf<=3": {
+  "dataset_label": 0.33,
+  "other": 0.559,
+  "both": 0.048,
+  "neither": 0.064,
+  "n": 188
+ },
+ "error | annot_conf>=4": {
+  "dataset_label": 0.404,
+  "other": 0.489,
+  "both": 0.032,
+  "neither": 0.074,
+  "n": 94
+ },
+ "error | multi_window": {
+  "dataset_label": 0.401,
+  "other": 0.479,
+  "both": 0.06,
+  "neither": 0.06,
+  "n": 167
+ },
+ "error | single_window": {
+  "dataset_label": 0.287,
+  "other": 0.617,
+  "both": 0.017,
+  "neither": 0.078,
+  "n": 115
+ }
+}

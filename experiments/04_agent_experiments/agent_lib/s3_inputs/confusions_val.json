@@ -1,0 +1,127 @@
+[
+ {
+  "true": "ss-n",
+  "pred": "fx-n",
+  "count_over_3_seeds": 35
+ },
+ {
+  "true": "fx-o",
+  "pred": "fx-m",
+  "count_over_3_seeds": 34
+ },
+ {
+  "true": "fx-a",
+  "pred": "ss-n",
+  "count_over_3_seeds": 33
+ },
+ {
+  "true": "ss-u",
+  "pred": "ss-i",
+  "count_over_3_seeds": 33
+ },
+ {
+  "true": "m-m",
+  "pred": "m-sp",
+  "count_over_3_seeds": 32
+ },
+ {
+  "true": "fx-m",
+  "pred": "fx-o",
+  "count_over_3_seeds": 28
+ },
+ {
+  "true": "sp-p",
+  "pred": "sp-s",
+  "count_over_3_seeds": 26
+ },
+ {
+  "true": "ss-i",
+  "pred": "ss-u",
+  "count_over_3_seeds": 24
+ },
+ {
+  "true": "m-si",
+  "pred": "m-sp",
+  "count_over_3_seeds": 23
+ },
+ {
+  "true": "fx-v",
+  "pred": "ss-u",
+  "count_over_3_seeds": 22
+ },
+ {
+  "true": "fx-n",
+  "pred": "ss-n",
+  "count_over_3_seeds": 19
+ },
+ {
+  "true": "fx-ex",
+  "pred": "fx-h",
+  "count_over_3_seeds": 18
+ },
+ {
+  "true": "m-sp",
+  "pred": "m-si",
+  "count_over_3_seeds": 16
+ },
+ {
+  "true": "sp-s",
+  "pred": "sp-p",
+  "count_over_3_seeds": 16
+ },
+ {
+  "true": "fx-o",
+  "pred": "fx-n",
+  "count_over_3_seeds": 16
+ },
+ {
+  "true": "is-e",
+  "pred": "is-p",
+  "count_over_3_seeds": 15
+ },
+ {
+  "true": "sp-c",
+  "pred": "ss-u",
+  "count_over_3_seeds": 14
+ },
+ {
+  "true": "ss-u",
+  "pred": "sp-c",
+  "count_over_3_seeds": 14
+ },
+ {
+  "true": "fx-n",
+  "pred": "fx-o",
+  "count_over_3_seeds": 14
+ },
+ {
+  "true": "m-si",
+  "pred": "fx-ex",
+  "count_over_3_seeds": 14
+ },
+ {
+  "true": "fx-ex",
+  "pred": "fx-el",
+  "count_over_3_seeds": 13
+ },
+ {
+  "true": "ss-n",
+  "pred": "ss-u",
+  "count_over_3_seeds": 13
+ },
+ {
+  "true": "sp-c",
+  "pred": "ss-i",
+  "count_over_3_seeds": 13
+ },
+ {
+  "true": "ss-u",
+  "pred": "fx-v",
+  "count_over_3_seeds": 12
+ },
+ {
+  "true": "fx-el",
+  "pred": "fx-o",
+  "count_over_3_seeds": 12
+ }
+]

@@ -1,0 +1,98 @@
+{
+  "class_texts": [
+    [
+      "synthetic or artificial soundscape",
+      "artificial ambience, fantasy atmosphere, space drone, imaginary landscape, synthetic environment"
+    ],
+    [
+      "urban soundscape",
+      "city ambience, street atmosphere, busy road background, outdoor traffic bed"
+    ],
+    [
+      "object or house appliance sound",
+      "foley, household object, cupboard door, keys jangling, appliance, cutlery",
+      "a handle turning, a drawer shutting, a spoon on a plate, paper tearing, a kettle clicking"
+    ],
+    [
+      "mechanism, engine or machine sound",
+      "machinery, industrial motor, drill, gears turning, chainsaw, machine running"
+    ],
+    [
+      "processed or synthetic speech",
+      "radio voice, telephone speech, vocoder, robot voice, text to speech"
+    ],
+    [
+      "solo instrument music",
+      "solo melody, instrumental phrase, solo guitar riff, piano piece, unaccompanied performance"
+    ],
+    [
+      "electronic or designed sound effect",
+      "game sound effect, interface beep, sci-fi laser, cartoon boing, notification"
+    ],
+    [
+      "wind instrument sample",
+      "single note, brass, flute, saxophone, woodwind instrument sample"
+    ],
+    [
+      "nature soundscape",
+      "Soundscape. Ambient field recording in a forest, on a beach or in another natural habitat."
+    ],
+    [
+      "indoor soundscape",
+      "interior ambience, room tone, office background, inside a hall, reverberant room"
+    ],
+    [
+      "human sounds and actions",
+      "body foley, footsteps, cough, breath, hands clapping, person walking"
+    ],
+    [
+      "experimental sound effect",
+      "sound experiment, reversed recording, time stretched, granular processing, strange texture"
+    ],
+    [
+      "solo speech",
+      "monologue, spoken sentence, narrator, one speaker, voice recording"
+    ],
+    [
+      "piano or keyboard instrument sample",
+      "piano key, isolated piano note, harpsichord, sampled keyboard, note velocity"
+    ],
+    [
+      "solo percussion music",
+      "drum loop, solo drums, percussion groove, hand drumming, rhythmic pattern"
+    ],
+    [
+      "natural elements and explosions",
+      "Sound effect. A distinct splash, gust, crack, explosion or other single event in nature."
+    ],
+    [
+      "multiple instrument music",
+      "band recording, full arrangement, song excerpt, ensemble, instrumental backing track"
+    ],
+    [
+      "string instrument sample",
+      "single note, bowed violin sample, plucked guitar string, string instrument multisample"
+    ],
+    [
+      "animal sound",
+      "Sound effect. A particular animal making a call, moving, growling or buzzing."
+    ],
+    [
+      "vehicle sound",
+      "vehicle pass-by, car engine rev, airplane flyover, train passing, motorcycle start"
+    ],
+    [
+      "percussion instrument sample",
+      "one shot, drum sample, snare hit, cymbal crash, bell strike, percussion sample pack"
+    ],
+    [
+      "conversation or crowd speech",
+      "conversation, crowd chatter, people talking, dialogue, speech babble"
+    ],
+    [
+      "synth or electronic instrument sample",
+      "synth note, analog synthesizer patch, electronic bass tone, oscillator, multisample"
+    ]
+  ],
+  "use_meta": true
+}

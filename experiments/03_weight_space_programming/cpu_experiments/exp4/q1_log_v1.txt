@@ -1,0 +1,130 @@
+== splits (vs baseline both fold f) ==
+base/both/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+base/audio/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/both/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/audio/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+xswap/both/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/both/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/audio/fold0 {'md5': 'f5c24a27f48ab7c179bfcb7020031246', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+balmed/both/fold0 {'md5': '8ed8b189579b0959521dd38d66fbb726', 'rows': 11769, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 813}
+balmed/audio/fold0 {'md5': '8ed8b189579b0959521dd38d66fbb726', 'rows': 11769, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 813}
+base/both/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+base/audio/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/both/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/audio/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+xswap/both/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/both/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/audio/fold1 {'md5': '94486ce8e071906a16b49cccb5e3a1ff', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+balmed/both/fold1 {'md5': 'dba19f81da205636532c42c56c3716d7', 'rows': 11770, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 814}
+balmed/audio/fold1 {'md5': 'dba19f81da205636532c42c56c3716d7', 'rows': 11770, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 814}
+base/both/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+base/audio/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/both/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/audio/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+xswap/both/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/both/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/audio/fold2 {'md5': '9bff6cc6b94d8cdd1145a12b84c9f381', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+balmed/both/fold2 {'md5': 'fc62b950ddd37a809842c7676bbcb268', 'rows': 11770, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 814}
+balmed/audio/fold2 {'md5': 'fc62b950ddd37a809842c7676bbcb268', 'rows': 11770, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 814}
+base/both/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+base/audio/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/both/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/audio/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+xswap/both/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/both/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/audio/fold3 {'md5': '55c629df90a6fbf947ebe370c7bb0987', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+balmed/both/fold3 {'md5': 'd4f1d51a07df6b6f05ba813fb63aa538', 'rows': 11781, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 825}
+balmed/audio/fold3 {'md5': 'd4f1d51a07df6b6f05ba813fb63aa538', 'rows': 11781, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 825}
+base/both/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+base/audio/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/both/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix03/audio/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+xswap/both/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/both/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+mix02h07/audio/fold4 {'md5': '243f312340e6f26936f5aa29d7b65a17', 'rows': 10956, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 0}
+balmed/both/fold4 {'md5': '7736230127481e2f4a797671602a17ec', 'rows': 11770, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 814}
+balmed/audio/fold4 {'md5': '7736230127481e2f4a797671602a17ec', 'rows': 11770, 'same_test': True, 'same_val': True, 'same_train_bsd10k': True, 'extra_nonBSD10k_train_rows': 814}
+{'pairwise_disjoint': True, 'union': 10956, 'n': 10956, 'fold0_test_in_other_folds_trainval': 8768, 'fold1_test_in_other_folds_trainval': 8764, 'fold2_test_in_other_folds_trainval': 8764, 'fold3_test_in_other_folds_trainval': 8764, 'fold4_test_in_other_folds_trainval': 8764}
+
+== vs reconstructed fold-0 init (seed 1821) ==
+base/fold0             L1audio corr init=0.513 ctrl=0.000 | all corr=0.837 reldist=0.595
+mix03/fold0            L1audio corr init=0.562 ctrl=0.002 | all corr=0.870 reldist=0.518
+xswap/fold0            L1audio corr init=0.551 ctrl=-0.001 | all corr=0.865 reldist=0.540
+mix02h07/fold0         L1audio corr init=0.673 ctrl=0.002 | all corr=0.930 reldist=0.383
+balmed/fold0           L1audio corr init=0.507 ctrl=-0.002 | all corr=0.830 reldist=0.616
+base/fold1             L1audio corr init=0.004 ctrl=0.004 | all corr=0.621 reldist=0.902
+mix03/fold1            L1audio corr init=0.001 ctrl=0.003 | all corr=0.610 reldist=0.898
+xswap/fold1            L1audio corr init=-0.001 ctrl=0.003 | all corr=0.623 reldist=0.897
+mix02h07/fold1         L1audio corr init=0.002 ctrl=0.003 | all corr=0.638 reldist=0.872
+balmed/fold1           L1audio corr init=0.002 ctrl=-0.000 | all corr=0.607 reldist=0.927
+base/fold2             L1audio corr init=-0.001 ctrl=-0.002 | all corr=0.598 reldist=0.934
+mix03/fold2            L1audio corr init=-0.001 ctrl=-0.001 | all corr=0.617 reldist=0.888
+xswap/fold2            L1audio corr init=0.003 ctrl=-0.000 | all corr=0.605 reldist=0.920
+mix02h07/fold2         L1audio corr init=0.001 ctrl=0.003 | all corr=0.645 reldist=0.864
+balmed/fold2           L1audio corr init=0.000 ctrl=0.002 | all corr=0.601 reldist=0.936
+base/fold3             L1audio corr init=-0.000 ctrl=0.001 | all corr=0.618 reldist=0.904
+mix03/fold3            L1audio corr init=0.001 ctrl=0.001 | all corr=0.630 reldist=0.876
+xswap/fold3            L1audio corr init=0.002 ctrl=0.002 | all corr=0.582 reldist=0.954
+mix02h07/fold3         L1audio corr init=0.000 ctrl=-0.002 | all corr=0.643 reldist=0.867
+balmed/fold3           L1audio corr init=-0.000 ctrl=0.002 | all corr=0.589 reldist=0.952
+base/fold4             L1audio corr init=0.002 ctrl=-0.001 | all corr=0.613 reldist=0.911
+mix03/fold4            L1audio corr init=0.001 ctrl=-0.000 | all corr=0.625 reldist=0.880
+xswap/fold4            L1audio corr init=-0.003 ctrl=0.001 | all corr=0.618 reldist=0.903
+mix02h07/fold4         L1audio corr init=0.002 ctrl=0.002 | all corr=0.632 reldist=0.880
+balmed/fold4           L1audio corr init=-0.001 ctrl=-0.002 | all corr=0.597 reldist=0.938
+
+== pairs ==
+fold0:base-mix03                              L1a corr=0.357 rel=1.136 | all corr=0.743 rel=0.718 | afterWM all corr=0.586 rel=0.911 L1a=0.192 idfrac=0.233
+fold0:base-xswap                              L1a corr=0.369 rel=1.124 | all corr=0.741 rel=0.720 | afterWM all corr=0.586 rel=0.910 L1a=0.186 idfrac=0.223
+fold0:base-mix02h07                           L1a corr=0.406 rel=1.112 | all corr=0.788 rel=0.653 | afterWM all corr=0.644 rel=0.844 L1a=0.270 idfrac=0.443
+fold0:base-balmed                             L1a corr=0.327 rel=1.160 | all corr=0.711 rel=0.761 | afterWM all corr=0.563 rel=0.935 L1a=0.148 idfrac=0.160
+fold0:mix03-xswap                             L1a corr=0.377 rel=1.116 | all corr=0.766 rel=0.685 | afterWM all corr=0.615 rel=0.878 L1a=0.222 idfrac=0.362
+fold0:mix03-mix02h07                          L1a corr=0.438 rel=1.070 | all corr=0.818 rel=0.603 | afterWM all corr=0.691 rel=0.786 L1a=0.340 idfrac=0.533
+fold0:mix03-balmed                            L1a corr=0.352 rel=1.141 | all corr=0.737 rel=0.727 | afterWM all corr=0.583 rel=0.915 L1a=0.172 idfrac=0.260
+fold0:xswap-mix02h07                          L1a corr=0.431 rel=1.080 | all corr=0.813 rel=0.612 | afterWM all corr=0.680 rel=0.800 L1a=0.321 idfrac=0.505
+fold0:xswap-balmed                            L1a corr=0.344 rel=1.148 | all corr=0.733 rel=0.731 | afterWM all corr=0.582 rel=0.914 L1a=0.179 idfrac=0.270
+fold0:mix02h07-balmed                         L1a corr=0.399 rel=1.120 | all corr=0.781 rel=0.663 | afterWM all corr=0.635 rel=0.855 L1a=0.261 idfrac=0.425
+fold1:base-mix03                              L1a corr=0.001 rel=1.413 | all corr=0.524 rel=0.976 | afterWM all corr=0.574 rel=0.924 L1a=0.097 idfrac=0.007
+fold1:base-xswap                              L1a corr=0.008 rel=1.409 | all corr=0.535 rel=0.964 | afterWM all corr=0.583 rel=0.913 L1a=0.107 idfrac=0.006
+fold1:base-mix02h07                           L1a corr=0.006 rel=1.410 | all corr=0.547 rel=0.952 | afterWM all corr=0.592 rel=0.904 L1a=0.095 idfrac=0.007
+fold1:base-balmed                             L1a corr=0.008 rel=1.409 | all corr=0.521 rel=0.979 | afterWM all corr=0.571 rel=0.926 L1a=0.107 idfrac=0.009
+fold1:mix03-xswap                             L1a corr=0.011 rel=1.407 | all corr=0.527 rel=0.973 | afterWM all corr=0.576 rel=0.921 L1a=0.108 idfrac=0.007
+fold1:mix03-mix02h07                          L1a corr=0.011 rel=1.407 | all corr=0.538 rel=0.961 | afterWM all corr=0.585 rel=0.911 L1a=0.096 idfrac=0.007
+fold1:mix03-balmed                            L1a corr=0.008 rel=1.408 | all corr=0.513 rel=0.988 | afterWM all corr=0.562 rel=0.937 L1a=0.101 idfrac=0.009
+fold1:xswap-mix02h07                          L1a corr=0.006 rel=1.410 | all corr=0.549 rel=0.950 | afterWM all corr=0.593 rel=0.902 L1a=0.100 idfrac=0.009
+fold1:xswap-balmed                            L1a corr=0.006 rel=1.410 | all corr=0.523 rel=0.977 | afterWM all corr=0.572 rel=0.925 L1a=0.098 idfrac=0.009
+fold1:mix02h07-balmed                         L1a corr=0.009 rel=1.409 | all corr=0.534 rel=0.965 | afterWM all corr=0.582 rel=0.915 L1a=0.101 idfrac=0.007
+fold2:base-mix03                              L1a corr=0.011 rel=1.408 | all corr=0.512 rel=0.989 | afterWM all corr=0.562 rel=0.937 L1a=0.100 idfrac=0.008
+fold2:base-xswap                              L1a corr=0.015 rel=1.403 | all corr=0.502 rel=0.998 | afterWM all corr=0.554 rel=0.945 L1a=0.099 idfrac=0.008
+fold2:base-mix02h07                           L1a corr=0.006 rel=1.414 | all corr=0.532 rel=0.968 | afterWM all corr=0.578 rel=0.919 L1a=0.092 idfrac=0.008
+fold2:base-balmed                             L1a corr=0.009 rel=1.408 | all corr=0.498 rel=1.002 | afterWM all corr=0.550 rel=0.949 L1a=0.101 idfrac=0.006
+fold2:mix03-xswap                             L1a corr=0.011 rel=1.408 | all corr=0.518 rel=0.983 | afterWM all corr=0.567 rel=0.931 L1a=0.097 idfrac=0.007
+fold2:mix03-mix02h07                          L1a corr=0.006 rel=1.411 | all corr=0.549 rel=0.949 | afterWM all corr=0.595 rel=0.900 L1a=0.099 idfrac=0.007
+fold2:mix03-balmed                            L1a corr=0.007 rel=1.411 | all corr=0.513 rel=0.988 | afterWM all corr=0.563 rel=0.936 L1a=0.100 idfrac=0.006
+fold2:xswap-mix02h07                          L1a corr=-0.003 rel=1.420 | all corr=0.538 rel=0.961 | afterWM all corr=0.585 rel=0.911 L1a=0.100 idfrac=0.008
+fold2:xswap-balmed                            L1a corr=0.011 rel=1.406 | all corr=0.504 rel=0.997 | afterWM all corr=0.555 rel=0.943 L1a=0.098 idfrac=0.008
+fold2:mix02h07-balmed                         L1a corr=0.003 rel=1.417 | all corr=0.535 rel=0.965 | afterWM all corr=0.581 rel=0.916 L1a=0.098 idfrac=0.009
+fold3:base-mix03                              L1a corr=-0.001 rel=1.415 | all corr=0.538 rel=0.962 | afterWM all corr=0.585 rel=0.912 L1a=0.094 idfrac=0.005
+fold3:base-xswap                              L1a corr=0.006 rel=1.412 | all corr=0.499 rel=1.001 | afterWM all corr=0.552 rel=0.946 L1a=0.105 idfrac=0.006
+fold3:base-mix02h07                           L1a corr=0.007 rel=1.410 | all corr=0.548 rel=0.951 | afterWM all corr=0.594 rel=0.901 L1a=0.109 idfrac=0.007
+fold3:base-balmed                             L1a corr=0.007 rel=1.411 | all corr=0.505 rel=0.995 | afterWM all corr=0.556 rel=0.943 L1a=0.099 idfrac=0.007
+fold3:mix03-xswap                             L1a corr=0.008 rel=1.413 | all corr=0.507 rel=0.993 | afterWM all corr=0.557 rel=0.942 L1a=0.092 idfrac=0.008
+fold3:mix03-mix02h07                          L1a corr=0.006 rel=1.410 | all corr=0.558 rel=0.940 | afterWM all corr=0.603 rel=0.891 L1a=0.109 idfrac=0.008
+fold3:mix03-balmed                            L1a corr=0.012 rel=1.409 | all corr=0.513 rel=0.988 | afterWM all corr=0.563 rel=0.936 L1a=0.103 idfrac=0.007
+fold3:xswap-mix02h07                          L1a corr=0.017 rel=1.408 | all corr=0.517 rel=0.983 | afterWM all corr=0.564 rel=0.934 L1a=0.097 idfrac=0.007
+fold3:xswap-balmed                            L1a corr=0.005 rel=1.410 | all corr=0.477 rel=1.022 | afterWM all corr=0.532 rel=0.968 L1a=0.088 idfrac=0.006
+fold3:mix02h07-balmed                         L1a corr=0.006 rel=1.414 | all corr=0.523 rel=0.978 | afterWM all corr=0.570 rel=0.928 L1a=0.103 idfrac=0.008
+fold4:base-mix03                              L1a corr=0.002 rel=1.413 | all corr=0.530 rel=0.970 | afterWM all corr=0.578 rel=0.919 L1a=0.104 idfrac=0.008
+fold4:base-xswap                              L1a corr=0.007 rel=1.410 | all corr=0.524 rel=0.976 | afterWM all corr=0.575 rel=0.922 L1a=0.115 idfrac=0.007
+fold4:base-mix02h07                           L1a corr=0.008 rel=1.409 | all corr=0.535 rel=0.965 | afterWM all corr=0.582 rel=0.915 L1a=0.100 idfrac=0.007
+fold4:base-balmed                             L1a corr=0.010 rel=1.408 | all corr=0.508 rel=0.992 | afterWM all corr=0.559 rel=0.939 L1a=0.102 idfrac=0.008
+fold4:mix03-xswap                             L1a corr=0.011 rel=1.406 | all corr=0.534 rel=0.966 | afterWM all corr=0.582 rel=0.915 L1a=0.107 idfrac=0.006
+fold4:mix03-mix02h07                          L1a corr=0.004 rel=1.412 | all corr=0.545 rel=0.955 | afterWM all corr=0.591 rel=0.905 L1a=0.105 idfrac=0.007
+fold4:mix03-balmed                            L1a corr=0.005 rel=1.412 | all corr=0.517 rel=0.984 | afterWM all corr=0.567 rel=0.932 L1a=0.105 idfrac=0.007
+fold4:xswap-mix02h07                          L1a corr=0.004 rel=1.411 | all corr=0.538 rel=0.961 | afterWM all corr=0.586 rel=0.910 L1a=0.104 idfrac=0.008
+fold4:xswap-balmed                            L1a corr=0.008 rel=1.410 | all corr=0.511 rel=0.989 | afterWM all corr=0.562 rel=0.936 L1a=0.102 idfrac=0.005
+fold4:mix02h07-balmed                         L1a corr=0.006 rel=1.411 | all corr=0.521 rel=0.979 | afterWM all corr=0.570 rel=0.928 L1a=0.102 idfrac=0.007
+base:fold0-fold1(reference, not combinable)   L1a corr=0.014 rel=1.405 | all corr=0.517 rel=0.983
+base:fold1-fold2(reference, not combinable)   L1a corr=0.013 rel=1.406 | all corr=0.514 rel=0.986
+base:fold2-fold3(reference, not combinable)   L1a corr=0.007 rel=1.410 | all corr=0.513 rel=0.987
+base:fold3-fold4(reference, not combinable)   L1a corr=0.005 rel=1.411 | all corr=0.524 rel=0.975

@@ -1,0 +1,28 @@
+== m1A
+blk1 fc1(1024x512)->BN1024: W(1024, 512) LS R2=0.9995; E[in]: mean=0.565 min=0.138 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9995 frac==0=0.00
+blk2 fc1->BN1024: W(1024, 512) LS R2=0.9996; E[in]: mean=0.844 min=0.509 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9996 frac==0=0.00
+blk3 fc1->BN1024: W(1024, 512) LS R2=0.9997; E[in]: mean=1.063 min=0.547 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9997 frac==0=0.00
+blk1 fc2(512x1024)->BN512 [underdet]: W(512, 1024) LS R2=1.0000; E[in]: mean=0.283 min=-0.102 frac<0=0.01 frac<-0.05=0.00 | NNLS R2=1.0000 frac==0=0.50
+proj 256->128 ->BN128 [underdet]: W(128, 256) LS R2=1.0000; E[in]: mean=1.392 min=-2.506 frac<0=0.24 frac<-0.05=0.24 | NNLS R2=1.0000 frac==0=0.50
+== m1B
+blk1 fc1(1024x512)->BN1024: W(1024, 512) LS R2=0.9997; E[in]: mean=0.633 min=0.311 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9997 frac==0=0.00
+blk2 fc1->BN1024: W(1024, 512) LS R2=0.9996; E[in]: mean=0.909 min=0.559 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9996 frac==0=0.00
+blk3 fc1->BN1024: W(1024, 512) LS R2=0.9995; E[in]: mean=1.140 min=0.695 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9995 frac==0=0.00
+blk1 fc2(512x1024)->BN512 [underdet]: W(512, 1024) LS R2=1.0000; E[in]: mean=0.285 min=-0.069 frac<0=0.01 frac<-0.05=0.00 | NNLS R2=1.0000 frac==0=0.50
+proj 256->128 ->BN128 [underdet]: W(128, 256) LS R2=1.0000; E[in]: mean=1.745 min=-2.920 frac<0=0.22 frac<-0.05=0.21 | NNLS R2=1.0000 frac==0=0.50
+== m2
+blk1 fc1(1024x512)->BN1024: W(1024, 512) LS R2=0.9997; E[in]: mean=0.572 min=0.266 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9997 frac==0=0.00
+blk2 fc1->BN1024: W(1024, 512) LS R2=0.9998; E[in]: mean=0.869 min=0.545 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9998 frac==0=0.00
+blk3 fc1->BN1024: W(1024, 512) LS R2=0.9997; E[in]: mean=1.125 min=0.734 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9997 frac==0=0.00
+blk1 fc2(512x1024)->BN512 [underdet]: W(512, 1024) LS R2=1.0000; E[in]: mean=0.296 min=-0.073 frac<0=0.01 frac<-0.05=0.00 | NNLS R2=1.0000 frac==0=0.50
+proj 256->128 ->BN128 [underdet]: W(128, 256) LS R2=1.0000; E[in]: mean=1.202 min=-3.333 frac<0=0.27 frac<-0.05=0.26 | NNLS R2=1.0000 frac==0=0.50
+== m1 head
+hblk1 fc1(128x64)->BN128: W(128, 64) LS R2=0.9999; E[in]: mean=1.842 min=-0.064 frac<0=0.06 frac<-0.05=0.05 | NNLS R2=0.9999 frac==0=0.06
+hblk2 fc1(128x64)->BN128: W(128, 64) LS R2=0.9999; E[in]: mean=2.178 min=0.388 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9999 frac==0=0.00
+hblk1 fc2(64x128)->BN64 [square-ish underdet]: W(64, 128) LS R2=1.0000; E[in]: mean=0.272 min=-0.172 frac<0=0.07 frac<-0.05=0.02 | NNLS R2=1.0000 frac==0=0.50
+hblk2 fc2(64x128)->BN64: W(64, 128) LS R2=1.0000; E[in]: mean=0.275 min=-0.195 frac<0=0.08 frac<-0.05=0.05 | NNLS R2=1.0000 frac==0=0.50
+== m2 head
+hblk1 fc1(128x64)->BN128: W(128, 64) LS R2=0.9999; E[in]: mean=1.614 min=-0.035 frac<0=0.08 frac<-0.05=0.00 | NNLS R2=0.9999 frac==0=0.08
+hblk2 fc1(128x64)->BN128: W(128, 64) LS R2=0.9999; E[in]: mean=1.944 min=0.382 frac<0=0.00 frac<-0.05=0.00 | NNLS R2=0.9999 frac==0=0.00
+hblk1 fc2(64x128)->BN64 [square-ish underdet]: W(64, 128) LS R2=1.0000; E[in]: mean=0.268 min=-0.289 frac<0=0.05 frac<-0.05=0.03 | NNLS R2=1.0000 frac==0=0.50
+hblk2 fc2(64x128)->BN64: W(64, 128) LS R2=1.0000; E[in]: mean=0.259 min=-0.169 frac<0=0.06 frac<-0.05=0.02 | NNLS R2=1.0000 frac==0=0.50

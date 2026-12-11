@@ -1,0 +1,42 @@
+== spectra: effective rank (entropy) and s_max/s_mean: trained m1 | m2 | init m3
+p000 (512, 512): m1 erank=171.6 smax/mean=5.22 | m2 erank=173.6 5.12 | init erank=310.8 2.35
+p002 (1024, 512): m1 erank=205.6 smax/mean=5.02 | m2 erank=215.4 4.67 | init erank=398.7 1.83
+p004 (512, 1024): m1 erank=137.0 smax/mean=7.16 | m2 erank=151.9 6.35 | init erank=398.4 1.82
+p016 (1024, 512): m1 erank=187.0 smax/mean=5.93 | m2 erank=204.3 5.28 | init erank=398.7 1.81
+p018 (512, 1024): m1 erank=124.5 smax/mean=7.87 | m2 erank=147.0 6.91 | init erank=398.6 1.82
+p030 (1024, 512): m1 erank=204.3 smax/mean=7.10 | m2 erank=223.9 5.56 | init erank=398.8 1.81
+p032 (512, 1024): m1 erank=107.6 smax/mean=12.23 | m2 erank=138.9 9.04 | init erank=398.8 1.82
+p044 (256, 512): m1 erank=74.7 smax/mean=5.59 | m2 erank=83.2 5.10 | init erank=198.8 1.82
+p046 (128, 256): m1 erank=53.6 smax/mean=3.75 | m2 erank=56.5 3.64 | init erank=99.9 1.78
+p058 (512, 512): m1 erank=166.4 smax/mean=5.11 | m2 erank=nan nan | init erank=310.5 2.32
+p116 (128, 256): m1 erank=84.0 smax/mean=2.96 | m2 erank=nan nan | init erank=99.1 1.82
+p118 (2, 128): m1 erank=1.1 smax/mean=1.79 | m2 erank=nan nan | init erank=2.0 1.05
+p120 (256, 128): m1 erank=61.7 smax/mean=3.33 | m2 erank=67.9 3.03 | init erank=100.2 1.79
+p122 (128, 256): m1 erank=51.2 smax/mean=4.04 | m2 erank=57.1 3.66 | init erank=100.6 1.78
+p124 (64, 128): m1 erank=34.9 smax/mean=2.70 | m2 erank=37.0 2.63 | init erank=50.4 1.76
+p126 (128, 64): m1 erank=43.8 smax/mean=2.42 | m2 erank=44.2 2.26 | init erank=49.5 1.78
+p128 (64, 128): m1 erank=38.7 smax/mean=2.72 | m2 erank=40.3 2.47 | init erank=49.2 1.85
+p140 (128, 64): m1 erank=43.8 smax/mean=2.33 | m2 erank=45.4 2.13 | init erank=50.5 1.69
+p142 (64, 128): m1 erank=37.9 smax/mean=2.82 | m2 erank=39.2 2.61 | init erank=50.3 1.75
+p154 (32, 64): m1 erank=20.8 smax/mean=2.10 | m2 erank=21.4 2.20 | init erank=24.9 1.78
+p156 (23, 32): m1 erank=12.5 smax/mean=2.51 | m2 erank=13.9 2.33 | init erank=16.2 1.81
+== input-space (row space of first-layer p000) top-32 right-singular subspace overlap (random expectation 0.062)
+ m1A vs m2  : 0.533
+ m1A vs m1B : 0.359
+ m1B vs m2  : 0.388
+ m1A vs m3  : 0.060
+ effective (BN_in folded) m1A vs m2: 0.530, m1A vs m1B: 0.350, m1B vs m2: 0.376
+== cross-layer alignment within blocks: trace(W2W1)/(||W2||F||W1||F) (sign of identity-like / anti-identity residual)
+ m1A blk fc1 p002/fc2 p004: trace-cos=+0.050; init m3 value=-0.001
+ m1A blk fc1 p016/fc2 p018: trace-cos=+0.063; init m3 value=-0.001
+ m1A blk fc1 p030/fc2 p032: trace-cos=+0.021; init m3 value=+0.000
+ m1B blk fc1 p060/fc2 p062: trace-cos=+0.049; init m3 value=-0.000
+ m1B blk fc1 p074/fc2 p076: trace-cos=+0.071; init m3 value=+0.001
+ m1B blk fc1 p088/fc2 p090: trace-cos=+0.037; init m3 value=-0.002
+== p046 rows energy in top-32 output subspace of p044: 0.574 (random 0.125)
+   init: 0.119
+== sparsity: frac |w|<1e-3 per trained matrix (m1):  {'p000': 0.015, 'p002': 0.018, 'p004': 0.025, 'p016': 0.022, 'p018': 0.028, 'p030': 0.026, 'p032': 0.031, 'p044': 0.023, 'p046': 0.019, 'p058': 0.016, 'p060': 0.019, 'p062': 0.026, 'p074': 0.022, 'p076': 0.029, 'p088': 0.025, 'p090': 0.031, 'p102': 0.023, 'p104': 0.018, 'p116': 0.017, 'p118': 0.031, 'p120': 0.01, 'p122': 0.013, 'p124': 0.01, 'p126': 0.007, 'p128': 0.013, 'p140': 0.008, 'p142': 0.01, 'p154': 0.008, 'p156': 0.001}
+== BN gamma min across all BNs m1: 0.543; m2: 0.741
+== BN gamma mean by depth (m1A): blk1 0.927/0.953 blk2 0.856/0.834 blk3 0.773/0.770
+== tail BN beta A vs B corr 0.878; gamma corr -0.083; rm corr -0.237
+== gate: |common|=0.429 |diff|=0.099; bias diff=0.0521; p116 input split usage A/B row-energy: 26.072/26.714

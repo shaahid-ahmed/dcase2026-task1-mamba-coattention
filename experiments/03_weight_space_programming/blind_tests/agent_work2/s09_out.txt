@@ -1,0 +1,63 @@
+=== fit model_2 full net, branch_act=True
+   it 0 loss 1.1761
+   it 200 loss 0.3499
+   it 400 loss 0.3440
+   it 599 loss 0.3421
+model_2 fitted (branch_act=True) final loss 0.3433
+   p006: meanCorr=+0.992 meanErr/sd=0.069 logvarCorr=+0.703 varRatio(geo)=0.936
+   p011: meanCorr=+0.999 meanErr/sd=0.014 logvarCorr=+0.799 varRatio(geo)=0.927
+   p020: meanCorr=+0.994 meanErr/sd=0.043 logvarCorr=+0.769 varRatio(geo)=0.959
+   p025: meanCorr=+0.999 meanErr/sd=0.011 logvarCorr=+0.858 varRatio(geo)=0.902
+   p034: meanCorr=+0.997 meanErr/sd=0.032 logvarCorr=+0.826 varRatio(geo)=0.972
+   p039: meanCorr=+0.999 meanErr/sd=0.017 logvarCorr=+0.915 varRatio(geo)=0.943
+   p053: meanCorr=+0.994 meanErr/sd=0.022 logvarCorr=+0.797 varRatio(geo)=0.820
+   p068: meanCorr=+0.972 meanErr/sd=0.274 logvarCorr=+0.824 varRatio(geo)=0.262
+   p073: meanCorr=+0.999 meanErr/sd=0.018 logvarCorr=+0.858 varRatio(geo)=0.975
+   p082: meanCorr=+0.982 meanErr/sd=0.248 logvarCorr=+0.805 varRatio(geo)=0.309
+   p087: meanCorr=+0.999 meanErr/sd=0.016 logvarCorr=+0.742 varRatio(geo)=0.973
+=== fit model_2 full net, branch_act=False
+   it 0 loss 0.7637
+   it 200 loss 0.0132
+   it 400 loss 0.0109
+   it 599 loss 0.0109
+model_2 fitted (branch_act=False) final loss 0.0102
+   p006: meanCorr=+0.997 meanErr/sd=0.042 logvarCorr=+0.906 varRatio(geo)=0.970
+   p011: meanCorr=+0.999 meanErr/sd=0.015 logvarCorr=+0.964 varRatio(geo)=0.998
+   p020: meanCorr=+0.997 meanErr/sd=0.029 logvarCorr=+0.954 varRatio(geo)=1.017
+   p025: meanCorr=+0.999 meanErr/sd=0.011 logvarCorr=+0.987 varRatio(geo)=0.910
+   p034: meanCorr=+0.999 meanErr/sd=0.025 logvarCorr=+0.969 varRatio(geo)=1.004
+   p039: meanCorr=+0.999 meanErr/sd=0.015 logvarCorr=+0.987 varRatio(geo)=0.911
+   p053: meanCorr=+0.998 meanErr/sd=0.016 logvarCorr=+0.977 varRatio(geo)=0.893
+   p068: meanCorr=+0.999 meanErr/sd=0.025 logvarCorr=+0.989 varRatio(geo)=0.880
+   p073: meanCorr=+1.000 meanErr/sd=0.009 logvarCorr=+0.984 varRatio(geo)=1.001
+   p082: meanCorr=+0.999 meanErr/sd=0.027 logvarCorr=+0.990 varRatio(geo)=0.881
+   p087: meanCorr=+1.000 meanErr/sd=0.008 logvarCorr=+0.979 varRatio(geo)=0.983
+fitted input-A correlation spectrum: top10 [62.53 54.95 46.92 44.42 34.94 31.06 28.82 25.44 20.4  16.02]  participation ratio 16.11777687072754
+HELD-OUT: model_1 branch A with input dist fitted on model_2
+   p006: meanCorr=+0.986 meanErr/sd=0.120 logvarCorr=+0.701 varRatio(geo)=0.631
+   p011: meanCorr=+0.999 meanErr/sd=0.018 logvarCorr=+0.794 varRatio(geo)=0.973
+   p020: meanCorr=+0.993 meanErr/sd=0.056 logvarCorr=+0.850 varRatio(geo)=0.797
+   p025: meanCorr=+0.999 meanErr/sd=0.017 logvarCorr=+0.925 varRatio(geo)=0.913
+   p034: meanCorr=+0.998 meanErr/sd=0.042 logvarCorr=+0.916 varRatio(geo)=0.868
+   p039: meanCorr=+1.000 meanErr/sd=0.018 logvarCorr=+0.989 varRatio(geo)=0.960
+   p053: meanCorr=+0.996 meanErr/sd=0.031 logvarCorr=+0.872 varRatio(geo)=0.723
+   loss 0.08491023629903793
+BASELINE: model_1 branch A with diagonal Gaussian input
+   p006: meanCorr=+0.987 meanErr/sd=0.307 logvarCorr=+0.760 varRatio(geo)=0.121
+   p011: meanCorr=+0.999 meanErr/sd=0.021 logvarCorr=+0.902 varRatio(geo)=0.807
+   p020: meanCorr=+0.998 meanErr/sd=0.146 logvarCorr=+0.878 varRatio(geo)=0.349
+   p025: meanCorr=+0.999 meanErr/sd=0.018 logvarCorr=+0.924 varRatio(geo)=0.844
+   p034: meanCorr=+0.999 meanErr/sd=0.153 logvarCorr=+0.911 varRatio(geo)=0.481
+   p039: meanCorr=+0.999 meanErr/sd=0.026 logvarCorr=+0.988 varRatio(geo)=0.845
+   p053: meanCorr=+0.997 meanErr/sd=0.067 logvarCorr=+0.929 varRatio(geo)=0.491
+   loss 0.9996346831321716
+model_1 branch B with A's fitted correlation structure (B's own mean/var)
+   p064: meanCorr=+0.994 meanErr/sd=0.194 logvarCorr=+0.597 varRatio(geo)=0.351
+   p069: meanCorr=+0.999 meanErr/sd=0.018 logvarCorr=+0.761 varRatio(geo)=0.830
+   p078: meanCorr=+0.994 meanErr/sd=0.086 logvarCorr=+0.758 varRatio(geo)=0.522
+   p083: meanCorr=+0.999 meanErr/sd=0.016 logvarCorr=+0.821 varRatio(geo)=0.861
+   p092: meanCorr=+0.997 meanErr/sd=0.074 logvarCorr=+0.810 varRatio(geo)=0.634
+   p097: meanCorr=+0.999 meanErr/sd=0.019 logvarCorr=+0.823 varRatio(geo)=0.843
+   p111: meanCorr=+0.992 meanErr/sd=0.057 logvarCorr=+0.727 varRatio(geo)=0.600
+   loss 0.34232011437416077
+   branch B diag-Gaussian baseline loss 0.9844616055488586

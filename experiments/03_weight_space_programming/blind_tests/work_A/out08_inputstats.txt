@@ -1,0 +1,10 @@
+E||x||^2: A=0.658 B=0.647 m2=0.661
+||E x||^2: A=0.0349 B=0.0309 m2=0.0348
+corr mean A,B=-0.051  var A,B=0.710  |mean| A,B=-0.029  mean A,m2=0.987 var A,m2=0.916  var B,m2=0.688
+corr(meanA, -meanB)=0.051; cos(meanA,meanB)=-0.051
+var ratio B/A: mean 0.994 sd 0.134
+rms(meanA-mean_m2)=0.00133 vs rms(meanA)=0.00826 -> EMA noise level
+rms(varA-var_m2)/rms(varA - mean)=0.419
+top-50 var dims overlap A/B: 27
+var A quantiles [0.00074 0.00097 0.00122 0.00148 0.00192]  B [0.00069 0.00094 0.00119 0.00151 0.00198]
+gamma A vs m2 corr=0.416, beta A vs m2 corr=0.648, gamma A vs B=0.147, beta A vs B=-0.011

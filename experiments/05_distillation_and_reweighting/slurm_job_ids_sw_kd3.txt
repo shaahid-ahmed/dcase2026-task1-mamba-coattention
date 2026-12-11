@@ -1,0 +1,87 @@
+2026-12-10  lclap-sw  26242337  head_lr=1e-4 seed=865021 fold=0 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f0.json
+2026-12-10  lclap-sw  26242338  head_lr=1e-4 seed=865022 fold=0 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f0.json
+2026-12-10  lclap-sw  26242339  head_lr=1e-4 seed=865023 fold=0 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f0.json
+2026-12-10  lclap-sw  26242340  head_lr=1e-4 seed=865021 fold=1 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f1.json
+2026-12-10  lclap-sw  26242341  head_lr=1e-4 seed=865022 fold=1 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f1.json
+2026-12-10  lclap-sw  26242342  head_lr=1e-4 seed=865023 fold=1 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f1.json
+2026-12-10  lclap-sw  26242343  head_lr=1e-4 seed=865021 fold=2 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f2.json
+2026-12-10  lclap-sw  26242344  head_lr=1e-4 seed=865022 fold=2 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f2.json
+2026-12-10  lclap-sw  26242345  head_lr=1e-4 seed=865023 fold=2 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f2.json
+2026-12-10  lclap-sw  26242346  head_lr=1e-4 seed=865021 fold=3 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f3.json
+2026-12-10  lclap-sw  26242347  head_lr=1e-4 seed=865022 fold=3 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f3.json
+2026-12-10  lclap-sw  26242348  head_lr=1e-4 seed=865023 fold=3 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f3.json
+2026-12-10  lclap-sw  26242349  head_lr=1e-4 seed=865021 fold=4 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f4.json
+2026-12-10  lclap-sw  26242350  head_lr=1e-4 seed=865022 fold=4 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f4.json
+2026-12-10  lclap-sw  26242351  head_lr=1e-4 seed=865023 fold=4 sw=/scratch/<netid>/bst-replication/exp789/sw/train_audit_weights_f4.json
+2026-12-10  lclap-ho3  26242352  head_lr=1e-4 seed=865022 fold=0 part=0
+2026-12-10  lclap-ho3  26242353  head_lr=1e-4 seed=865023 fold=0 part=0
+2026-12-10  lclap-ho3  26242354  head_lr=1e-4 seed=865022 fold=0 part=1
+2026-12-10  lclap-ho3  26242355  head_lr=1e-4 seed=865023 fold=0 part=1
+2026-12-10  lclap-ho3  26242356  head_lr=1e-4 seed=865022 fold=0 part=2
+2026-12-10  lclap-ho3  26242357  head_lr=1e-4 seed=865023 fold=0 part=2
+2026-12-10  lclap-ho3  26242358  head_lr=1e-4 seed=865022 fold=0 part=3
+2026-12-10  lclap-ho3  26242359  head_lr=1e-4 seed=865023 fold=0 part=3
+2026-12-10  lclap-ho3  26242360  head_lr=1e-4 seed=865022 fold=0 part=4
+2026-12-10  lclap-ho3  26242361  head_lr=1e-4 seed=865023 fold=0 part=4
+2026-12-10  teacher3  26242362  fold=0 out=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf3 after=26242352:26242353:26242354:26242355:26242356:26242357:26242358:26242359:26242360:26242361
+2026-12-10  lclap-kd3  26242363  head_lr=1e-4 seed=865021 fold=0 kd=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf3 w=0.5 after=26242362
+2026-12-10  lclap-kd3  26242364  head_lr=1e-4 seed=865022 fold=0 kd=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf3 w=0.5 after=26242362
+2026-12-10  lclap-kd3  26242365  head_lr=1e-4 seed=865023 fold=0 kd=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf3 w=0.5 after=26242362
+2026-12-10  lclap-ho3  26242366  head_lr=1e-4 seed=865022 fold=1 part=0
+2026-12-10  lclap-ho3  26242367  head_lr=1e-4 seed=865023 fold=1 part=0
+2026-12-10  lclap-ho3  26242368  head_lr=1e-4 seed=865022 fold=1 part=1
+2026-12-10  lclap-ho3  26242373  head_lr=1e-4 seed=865023 fold=1 part=1
+2026-12-10  lclap-ho3  26242374  head_lr=1e-4 seed=865022 fold=1 part=2
+2026-12-10  lclap-ho3  26242380  head_lr=1e-4 seed=865023 fold=1 part=2
+2026-12-10  lclap-ho3  26242381  head_lr=1e-4 seed=865022 fold=1 part=3
+2026-12-10  lclap-ho3  26242382  head_lr=1e-4 seed=865023 fold=1 part=3
+2026-12-10  lclap-ho3  26242384  head_lr=1e-4 seed=865022 fold=1 part=4
+2026-12-10  lclap-ho3  26242386  head_lr=1e-4 seed=865023 fold=1 part=4
+2026-12-10  teacher3  26242388  fold=1 out=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf3 after=26242366:26242367:26242368:26242373:26242374:26242380:26242381:26242382:26242384:26242386
+2026-12-10  lclap-kd3  26242390  head_lr=1e-4 seed=865021 fold=1 kd=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf3 w=0.5 after=26242388
+2026-12-10  lclap-kd3  26242391  head_lr=1e-4 seed=865022 fold=1 kd=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf3 w=0.5 after=26242388
+2026-12-10  lclap-kd3  26242392  head_lr=1e-4 seed=865023 fold=1 kd=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf3 w=0.5 after=26242388
+2026-12-10  lclap-ho3  26242393  head_lr=1e-4 seed=865022 fold=2 part=0
+2026-12-10  lclap-ho3  26242398  head_lr=1e-4 seed=865023 fold=2 part=0
+2026-12-10  lclap-ho3  26242401  head_lr=1e-4 seed=865022 fold=2 part=1
+2026-12-10  lclap-ho3  26242402  head_lr=1e-4 seed=865023 fold=2 part=1
+2026-12-10  lclap-ho3  26242403  head_lr=1e-4 seed=865022 fold=2 part=2
+2026-12-10  lclap-ho3  26242405  head_lr=1e-4 seed=865023 fold=2 part=2
+2026-12-10  lclap-ho3  26242406  head_lr=1e-4 seed=865022 fold=2 part=3
+2026-12-10  lclap-ho3  26242408  head_lr=1e-4 seed=865023 fold=2 part=3
+2026-12-10  lclap-ho3  26242409  head_lr=1e-4 seed=865022 fold=2 part=4
+2026-12-10  lclap-ho3  26242412  head_lr=1e-4 seed=865023 fold=2 part=4
+2026-12-10  teacher3  26242413  fold=2 out=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf3 after=26242393:26242398:26242401:26242402:26242403:26242405:26242406:26242408:26242409:26242412
+2026-12-10  lclap-kd3  26242414  head_lr=1e-4 seed=865021 fold=2 kd=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf3 w=0.5 after=26242413
+2026-12-10  lclap-kd3  26242415  head_lr=1e-4 seed=865022 fold=2 kd=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf3 w=0.5 after=26242413
+2026-12-10  lclap-kd3  26242425  head_lr=1e-4 seed=865023 fold=2 kd=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf3 w=0.5 after=26242413
+2026-12-10  lclap-ho3  26242426  head_lr=1e-4 seed=865022 fold=3 part=0
+2026-12-10  lclap-ho3  26242429  head_lr=1e-4 seed=865023 fold=3 part=0
+2026-12-10  lclap-ho3  26242431  head_lr=1e-4 seed=865022 fold=3 part=1
+2026-12-10  lclap-ho3  26242435  head_lr=1e-4 seed=865023 fold=3 part=1
+2026-12-10  lclap-ho3  26242436  head_lr=1e-4 seed=865022 fold=3 part=2
+2026-12-10  lclap-ho3  26242437  head_lr=1e-4 seed=865023 fold=3 part=2
+2026-12-10  lclap-ho3  26242439  head_lr=1e-4 seed=865022 fold=3 part=3
+2026-12-10  lclap-ho3  26242443  head_lr=1e-4 seed=865023 fold=3 part=3
+2026-12-10  lclap-ho3  26242444  head_lr=1e-4 seed=865022 fold=3 part=4
+2026-12-10  lclap-ho3  26242445  head_lr=1e-4 seed=865023 fold=3 part=4
+2026-12-10  teacher3  26242446  fold=3 out=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf3 after=26242426:26242429:26242431:26242435:26242436:26242437:26242439:26242443:26242444:26242445
+2026-12-10  lclap-kd3  26242452  head_lr=1e-4 seed=865021 fold=3 kd=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf3 w=0.5 after=26242446
+2026-12-10  lclap-kd3  26242453  head_lr=1e-4 seed=865022 fold=3 kd=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf3 w=0.5 after=26242446
+2026-12-10  lclap-kd3  26242455  head_lr=1e-4 seed=865023 fold=3 kd=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf3 w=0.5 after=26242446
+2026-12-10  lclap-ho3  26242456  head_lr=1e-4 seed=865022 fold=4 part=0
+2026-12-10  lclap-ho3  26242458  head_lr=1e-4 seed=865023 fold=4 part=0
+2026-12-10  lclap-ho3  26242459  head_lr=1e-4 seed=865022 fold=4 part=1
+2026-12-10  lclap-ho3  26242462  head_lr=1e-4 seed=865023 fold=4 part=1
+2026-12-10  lclap-ho3  26242463  head_lr=1e-4 seed=865022 fold=4 part=2
+2026-12-10  lclap-ho3  26242464  head_lr=1e-4 seed=865023 fold=4 part=2
+2026-12-10  lclap-ho3  26242465  head_lr=1e-4 seed=865022 fold=4 part=3
+2026-12-10  lclap-ho3  26242468  head_lr=1e-4 seed=865023 fold=4 part=3
+2026-12-10  lclap-ho3  26242469  head_lr=1e-4 seed=865022 fold=4 part=4
+2026-12-10  lclap-ho3  26242472  head_lr=1e-4 seed=865023 fold=4 part=4
+2026-12-10  teacher3  26242473  fold=4 out=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf3 after=26242456:26242458:26242459:26242462:26242463:26242464:26242465:26242468:26242469:26242472
+2026-12-10  lclap-kd3  26242478  head_lr=1e-4 seed=865021 fold=4 kd=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf3 w=0.5 after=26242473
+2026-12-10  lclap-kd3  26242479  head_lr=1e-4 seed=865022 fold=4 kd=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf3 w=0.5 after=26242473
+2026-12-10  lclap-kd3  26242484  head_lr=1e-4 seed=865023 fold=4 kd=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf3 w=0.5 after=26242473
+
+[exited with code 0]

@@ -1,0 +1,28 @@
+{
+  "class_texts": [
+    "a drum beat played alone",
+    "a tune played on a single instrument",
+    "a band playing a song together",
+    "one drum hit",
+    "one plucked or bowed string note",
+    "one blown woodwind or brass note",
+    "one piano key ringing",
+    "one note from a synthesizer",
+    "one person speaking",
+    "people talking to each other",
+    "speech coming out of a radio or a voice synthesizer",
+    "an everyday object being handled",
+    "one car or other vehicle in motion",
+    "a powered machine running",
+    "a person making a sound with their body",
+    "an animal calling",
+    "a sudden natural event",
+    "a recording transformed by audio processing",
+    "a designed game or interface sound",
+    "the continuous background sound of nature",
+    "the background sound inside a room",
+    "the outdoor background sound of a city",
+    "the ambience of an imagined environment"
+  ],
+  "use_meta": true
+}

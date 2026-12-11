@@ -1,0 +1,8 @@
+relu after p058=1 p060=1 p062=1: H1a: mR2=+0.999 vR=0.93; H1b: mR2=+0.994 vR=0.92; H2a: mR2=+0.999 vR=0.94; H2b: mR2=+0.996 vR=0.92
+relu after p058=1 p060=1 p062=0: H1a: mR2=+0.444 vR=2.02; H1b: mR2=+0.512 vR=2.03; H2a: mR2=+0.989 vR=1.06; H2b: mR2=+0.989 vR=1.01
+relu after p058=1 p060=0 p062=1: H1a: mR2=+0.813 vR=2.20; H1b: mR2=-0.060 vR=2.08; H2a: mR2=+0.855 vR=2.10; H2b: mR2=+0.376 vR=1.98
+relu after p058=1 p060=0 p062=0: H1a: mR2=+0.394 vR=5.39; H1b: mR2=-1.782 vR=5.39; H2a: mR2=+0.831 vR=2.50; H2b: mR2=+0.135 vR=2.31
+relu after p058=0 p060=1 p062=1: H1a: mR2=+0.815 vR=2.02; H1b: mR2=-0.155 vR=1.93; H2a: mR2=+0.857 vR=2.01; H2b: mR2=+0.156 vR=2.01
+relu after p058=0 p060=1 p062=0: H1a: mR2=+0.324 vR=4.91; H1b: mR2=-1.406 vR=4.74; H2a: mR2=+0.833 vR=2.36; H2b: mR2=-0.092 vR=2.33
+relu after p058=0 p060=0 p062=1: H1a: mR2=-0.145 vR=5.30; H1b: mR2=-7.131 vR=4.94; H2a: mR2=+0.029 vR=5.14; H2b: mR2=-4.985 vR=4.93
+relu after p058=0 p060=0 p062=0: H1a: mR2=+0.160 vR=15.47; H1b: mR2=-12.279 vR=16.29; H2a: mR2=-0.181 vR=6.67; H2b: mR2=-6.768 vR=6.30

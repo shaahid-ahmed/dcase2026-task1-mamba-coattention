@@ -1,0 +1,9 @@
+# Installed into BOTH the HATR env and the CP-JKU env (see setup/create_envs.sh)
+torch>=2.1
+nnsight>=0.4        # tracing / reading / patching activations of any PyTorch model
+captum>=0.7         # Integrated Gradients and other attribution methods
+scikit-learn>=1.3   # linear probes, clustering metrics
+scipy>=1.10
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7

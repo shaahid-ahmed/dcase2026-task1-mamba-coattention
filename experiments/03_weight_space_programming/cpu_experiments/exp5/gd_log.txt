@@ -1,0 +1,10 @@
+fold 0 audio cfg=centroid,rff,10.0,0.5 | base 0.7952 | zero: ES@0 lr0.0001 test 0.7952 final 0.7377 | CF: step0 0.7993 ES@0 lr0.0001 test 0.7993 final 0.7555 min 0.6911
+fold 0 both  cfg=centroid,lin,0.1,0.125 | base 0.7952 | zero: ES@180 lr0.0001 test 0.7719 final 0.7733 | CF: step0 0.7952 ES@110 lr0.0001 test 0.7751 final 0.7737 min 0.7719
+fold 1 audio cfg=gn,lin,0.01,2.0 | base 0.8019 | zero: ES@0 lr0.0001 test 0.8019 final 0.7768 | CF: step0 0.8033 ES@0 lr0.0001 test 0.8033 final 0.7754 min 0.7754
+fold 1 both  cfg=centroid,rff,0.01,0.5 | base 0.8019 | zero: ES@0 lr0.0001 test 0.8019 final 0.7440 | CF: step0 0.7996 ES@0 lr0.0001 test 0.7996 final 0.7503 min 0.2848
+fold 2 audio cfg=centroid,rff,0.1,0.5 | base 0.7832 | zero: ES@50 lr0.0001 test 0.7590 final 0.7522 | CF: step0 0.7873 ES@280 lr0.0001 test 0.7567 final 0.7563 min 0.6883
+fold 2 both  cfg=centroid,rff,0.01,0.25 | base 0.7832 | zero: ES@0 lr0.0001 test 0.7832 final 0.7357 | CF: step0 0.7832 ES@0 lr0.0001 test 0.7832 final 0.7275 min 0.4404
+fold 3 audio cfg=grad,rff,100.0,0.0625 | base 0.8033 | zero: ES@0 lr0.0001 test 0.8033 final 0.7869 | CF: step0 0.8065 ES@0 lr0.0001 test 0.8065 final 0.7618 min 0.7125
+fold 3 both  cfg=grad,rff,100.0,0.0625 | base 0.8033 | zero: ES@0 lr0.0001 test 0.8033 final 0.7490 | CF: step0 0.8097 ES@0 lr0.0001 test 0.8097 final 0.7554 min 0.3428
+fold 4 audio cfg=centroid,lin,0.01,0.125 | base 0.7987 | zero: ES@0 lr0.0001 test 0.7987 final 0.7732 | CF: step0 0.8024 ES@0 lr0.0001 test 0.8024 final 0.7745 min 0.7745
+fold 4 both  cfg=centroid,lin,0.01,0.125 | base 0.7987 | zero: ES@0 lr0.0001 test 0.7987 final 0.7768 | CF: step0 0.8010 ES@0 lr0.0001 test 0.8010 final 0.7786 min 0.7768

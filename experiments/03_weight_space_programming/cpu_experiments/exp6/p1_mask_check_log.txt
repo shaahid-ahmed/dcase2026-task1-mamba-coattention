@@ -1,0 +1,23 @@
+BN layer                                                   clean   train-mask(sim)  meanfield s=0.65   meanfield s=0.8   meanfield s=0.9
+audio_emb_extractor.residual_blocks.0.norm1      1.85/ 0.19       0.96/ 0.02       0.81/ 0.04       1.20/ 0.06       1.51/ 0.13    
+audio_emb_extractor.residual_blocks.0.norm2      1.70/ 0.18       0.97/ 0.04       0.90/ 0.06       1.21/ 0.06       1.44/ 0.11    
+audio_emb_extractor.residual_blocks.1.norm1      1.77/ 0.11       0.99/ 0.03       0.92/ 0.04       1.25/ 0.05       1.50/ 0.08    
+audio_emb_extractor.residual_blocks.1.norm2      1.74/ 0.12       1.01/ 0.04       0.99/ 0.05       1.29/ 0.06       1.51/ 0.09    
+audio_emb_extractor.residual_blocks.2.norm1      1.76/ 0.14       1.01/ 0.03       0.97/ 0.04       1.29/ 0.06       1.52/ 0.10    
+audio_emb_extractor.residual_blocks.2.norm2      1.91/ 0.21       1.02/ 0.03       0.98/ 0.03       1.34/ 0.09       1.62/ 0.14    
+audio_emb_extractor.input_norm                   1.47/ 0.08       0.98/ 0.02       0.62/ 0.02       0.94/ 0.04       1.19/ 0.06    
+audio_emb_extractor.output_norm                  1.72/ 0.09       1.01/ 0.03       1.01/ 0.04       1.30/ 0.06       1.50/ 0.07    
+text_emb_extractor.residual_blocks.0.norm1       1.92/ 0.24       0.99/ 0.02       0.84/ 0.04       1.25/ 0.09       1.57/ 0.16    
+text_emb_extractor.residual_blocks.0.norm2       1.69/ 0.32       0.98/ 0.02       0.91/ 0.05       1.21/ 0.11       1.44/ 0.21    
+text_emb_extractor.residual_blocks.1.norm1       1.73/ 0.12       1.00/ 0.02       0.96/ 0.02       1.26/ 0.05       1.48/ 0.08    
+text_emb_extractor.residual_blocks.1.norm2       1.64/ 0.12       0.99/ 0.03       1.00/ 0.02       1.26/ 0.05       1.44/ 0.09    
+text_emb_extractor.residual_blocks.2.norm1       1.66/ 0.12       0.99/ 0.02       0.99/ 0.02       1.25/ 0.05       1.45/ 0.08    
+text_emb_extractor.residual_blocks.2.norm2       1.67/ 0.19       0.94/ 0.02       0.93/ 0.02       1.23/ 0.08       1.44/ 0.13    
+text_emb_extractor.input_norm                    1.49/ 0.08       1.00/ 0.02       0.63/ 0.02       0.95/ 0.04       1.21/ 0.06    
+text_emb_extractor.output_norm                   1.51/ 0.06       0.98/ 0.03       1.01/ 0.03       1.21/ 0.04       1.36/ 0.05    
+residual_classifier.0.norm1                      1.65/ 0.10       0.99/ 0.02       1.05/ 0.02       1.29/ 0.06       1.46/ 0.08    
+residual_classifier.0.norm2                      1.56/ 0.17       0.94/ 0.04       0.99/ 0.04       1.22/ 0.10       1.39/ 0.14    
+residual_classifier.1.norm1                      1.62/ 0.09       1.01/ 0.02       1.06/ 0.03       1.29/ 0.05       1.45/ 0.07    
+residual_classifier.1.norm2                      1.58/ 0.17       0.98/ 0.02       1.03/ 0.03       1.25/ 0.08       1.41/ 0.13    
+TRAIN acc                                                 0.9639            0.9338            0.9612            0.9628            0.9635
+(cells: median var_ratio eval/running / median |mean shift| in running-sd units)

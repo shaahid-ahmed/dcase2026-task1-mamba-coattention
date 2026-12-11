@@ -1,0 +1,9 @@
+gate=softmax: post-fusion BN loss  rho=0.0:0.331  rho=0.2:0.104  rho=0.4:0.059  rho=0.6:0.038  rho=0.8:0.029  rho=0.9:0.028  rho=1.0:0.027  | mean gate values [0.5010464  0.49895358]
+gate=sigmoid: post-fusion BN loss  rho=0.0:0.139  rho=0.2:0.028  rho=0.4:0.025  rho=0.6:0.036  rho=0.8:0.053  rho=0.9:0.062  rho=1.0:0.073  | mean gate values [0.5680156  0.56571746]
+gate=none: post-fusion BN loss  rho=0.0:0.157  rho=0.2:0.495  rho=0.4:0.667  rho=0.6:0.809  rho=0.8:0.936  rho=0.9:0.996  rho=1.0:1.054  | mean gate values [1. 1.]
+raw first-layer Gram, off-diagonal cosine m1A~m2 0.585
+raw first-layer Gram, off-diagonal cosine m1A~m1B 0.4
+raw first-layer Gram, off-diagonal cosine m2~m1B 0.421
+raw first-layer Gram, off-diagonal cosine m3A~m1A 0.0
+raw first-layer Gram, off-diagonal cosine m3A~m3B -0.005
+null (B input coords permuted): mean -0.000 sd 0.003 max 0.005

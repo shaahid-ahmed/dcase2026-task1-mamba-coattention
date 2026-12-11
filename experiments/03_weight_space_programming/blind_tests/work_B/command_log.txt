@@ -1,0 +1,25 @@
+Command log - blind weight-reading experiment (work_B)
+Interpreter: "<project>/.venv-bst/bin/python" -I  (used only as interpreter)
+Inputs read: /private/tmp/wsp_blind/pkg/{model_1,model_2,model_3}.npz, probe_inputs.npz, probe_notes.txt (nothing else)
+
+1. inspect.py      - list all arrays (shape/dtype/stats). m1: 158 arrays, m2: 96, m3: 158 (m3 = fresh init, nbt=0).
+                     x_A, x_B: 700x512, rows unit-L2-norm.
+2. instats.py      - input BN running mean/var vs probe stats. x_A<->m1 p048 BN (corr mean .984), x_B<->m1 p106 BN (.985),
+                     m2 BN <-> x_A (.981). Swapped: corr ~ -0.05..-0.09. Var ratio probe/running ~1.48 everywhere.
+                     Matched-row cos(x_A,x_B)=0.48 vs 0.08 random.
+3. fwd.py, test_arch.py  - branch hypotheses (act x residual placement); ReLU + post-residual ReLU best (mean-corr .987).
+4. test_head.py    - gate/head variants; mixup simulation: lambda~Beta(1,1) makes branch BN var ratios ~1.0.
+5. test_head2.py / test_head3.py / test_head4.py - head structure search; key: branch output = BN128 with NO activation
+                     -> head BN mean corr >= .99, var ratio ~0.9 under mixup (m1 and m2).
+6. test_final_arch.py - confirm branch acts (ReLU after p000 and p044 needed), softmax gate > sigmoid; ReLU after head linears.
+7. model.py        - final numpy forward (branch, gate, head, m1_forward, m2_forward).
+8. run_models.py   - eval outputs -> outputs.npz (L1, G1, L1A/L1B forced gates, L2 (m2 on x_A), L2B, L3, eA, eB).
+9. semantics.py [kw|full] - per-class keyword enrichment + top-margin notes.
+10. topk.py        - one-vs-rest top items for low-count classes; keyword->class histograms.
+11. grouping.py    - co-activation, soft confusion, final-layer row cosine (m1, m2, m3 control), notes TF-IDF centroids,
+                     input centroids; block permutation test; average-linkage clustering.
+12. modality.py    - cross-modal retrieval A<->B, modality gap, RSA vs notes TF-IDF, NN-note consistency,
+                     near-duplicate / identical-note pairs.
+13. wordprobe.py   - CV ridge word-presence probes (AUC) from x_A vs x_B; BPM LOO regression; exact-duplicate scan.
+14. gate_rel.py    - weight correlations m1/m2/m3; agreement; gate correlates; per-class gate; extremes; counterfactuals.
+15. gate2.py       - gate-logit decomposition (A vs B contributions); class-level gate vs branch confidence; fixed-0.5 gate.

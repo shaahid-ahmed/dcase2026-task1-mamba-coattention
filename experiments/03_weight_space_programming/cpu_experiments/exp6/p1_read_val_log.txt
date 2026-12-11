@@ -1,0 +1,49 @@
+[VAL #01] baseline: acc=80.60 (+0.00 pts) changed=0 b=0 c=0 p_unc=1.000 edit=0
+[VAL #02] read:gate_forced_audio(w=1): acc=71.65 (-8.96 pts) changed=341 b=50 c=207 p_unc=0.000 edit=-
+[VAL #03] read:gate_forced_text(w=0): acc=71.88 (-8.73 pts) changed=349 b=60 c=213 p_unc=0.000 edit=-
+
+VAL fused 0.8060 audio-only 0.7165 text-only 0.7188 oracle(a|t) 0.8534 oracle(a|t|f) 0.8688
+exactly-one-branch-right n=476 fused right on these 0.769 | both right n=1020 fused right 1.000 | neither n=257 fused right 0.105
+errors decomposition: fused errors=340: with exactly one branch right 110, both branches right 0, neither 230
+TRAIN: exactly-one-right n=1741 (0.248) fused right on these 0.918
+VAL one-right: audio right & audio more confident: 173/236; text right & text more confident 169/240
+VAL fused follows audio-pred 0.483 text-pred 0.456 neither 0.061 (on one-right subset)
+
+== label-free train vs val activation statistics ==
+fa     ||x|| train  14.23 val  13.75 | ||x-mu_tr|| train  14.19 val  13.72
+ft     ||x|| train  13.24 val  12.83 | ||x-mu_tr|| train  13.21 val  12.81
+fused  ||x|| train  12.23 val  11.75 | ||x-mu_tr|| train  12.19 val  11.72
+lp7    ||x|| train  32.14 val  30.56 | ||x-mu_tr|| train  26.69 val  25.60
+rc1    ||x|| train  38.47 val  36.85 | ||x-mu_tr|| train  31.22 val  30.01
+cp_h   ||x|| train  31.23 val  30.03 | ||x-mu_tr|| train  23.76 val  22.96
+logit margin median train 5.44 val 4.80; val correct 5.53 val wrong 1.92
+solo-branch margin median: train audio 5.36 val audio 4.85 | train text 4.25 val text 3.87
+
+class  n_val  n_pred  pred/true  val_acc  audio_acc text_acc
+m-sp    109   124   1.14     0.908    0.826     0.862
+m-si    116   102   0.88     0.750    0.716     0.500
+m-m      52    44   0.85     0.712    0.654     0.346
+is-p     97    99   1.02     0.866    0.866     0.814
+is-s     84    81   0.96     0.940    0.869     0.940
+is-w     91    91   1.00     0.967    0.967     0.967
+is-k     58    62   1.07     0.966    0.655     0.948
+is-e     48    40   0.83     0.625    0.562     0.417
+sp-s    129   139   1.08     0.961    0.891     0.915
+sp-c     28    25   0.89     0.500    0.393     0.357
+sp-p     58    53   0.91     0.741    0.586     0.569
+fx-o    194   194   1.00     0.871    0.747     0.830
+fx-v     32    23   0.72     0.500    0.219     0.562
+fx-m     45    43   0.96     0.667    0.400     0.667
+fx-h    156   160   1.03     0.897    0.814     0.827
+fx-a     26    20   0.77     0.500    0.423     0.385
+fx-n    104   117   1.12     0.856    0.760     0.788
+fx-ex    48    43   0.90     0.479    0.458     0.396
+fx-el    33    26   0.79     0.576    0.303     0.667
+ss-n     62    56   0.90     0.661    0.677     0.597
+ss-i     33    42   1.27     0.576    0.455     0.394
+ss-u    115   124   1.08     0.713    0.626     0.557
+ss-s     35    45   1.29     0.886    0.886     0.657
+
+top VAL confusions (true->pred): [(('ss-u', 'ss-i'), 15), (('ss-n', 'fx-n'), 13), (('fx-v', 'ss-u'), 11), (('ss-i', 'ss-u'), 10), (('m-m', 'm-sp'), 9), (('fx-o', 'fx-n'), 9), (('fx-o', 'fx-m'), 8), (('fx-n', 'ss-u'), 8), (('fx-ex', 'fx-h'), 8), (('fx-a', 'ss-n'), 8), (('m-si', 'm-sp'), 7), (('sp-p', 'sp-s'), 7), (('fx-m', 'fx-o'), 7), (('fx-h', 'sp-c'), 6), (('fx-el', 'fx-o'), 5)]
+VAL errors within same top-level group: 0.48823529411764705  n errors 340
+VAL top-level group accuracy: 0.9007415858528237

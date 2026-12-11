@@ -1,0 +1,22 @@
+m1A 0 34.1447 1s
+m1A 200 0.0095 6s
+m1A 400 0.0046 11s
+m1A 600 0.0033 17s
+m1A 799 0.0027 22s
+m1A final per-layer loss: {'bn_in': 0.0, 'blk1a': 0.0, 'blk1b': 0.0, 'blk2a': 0.0, 'blk2b': 0.0, 'blk3a': 0.0, 'blk3b': 0.001, 'tail': 0.0}
+m1A synthetic input: norm mean=0.809 sd=0.057; top-10 eig frac=0.151; eff.rank(participation)=187.6
+m1B 0 21.7027 0s
+m1B 200 0.0092 6s
+m1B 400 0.0043 11s
+m1B 600 0.003 16s
+m1B 799 0.0024 21s
+m1B final per-layer loss: {'bn_in': 0.0, 'blk1a': 0.0, 'blk1b': 0.0, 'blk2a': 0.0, 'blk2b': 0.0, 'blk3a': 0.0, 'blk3b': 0.0, 'tail': 0.0}
+m1B synthetic input: norm mean=0.803 sd=0.053; top-10 eig frac=0.172; eff.rank(participation)=166.9
+m2A 0 30.6675 0s
+m2A 200 0.0089 6s
+m2A 400 0.0039 11s
+m2A 600 0.0026 16s
+m2A 799 0.002 21s
+m2A final per-layer loss: {'bn_in': 0.0, 'blk1a': 0.0, 'blk1b': 0.0, 'blk2a': 0.0, 'blk2b': 0.0, 'blk3a': 0.0, 'blk3b': 0.0, 'tail': 0.0}
+m2A synthetic input: norm mean=0.812 sd=0.046; top-10 eig frac=0.165; eff.rank(participation)=175.7
+DONE

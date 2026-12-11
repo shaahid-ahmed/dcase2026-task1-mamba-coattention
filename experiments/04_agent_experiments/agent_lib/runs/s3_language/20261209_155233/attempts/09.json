@@ -1,0 +1,97 @@
+{
+  "class_texts": [
+    [
+      "solo percussion music",
+      "Only percussion keeps time: a drummer plays several bars with accents and fills."
+    ],
+    [
+      "solo instrument music",
+      "One unaccompanied musician plays a passage. The notes rise and fall as a tune."
+    ],
+    [
+      "multiple instrument music",
+      "Music with the drums, bass and tune sounding together as a group."
+    ],
+    [
+      "percussion instrument sample",
+      "Just one impact: a snare hit, a struck gong, or a tap on a xylophone."
+    ],
+    [
+      "string instrument sample",
+      "A string vibrates after a pluck, or sustains a bowed note, recorded in isolation."
+    ],
+    [
+      "wind instrument sample",
+      "One player blows a note on a reed, brass mouthpiece or flute."
+    ],
+    [
+      "piano or keyboard instrument sample",
+      "A piano key is pressed and the note dies away in isolation."
+    ],
+    [
+      "synth or electronic instrument sample",
+      "One pitched electronic note from a synthesizer patch, played for sampling."
+    ],
+    [
+      "solo speech",
+      "A person talks directly into the microphone in a natural speaking voice."
+    ],
+    [
+      "conversation or crowd speech",
+      "Listen to the voices: different speakers take turns or talk at the same time."
+    ],
+    [
+      "processed or synthetic speech",
+      "Words emerge from a crackly radio, a narrow telephone channel or a robotic voice."
+    ],
+    [
+      "object or house appliance sound",
+      "A hand moves an object: keys rattle, a handle clicks, paper crinkles, dishes knock together."
+    ],
+    [
+      "vehicle sound",
+      "One moving vehicle approaches, grows louder, then recedes into the distance."
+    ],
+    [
+      "mechanism, engine or machine sound",
+      "A powered tool is switched on and runs: a steady buzz, rotating gears or a repeating mechanical cycle."
+    ],
+    [
+      "human sounds and actions",
+      "A human body is the source: someone breathes, steps, laughs, cries or claps."
+    ],
+    [
+      "animal sound",
+      "The foreground is a distinct creature making its own sound: a bird calls, a dog barks or an insect chirps."
+    ],
+    [
+      "natural elements and explosions",
+      "A physical event in nature happens close by: water hits the surface, a branch snaps or thunder crashes."
+    ],
+    [
+      "experimental sound effect",
+      "A recorded sound is warped and manipulated: backwards attack, pitch stretching or swirling tape texture."
+    ],
+    [
+      "electronic or designed sound effect",
+      "A short deliberately designed cue: bright UI bleep, laser firing, arcade swoosh or bouncing cartoon sound."
+    ],
+    [
+      "nature soundscape",
+      "A field microphone captures a whole natural place: distant birds, moving air, water and foliage share the space."
+    ],
+    [
+      "indoor soundscape",
+      "A microphone sits inside a room. Reflections, ventilation and distant activity establish the indoor background."
+    ],
+    [
+      "urban soundscape",
+      "A microphone sits outside on a city street. A succession of cars and people can be heard across the space."
+    ],
+    [
+      "synthetic or artificial soundscape",
+      "A fictional place has been created with layers of electronic ambience and evolving tones."
+    ]
+  ],
+  "use_meta": true
+}

@@ -1,0 +1,195 @@
+{
+ "rows": [
+  {
+   "method": "single:base",
+   "val": 80.60467769537935,
+   "test": 79.51642335766424
+  },
+  {
+   "method": "single:mix03",
+   "val": 80.718767826583,
+   "test": 80.42883211678831
+  },
+  {
+   "method": "single:xswap",
+   "val": 80.66172276098118,
+   "test": 79.92700729927007
+  },
+  {
+   "method": "single:mix02h07",
+   "val": 80.54763262977752,
+   "test": 79.37956204379562
+  },
+  {
+   "method": "init (lambda=0)",
+   "val": 2.9663434112949227,
+   "test": 2.9653284671532845
+  },
+  {
+   "method": "TA_sum lam=0.1+BNavg",
+   "val": 6.617227609811752,
+   "test": 6.569343065693431
+  },
+  {
+   "method": "TA_sum lam=0.1+BNreset",
+   "val": 47.005134055904165,
+   "test": 48.083941605839414
+  },
+  {
+   "method": "TA_sum lam=0.2+BNavg",
+   "val": 13.120365088419852,
+   "test": 13.093065693430658
+  },
+  {
+   "method": "TA_sum lam=0.2+BNreset",
+   "val": 66.34341129492299,
+   "test": 65.51094890510949
+  },
+  {
+   "method": "TA_sum lam=0.25+BNavg",
+   "val": 19.908727895037078,
+   "test": 20.027372262773724
+  },
+  {
+   "method": "TA_sum lam=0.25+BNreset",
+   "val": 67.14204221334855,
+   "test": 66.83394160583941
+  },
+  {
+   "method": "TA_sum lam=0.3+BNavg",
+   "val": 19.224187107815176,
+   "test": 19.34306569343066
+  },
+  {
+   "method": "TA_sum lam=0.3+BNreset",
+   "val": 65.65887050770108,
+   "test": 66.19525547445255
+  },
+  {
+   "method": "TA_sum lam=0.4+BNavg",
+   "val": 28.237307472903595,
+   "test": 28.102189781021895
+  },
+  {
+   "method": "TA_sum lam=0.4+BNreset",
+   "val": 61.152310325156876,
+   "test": 60.94890510948905
+  },
+  {
+   "method": "TA_sum lam=0.5+BNavg",
+   "val": 37.02224757558471,
+   "test": 37.81934306569343
+  },
+  {
+   "method": "TA_sum lam=0.5+BNreset",
+   "val": 56.64575014261266,
+   "test": 56.29562043795621
+  },
+  {
+   "method": "TA_sum lam=0.6+BNavg",
+   "val": 47.9749001711352,
+   "test": 49.31569343065693
+  },
+  {
+   "method": "TA_sum lam=0.6+BNreset",
+   "val": 48.26012549914432,
+   "test": 49.17883211678832
+  },
+  {
+   "method": "TA_sum lam=0.8+BNavg",
+   "val": 39.58927552766686,
+   "test": 40.191605839416056
+  },
+  {
+   "method": "TA_sum lam=0.8+BNreset",
+   "val": 36.56588705077011,
+   "test": 36.67883211678832
+  },
+  {
+   "method": "TA_sum lam=1.0+BNavg",
+   "val": 34.7404449515117,
+   "test": 34.62591240875913
+  },
+  {
+   "method": "TA_sum lam=1.0+BNreset",
+   "val": 31.20365088419852,
+   "test": 32.70985401459854
+  },
+  {
+   "method": "TIES20 lam=0.5+BNavg",
+   "val": 18.938961779806046,
+   "test": 18.84124087591241
+  },
+  {
+   "method": "TIES20 lam=0.5+BNreset",
+   "val": 61.836851112378774,
+   "test": 62.63686131386861
+  },
+  {
+   "method": "TIES20 lam=0.8+BNavg",
+   "val": 40.844266970907015,
+   "test": 40.87591240875913
+  },
+  {
+   "method": "TIES20 lam=0.8+BNreset",
+   "val": 61.095265259555056,
+   "test": 62.27189781021898
+  },
+  {
+   "method": "TIES20 lam=1.0+BNavg",
+   "val": 48.83057615516258,
+   "test": 50.31934306569343
+  },
+  {
+   "method": "TIES20 lam=1.0+BNreset",
+   "val": 56.018254420992584,
+   "test": 56.75182481751825
+  },
+  {
+   "method": "TIES20 lam=1.2+BNavg",
+   "val": 52.65259555048488,
+   "test": 54.06021897810219
+  },
+  {
+   "method": "TIES20 lam=1.2+BNreset",
+   "val": 52.994865944095835,
+   "test": 54.83576642335767
+  },
+  {
+   "method": "TIES20 lam=1.5+BNavg",
+   "val": 40.95835710211067,
+   "test": 41.012773722627735
+  },
+  {
+   "method": "TIES20 lam=1.5+BNreset",
+   "val": 44.780376497432975,
+   "test": 45.71167883211679
+  },
+  {
+   "method": "TIES20 lam=2.0+BNavg",
+   "val": 27.096406160867087,
+   "test": 27.55474452554745
+  },
+  {
+   "method": "TIES20 lam=2.0+BNreset",
+   "val": 26.183685111237875,
+   "test": 27.509124087591243
+  },
+  {
+   "method": "TA/TIES best (val-selected)",
+   "val": 67.14204221334855,
+   "test": 66.83394160583941,
+   "chosen": "TA_sum lam=0.25+BNreset"
+  },
+  {
+   "method": "noise_ctrl(norm of selected TA/TIES - base)",
+   "val": 77.08689864993345,
+   "test": 75.3345498783455
+  }
+ ],
+ "mcnemar": {
+  "n01": 399,
+  "n10": 121,
+  "p": 1.1330808251657588e-35
+ }
+}

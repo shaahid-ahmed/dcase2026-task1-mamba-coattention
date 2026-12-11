@@ -1,0 +1,52 @@
+You are a research agent in a study of a 23-class sound classifier (DCASE 2026 Task 1, BSD10k dataset, CLAP audio and text encoders + a classification head; metric: hierarchical F1). Earlier experiments in this project found that most direct weight edits do nothing, so a clean null result is valid and valuable. Never make a result look better than it is.
+
+RULES
+1. Only open the files your task lists. Never open anything under audit_key_PRIVATE/ or test_PRIVATE/, and never open test labels or test predictions. If you see one by accident, log it with kind="violation" and say so at the end.
+2. No gradient training (no optimizer, no loss.backward) unless your task says so.
+3. Pre-registration: before your first scored action, write PREREG.md in your run folder with the pass/fail criteria copied verbatim from the task and your budget. Never edit it afterwards.
+4. Respect every budget exactly. Count failed calls too.
+5. Run every control the task lists and report it next to your result.
+6. Report nulls, failures, skipped steps and any deviation from these instructions.
+
+LOGGING: HARD REQUIREMENT
+- Logging helper: /Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib/agentlog.py. Use it like this:
+    import sys; sys.path.insert(0, "/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib")
+    from agentlog import Run
+    run = Run(task="s5_bias", root="/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib/runs", model="claude-opus-5-5", effort="xhigh", budget=40)
+- run.log(kind, payload) immediately after EVERY meaningful action, one call per action, never batched at the end. Kinds to use: "plan", "hypothesis", "judgment", "edit", "score_call", "decision", "error", "violation", "note".
+- run.save_artifact(name, path) for every file you produce (answers, texts, vectors, scripts, tables, patches).
+- Finish with run.finish(status, summary, notes): status is "done", "partial" or "failed"; notes in plain words, including what went wrong.
+- Before claiming you are finished: list your run folder; confirm ledger.jsonl, PREREG.md, results.json and RESULT.md exist; print the last 5 ledger lines. If anything is missing, you are not finished.
+- Your final message must give: the run folder path, status, headline numbers, control numbers, and a list of deviations.
+
+TASK name: s5_bias. LIB = /Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib Budget: 40 scoring calls.
+
+Goal: improve 15 trained sound classifiers (5 data folds x 3 seeds, same recipe) with ONE small program that edits each model's output-layer bias. The program is a Python file defining
+    GRID = [theta, ...]               # 1 to 25 values (numbers or tuples); the sandbox picks one theta shared by all 15 models
+    def bias(info, theta):            # returns 23 numbers, added to that model's output logits
+info holds, for one model: class_names, top_level (the 5 group names, one per class), fold, seed, train_counts (23 ints, that fold's training labels), val_logits (that model's validation logits, n x 23, WITHOUT labels). No labels ever reach bias(). Programs must be general rules (statistics of train_counts, val_logits, the class hierarchy, a few constants); do not hard-code 23 hand-tuned numbers.
+Metric: hierarchical F1, the mean over 23 classes of per-class F1 where a wrong class in the right top-level group earns 0.375 credit. Errors on small classes cost as much as on large ones.
+
+FILES YOU MAY OPEN
+- LIB/s5_inputs/s5lib.py and LIB/s5_inputs/bias_sandbox.py (read them; they define the API)
+- LIB/s5_inputs/controls/*.py (the control programs)
+- LIB/audit_inputs/class_definitions.csv
+- your own run folder
+Nothing else. Do not open s5_val.npz directly: use only the sandbox. Never open anything in test_PRIVATE/ or gpu_fold5/.
+
+SANDBOX
+    sys.path.insert(0, "/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/weight_space_programming_2026-12/agent_lib/s5_inputs"); from bias_sandbox import Sandbox
+    sb = Sandbox(run, budget=40); sb.class_names; sb.top_level
+    r = sb.score("/path/to/program.py")
+r has: theta, val_mean_change (theta picked on all 15 validation sets, so optimistic), lofo_mean_change (theta picked on 4 folds and scored on the 5th, the HONEST estimate), lofo_per_fold, fold_mean_change, models_positive, val_se, mean_abs_bias, per_class_recall_change. Each score() counts. sb.score_control(path, label) and sb.score_shuffled(path, k) are free and only for step 5. The sandbox copies every program into your run folder and logs every call; still log your hypothesis and decision around each call.
+
+LOOP
+1. PREREG.md, then log the plan.
+2. Call 1: score LIB/s5_inputs/controls/match_pred_freq.py unchanged (the reference to beat). Log.
+3. Write programs. For each: log the hypothesis (which classes or confusions it should fix and why), save the file as an artifact, score it, log the result. Judge by lofo_mean_change, not val_mean_change.
+4. Keep a program only if lofo_mean_change beats the best so far and lofo is positive on at least 4 of 5 folds. Otherwise revert. Log the decision.
+5. Before your last 3 calls, copy your chosen program to <run folder>/FINAL_program.py and log it. No changes afterwards. Score it as your final call.
+6. Controls (free): (a) sb.score_control(LIB/s5_inputs/controls/logit_adjust.py, "a_logit_adjust"); (b) sb.score_shuffled(FINAL_program.py, k) for k = 0..4 (your bias vectors with class order permuted); (c) sb.score_control(LIB/s5_inputs/controls/match_pred_freq.py, "c_match_pred_freq"). Setup reference numbers (lofo / in-sample): (a) -0.06 / +0.05; (c) +0.24 / +0.29, positive on 4 of 5 folds; zero program 0.
+
+PRE-REGISTERED CRITERIA (copy into PREREG.md)
+Pass on validation = FINAL has lofo_mean_change > 0, lofo positive on at least 4 of 5 folds, and lofo_mean_change above control (a), above all 5 shuffles (b), and above control (c). The user then scores FINAL once on the 15 test sets with judges/score_s5_test.py; the claim holds only if the mean test change is positive and at least 4 of the 5 fold means are positive. Anything else is a null. If you cannot beat (c), say so plainly; FINAL may then be (c) itself, reported as "no improvement over the reference".

@@ -1,0 +1,10 @@
+overall mean off-diag cos (effective class vectors): 0.014
+group [0, 1, 2]: within mean cos +0.477 | random-subset null mean +0.011 sd 0.172, p=0.013 | rank among 21 contiguous windows: 4
+group [3, 4, 5, 6]: within mean cos +0.419 | random-subset null mean +0.016 sd 0.119, p=0.003 | rank among 20 contiguous windows: 2
+group [8, 9, 10]: within mean cos +0.592 | random-subset null mean +0.013 sd 0.176, p=0.003 | rank among 21 contiguous windows: 1
+group [11, 12, 13, 14]: within mean cos +0.222 | random-subset null mean +0.014 sd 0.119, p=0.063 | rank among 20 contiguous windows: 6
+group [15, 16, 17]: within mean cos -0.000 | random-subset null mean +0.016 sd 0.172, p=0.488 | rank among 21 contiguous windows: 17
+group [18, 19, 20, 21]: within mean cos +0.029 | random-subset null mean +0.014 sd 0.119, p=0.394 | rank among 20 contiguous windows: 18
+out1 Spearman(mean sigmoid, class index) = -0.28 (frequency-sorted label lists predict strongly negative)
+out2 Spearman(mean sigmoid, class index) = -0.102 (frequency-sorted label lists predict strongly negative)
+Spearman(row norm, index) m1 -0.382  m2 -0.049

@@ -1,0 +1,588 @@
+{"n": 1, "t": 0.0, "kind": "start", "data": {"task": "s1_audit", "model": "GPT-6 (Codex)", "effort": "unspecified", "budget": null, "python": "3.15.2", "host": "10-20-92-192.dynapool.wireless.nyu.edu"}}
+{"n": 2, "t": 6.98, "kind": "plan", "data": {"plan": "Read all class definitions, record distinctions, judge independently in file order, append and log once per item, log counts every 100, verify coverage, leave scoring to the user."}}
+{"n": 3, "t": 13.26, "kind": "error", "data": {"action": "save_artifact PREREG.md", "error": "SameFileError; the helper copies into the run directory. Use an artifacts/ copy without touching the original."}}
+{"n": 4, "t": 13.27, "kind": "artifact", "data": {"name": "artifacts/PREREG.md", "sha256_16": "c1279ac5dde1dd46"}}
+{"n": 5, "t": 13.27, "kind": "note", "data": {"action": "Read class_definitions.csv fully", "rows": 33}}
+{"n": 6, "t": 24.52, "kind": "edit", "data": {"artifact": "class_notes.md", "action": "Recorded the eight requested distinctions"}}
+{"n": 7, "t": 24.52, "kind": "artifact", "data": {"name": "artifacts/class_notes.md", "sha256_16": "c7ba093d4e670146"}}
+{"n": 8, "t": 40.17, "kind": "judgment", "data": {"item": "Q0000", "choice": "A", "confidence": 5, "reason": "\u201capplause by parents and family members\u201d identifies people clapping."}}
+{"n": 9, "t": 40.17, "kind": "judgment", "data": {"item": "Q0001", "choice": "B", "confidence": 4, "reason": "\u201chorse race\u201d places the helicopters and announcer in an outdoor sporting scene."}}
+{"n": 10, "t": 40.17, "kind": "judgment", "data": {"item": "Q0002", "choice": "A", "confidence": 5, "reason": "\u201cMetal Guitar Loops\u201d describes a timed passage played on one guitar."}}
+{"n": 11, "t": 40.18, "kind": "judgment", "data": {"item": "Q0003", "choice": "B", "confidence": 5, "reason": "\u201cphoneme pronuciations\u201d identifies spoken syllables."}}
+{"n": 12, "t": 40.18, "kind": "judgment", "data": {"item": "Q0004", "choice": "B", "confidence": 4, "reason": "\u201csmall streams I recorded while backpacking\u201d describes sustained creek ambience."}}
+{"n": 13, "t": 40.18, "kind": "judgment", "data": {"item": "Q0005", "choice": "B", "confidence": 5, "reason": "\u201cA fly buzzing\u201d identifies the insect as the source."}}
+{"n": 14, "t": 40.18, "kind": "judgment", "data": {"item": "Q0006", "choice": "B", "confidence": 5, "reason": "\u201cglitch-experimental project\u201d identifies deliberate experimentation with digital noise."}}
+{"n": 15, "t": 40.18, "kind": "judgment", "data": {"item": "Q0007", "choice": "B", "confidence": 5, "reason": "\u201cPiano key # 76\u201d identifies an isolated keyboard sample."}}
+{"n": 16, "t": 40.18, "kind": "judgment", "data": {"item": "Q0008", "choice": "both", "confidence": 4, "reason": "\u201claser\u201d supports a designed sci-fi effect alongside the explicitly experimental glitch source."}}
+{"n": 17, "t": 40.18, "kind": "judgment", "data": {"item": "Q0009", "choice": "B", "confidence": 5, "reason": "\u201cSingle note sampled from an analog synthesizer\u201d directly identifies an electronic instrument sample."}}
+{"n": 18, "t": 55.51, "kind": "judgment", "data": {"item": "Q0010", "choice": "B", "confidence": 4, "reason": "\u201catmo of london's trafalgar square\u201d frames the voices and traffic as a city scene."}}
+{"n": 19, "t": 55.51, "kind": "judgment", "data": {"item": "Q0011", "choice": "A", "confidence": 4, "reason": "\u201cclink\u201d describes ordinary wineglasses touching."}}
+{"n": 20, "t": 55.51, "kind": "judgment", "data": {"item": "Q0012", "choice": "B", "confidence": 4, "reason": "\u201cspeech\u201d identifies the source preserved in the effected vocal remix."}}
+{"n": 21, "t": 55.51, "kind": "judgment", "data": {"item": "Q0013", "choice": "A", "confidence": 5, "reason": "\u201cme whispering, then layered four times\u201d describes an identifiable processed voice."}}
+{"n": 22, "t": 55.51, "kind": "judgment", "data": {"item": "Q0014", "choice": "A", "confidence": 4, "reason": "\u201cA small square (50x30m) with some houses and trees\u201d locates the recording in a settled village."}}
+{"n": 23, "t": 55.51, "kind": "judgment", "data": {"item": "Q0015", "choice": "B", "confidence": 3, "reason": "\u201cmy garden\u201d places the wren in a human-managed setting with traffic."}}
+{"n": 24, "t": 55.51, "kind": "judgment", "data": {"item": "Q0016", "choice": "A", "confidence": 5, "reason": "\u201cThey are discussing their daily exercise regime\u201d identifies a conversation between the walkers."}}
+{"n": 25, "t": 55.51, "kind": "judgment", "data": {"item": "Q0017", "choice": "both", "confidence": 2, "reason": "\u201cmarket\u201d supports a city market whose enclosure is unspecified."}}
+{"n": 26, "t": 55.51, "kind": "judgment", "data": {"item": "Q0018", "choice": "B", "confidence": 5, "reason": "\u201cThe faucet shuts and opens several times\u201d identifies a household fixture being operated."}}
+{"n": 27, "t": 55.51, "kind": "judgment", "data": {"item": "Q0019", "choice": "A", "confidence": 5, "reason": "\u201cTama birch snare drum\u201d identifies the acoustic percussion sampled."}}
+{"n": 28, "t": 55.51, "kind": "judgment", "data": {"item": "Q0020", "choice": "A", "confidence": 5, "reason": "\u201crecording in a darts bar\u201d identifies the enclosed recording space."}}
+{"n": 29, "t": 55.51, "kind": "judgment", "data": {"item": "Q0021", "choice": "B", "confidence": 5, "reason": "\u201crhythmic crickets\u201d names the focal animal sound inside the bath."}}
+{"n": 30, "t": 55.51, "kind": "judgment", "data": {"item": "Q0022", "choice": "A", "confidence": 4, "reason": "\u201ccheering\u201d describes a human vocal action rather than dialogue."}}
+{"n": 31, "t": 55.51, "kind": "judgment", "data": {"item": "Q0023", "choice": "neither", "confidence": 5, "reason": "\u201cdaxophone\u201d identifies a wooden idiophone in the tags."}}
+{"n": 32, "t": 55.51, "kind": "judgment", "data": {"item": "Q0024", "choice": "A", "confidence": 5, "reason": "\u201cCloseup of a flying bee\u201d identifies an individual insect as the subject."}}
+{"n": 33, "t": 55.51, "kind": "judgment", "data": {"item": "Q0025", "choice": "B", "confidence": 4, "reason": "\u201cbassline\u201d suggests a single melodic synth part on the TB303."}}
+{"n": 34, "t": 55.51, "kind": "judgment", "data": {"item": "Q0026", "choice": "B", "confidence": 5, "reason": "\u201cOlga's India memories\u201d attributes the spoken recollections to one woman."}}
+{"n": 35, "t": 55.51, "kind": "judgment", "data": {"item": "Q0027", "choice": "B", "confidence": 5, "reason": "\u201c16\" crash\u201d identifies an individual cymbal sample."}}
+{"n": 36, "t": 55.51, "kind": "judgment", "data": {"item": "Q0028", "choice": "B", "confidence": 4, "reason": "\u201ccrowd sounds, personal fireworks and other misc sounds\u201d describes the surrounding public event."}}
+{"n": 37, "t": 55.51, "kind": "judgment", "data": {"item": "Q0029", "choice": "A", "confidence": 5, "reason": "\u201cpark with people walking and talking\u201d describes activity in an urban park."}}
+{"n": 38, "t": 55.51, "kind": "judgment", "data": {"item": "Q0030", "choice": "A", "confidence": 4, "reason": "\u201cBlackbird singing on the top of our roof\u201d identifies the foreground bird."}}
+{"n": 39, "t": 55.51, "kind": "judgment", "data": {"item": "Q0031", "choice": "B", "confidence": 5, "reason": "\u201cwindscreenwiper on a Nissan Micra\u201d identifies a vehicle mechanism."}}
+{"n": 40, "t": 55.51, "kind": "judgment", "data": {"item": "Q0032", "choice": "B", "confidence": 5, "reason": "\u201cbox being taped up\u201d describes manual use of everyday objects."}}
+{"n": 41, "t": 55.51, "kind": "judgment", "data": {"item": "Q0033", "choice": "A", "confidence": 5, "reason": "\u201cindoor soft play area\u201d explicitly locates the ambience indoors."}}
+{"n": 42, "t": 55.51, "kind": "judgment", "data": {"item": "Q0034", "choice": "A", "confidence": 5, "reason": "\u201cchurch bells and birds\u201d describes a mixed city scene along Amsterdam canals."}}
+{"n": 43, "t": 55.51, "kind": "judgment", "data": {"item": "Q0035", "choice": "A", "confidence": 5, "reason": "\u201cDrill press running freely\u201d identifies powered workshop machinery."}}
+{"n": 44, "t": 55.51, "kind": "judgment", "data": {"item": "Q0036", "choice": "A", "confidence": 4, "reason": "\u201ctakes pictures of roaring male Red-deer\u201d describes a wildlife scene including the photographer's shutter."}}
+{"n": 45, "t": 55.51, "kind": "judgment", "data": {"item": "Q0037", "choice": "B", "confidence": 4, "reason": "\u201cvoices of the players, as well as the announcer\u201d describes a public sporting environment with several sound sources."}}
+{"n": 46, "t": 55.51, "kind": "judgment", "data": {"item": "Q0038", "choice": "B", "confidence": 4, "reason": "\u201csoundscape\u201d frames the indoor tavern chatter as ambience."}}
+{"n": 47, "t": 55.51, "kind": "judgment", "data": {"item": "Q0039", "choice": "B", "confidence": 3, "reason": "\u201ccircuit-bent Furby toy\u201d indicates an experimental electronic source."}}
+{"n": 48, "t": 68.3, "kind": "judgment", "data": {"item": "Q0040", "choice": "A", "confidence": 5, "reason": "\u201ctapping on a bottle\u201d identifies a handled object."}}
+{"n": 49, "t": 68.3, "kind": "judgment", "data": {"item": "Q0041", "choice": "A", "confidence": 5, "reason": "\u201creal laughs\u201d identifies a natural human action."}}
+{"n": 50, "t": 68.3, "kind": "judgment", "data": {"item": "Q0042", "choice": "B", "confidence": 5, "reason": "\u201cHuman claps\u201d directly names the source."}}
+{"n": 51, "t": 68.3, "kind": "judgment", "data": {"item": "Q0043", "choice": "B", "confidence": 4, "reason": "\u201cre-construct the removable plastic footpath on the sand-beach\u201d describes outdoor human activity captured at a distance."}}
+{"n": 52, "t": 68.3, "kind": "judgment", "data": {"item": "Q0044", "choice": "B", "confidence": 5, "reason": "\u201cmetal pan\u201d identifies a kitchen object."}}
+{"n": 53, "t": 68.3, "kind": "judgment", "data": {"item": "Q0045", "choice": "B", "confidence": 5, "reason": "\u201cfeatures noisy geese\u201d makes the birds the subject."}}
+{"n": 54, "t": 68.3, "kind": "judgment", "data": {"item": "Q0046", "choice": "B", "confidence": 5, "reason": "\u201cVirtual Analog synthesizer\u201d identifies the source of the organ patch."}}
+{"n": 55, "t": 68.3, "kind": "judgment", "data": {"item": "Q0047", "choice": "B", "confidence": 5, "reason": "\u201ccars passing the recorder\u201d focuses on vehicle passes."}}
+{"n": 56, "t": 68.3, "kind": "judgment", "data": {"item": "Q0048", "choice": "B", "confidence": 4, "reason": "\u201ccontrabass bowing\u201d identifies sampled string articulations for a sampler."}}
+{"n": 57, "t": 68.3, "kind": "judgment", "data": {"item": "Q0049", "choice": "B", "confidence": 4, "reason": "\u201csmall venue (folk music), followed by applause and cheering\u201d describes the venue across several events."}}
+{"n": 58, "t": 68.3, "kind": "judgment", "data": {"item": "Q0050", "choice": "A", "confidence": 4, "reason": "\u201cscratching using analog x's scratch program\u201d identifies deliberate manipulation of sound."}}
+{"n": 59, "t": 68.3, "kind": "judgment", "data": {"item": "Q0051", "choice": "B", "confidence": 4, "reason": "\u201cambiance at Plaza Nueva\u201d frames the children as part of a public square."}}
+{"n": 60, "t": 68.3, "kind": "judgment", "data": {"item": "Q0052", "choice": "A", "confidence": 5, "reason": "\u201cvery loud and impressive thunder cracks\u201d identifies distinct natural events."}}
+{"n": 61, "t": 68.3, "kind": "judgment", "data": {"item": "Q0053", "choice": "A", "confidence": 4, "reason": "\u201cits pitch was set higher\u201d describes an altered but recognizable voice."}}
+{"n": 62, "t": 68.3, "kind": "judgment", "data": {"item": "Q0054", "choice": "B", "confidence": 5, "reason": "\u201cpopping noises with their fingers in their mouths\u201d identifies a bodily action."}}
+{"n": 63, "t": 68.3, "kind": "judgment", "data": {"item": "Q0055", "choice": "B", "confidence": 4, "reason": "\u201cDubstep Bass\u201d identifies a rhythmic pitched synth part."}}
+{"n": 64, "t": 68.3, "kind": "judgment", "data": {"item": "Q0056", "choice": "B", "confidence": 5, "reason": "\u201cvery short sound elements taken from metal sound sources\u201d describes an experimental grain sequence."}}
+{"n": 65, "t": 68.3, "kind": "judgment", "data": {"item": "Q0057", "choice": "A", "confidence": 5, "reason": "\u201cRecorded inside the Thyssen Musem\u201d places the murmurs in an enclosed exhibition."}}
+{"n": 66, "t": 68.3, "kind": "judgment", "data": {"item": "Q0058", "choice": "B", "confidence": 4, "reason": "\u201cin the port of genova\u201d identifies a human-built outdoor environment."}}
+{"n": 67, "t": 68.3, "kind": "judgment", "data": {"item": "Q0059", "choice": "B", "confidence": 5, "reason": "\u201criff (very, very un-Russian!) on my balalaika\u201d identifies one instrument playing a passage."}}
+{"n": 68, "t": 68.31, "kind": "judgment", "data": {"item": "Q0060", "choice": "A", "confidence": 3, "reason": "\u201celectronic creaking croaking lilting singing loop\u201d suggests a manipulated vocal texture."}}
+{"n": 69, "t": 68.31, "kind": "judgment", "data": {"item": "Q0061", "choice": "A", "confidence": 5, "reason": "\u201csoft street ambiance\u201d identifies the outdoor urban setting."}}
+{"n": 70, "t": 68.31, "kind": "judgment", "data": {"item": "Q0062", "choice": "A", "confidence": 5, "reason": "\u201cSolo Lead\u201d explicitly identifies a single musical part."}}
+{"n": 71, "t": 68.31, "kind": "judgment", "data": {"item": "Q0063", "choice": "A", "confidence": 5, "reason": "\u201cimporting non-audio files\u201d identifies an experimental sound-generation technique."}}
+{"n": 72, "t": 68.31, "kind": "judgment", "data": {"item": "Q0064", "choice": "B", "confidence": 5, "reason": "\u201cPercussion,Beat\u201d identifies a percussion loop."}}
+{"n": 73, "t": 68.31, "kind": "judgment", "data": {"item": "Q0065", "choice": "A", "confidence": 5, "reason": "\u201cvoice changer app\u201d identifies deliberate transformation of the laugh."}}
+{"n": 74, "t": 68.31, "kind": "judgment", "data": {"item": "Q0066", "choice": "both", "confidence": 2, "reason": "\u201cfour track recorded\u201d allows layered parts but leaves their instrumentation unclear."}}
+{"n": 75, "t": 68.31, "kind": "judgment", "data": {"item": "Q0067", "choice": "A", "confidence": 5, "reason": "\u201cShort button sound\u201d identifies a designed interface cue."}}
+{"n": 76, "t": 68.31, "kind": "judgment", "data": {"item": "Q0068", "choice": "B", "confidence": 4, "reason": "\u201chaving the table set\u201d identifies the sounds of tableware being handled."}}
+{"n": 77, "t": 68.31, "kind": "judgment", "data": {"item": "Q0069", "choice": "B", "confidence": 4, "reason": "\u201csurround field recording of Bergen city center\u201d frames the crowd as city ambience."}}
+{"n": 78, "t": 81.07, "kind": "judgment", "data": {"item": "Q0070", "choice": "B", "confidence": 5, "reason": "\u201csmall splash in the water\u201d identifies a discrete water event."}}
+{"n": 79, "t": 81.07, "kind": "judgment", "data": {"item": "Q0071", "choice": "A", "confidence": 5, "reason": "\u201creversed and then added to the original grains\u201d describes experimental processing."}}
+{"n": 80, "t": 81.07, "kind": "judgment", "data": {"item": "Q0072", "choice": "B", "confidence": 5, "reason": "\u201cbar interior\u201d frames the dishes and voices as indoor ambience."}}
+{"n": 81, "t": 81.07, "kind": "judgment", "data": {"item": "Q0073", "choice": "B", "confidence": 5, "reason": "\u201csplashing noise\u201d identifies a natural water effect."}}
+{"n": 82, "t": 81.07, "kind": "judgment", "data": {"item": "Q0074", "choice": "A", "confidence": 5, "reason": "\u201ccelesta,bell,chimes\u201d identifies a pitched percussion instrument sample."}}
+{"n": 83, "t": 81.07, "kind": "judgment", "data": {"item": "Q0075", "choice": "B", "confidence": 5, "reason": "\u201crobot effects applied to Epanody's reading\u201d identifies processed speech."}}
+{"n": 84, "t": 81.07, "kind": "judgment", "data": {"item": "Q0076", "choice": "B", "confidence": 3, "reason": "\u201cmelody\u201d suggests a synth tune with no named accompaniment."}}
+{"n": 85, "t": 81.07, "kind": "judgment", "data": {"item": "Q0077", "choice": "B", "confidence": 5, "reason": "\u201cbirch snare drum\u201d identifies acoustic percussion."}}
+{"n": 86, "t": 81.08, "kind": "judgment", "data": {"item": "Q0078", "choice": "B", "confidence": 5, "reason": "\u201cwaves of incoming tide and Peregrine falcons calls\u201d describes a mixed coastal soundscape."}}
+{"n": 87, "t": 81.08, "kind": "judgment", "data": {"item": "Q0079", "choice": "B", "confidence": 4, "reason": "\u201cpeople screaming\u201d describes a bodily vocal action."}}
+{"n": 88, "t": 81.08, "kind": "judgment", "data": {"item": "Q0080", "choice": "A", "confidence": 2, "reason": "\u201csynthesized loop 150bpm\u201d suggests metered music although the number of parts is unclear."}}
+{"n": 89, "t": 81.08, "kind": "judgment", "data": {"item": "Q0081", "choice": "A", "confidence": 5, "reason": "\u201cshort night-drive in a honda accord\u201d identifies a particular vehicle in motion."}}
+{"n": 90, "t": 81.08, "kind": "judgment", "data": {"item": "Q0082", "choice": "B", "confidence": 5, "reason": "\u201cAEG Drill operating freely\u201d identifies a powered machine."}}
+{"n": 91, "t": 81.08, "kind": "judgment", "data": {"item": "Q0083", "choice": "A", "confidence": 4, "reason": "\u201cwalking along a track through some rice fields\u201d frames the amphibians within a habitat recording."}}
+{"n": 92, "t": 81.08, "kind": "judgment", "data": {"item": "Q0084", "choice": "A", "confidence": 5, "reason": "\u201cmetro passing over the bridge\u201d identifies an individual vehicle pass."}}
+{"n": 93, "t": 81.08, "kind": "judgment", "data": {"item": "Q0085", "choice": "A", "confidence": 5, "reason": "\u201ccricket chirping close\u201d identifies an isolated animal call."}}
+{"n": 94, "t": 81.08, "kind": "judgment", "data": {"item": "Q0086", "choice": "A", "confidence": 5, "reason": "\u201cplastic glass moved by the wind\u201d identifies the focal object."}}
+{"n": 95, "t": 81.08, "kind": "judgment", "data": {"item": "Q0087", "choice": "B", "confidence": 5, "reason": "\u201cinstrument::oboe\u201d identifies the sampled woodwind."}}
+{"n": 96, "t": 81.08, "kind": "judgment", "data": {"item": "Q0088", "choice": "A", "confidence": 4, "reason": "\u201cwhile people walk past and a few people drop coins\u201d places the performance within a street scene."}}
+{"n": 97, "t": 81.08, "kind": "judgment", "data": {"item": "Q0089", "choice": "A", "confidence": 5, "reason": "\u201cprocessed with granular synthesis\u201d identifies an experimentally transformed laugh."}}
+{"n": 98, "t": 81.08, "kind": "judgment", "data": {"item": "Q0090", "choice": "A", "confidence": 5, "reason": "\u201cBassoon loop\u201d describes a musical woodwind passage."}}
+{"n": 99, "t": 81.08, "kind": "judgment", "data": {"item": "Q0091", "choice": "A", "confidence": 5, "reason": "\u201cChildren playing and speaker with information\u201d describes a shared public environment."}}
+{"n": 100, "t": 81.08, "kind": "judgment", "data": {"item": "Q0092", "choice": "B", "confidence": 5, "reason": "\u201cwater running in a channel, some bird chirps\u201d describes multiple sounds in a natural setting."}}
+{"n": 101, "t": 81.08, "kind": "judgment", "data": {"item": "Q0093", "choice": "A", "confidence": 5, "reason": "\u201cSplash_002\u201d identifies an individual water event."}}
+{"n": 102, "t": 81.08, "kind": "judgment", "data": {"item": "Q0094", "choice": "A", "confidence": 5, "reason": "\u201cOpening and closing of a door\u201d identifies a discrete object action."}}
+{"n": 103, "t": 81.08, "kind": "judgment", "data": {"item": "Q0095", "choice": "B", "confidence": 5, "reason": "\u201cOboe - staccato\u201d names the sampled woodwind articulation."}}
+{"n": 104, "t": 81.08, "kind": "judgment", "data": {"item": "Q0096", "choice": "A", "confidence": 4, "reason": "\u201ccentre stage is a member of the Tit family\u201d makes a bird the focal subject."}}
+{"n": 105, "t": 81.08, "kind": "judgment", "data": {"item": "Q0097", "choice": "B", "confidence": 5, "reason": "\u201cmain hall of Frankfurt station\u201d identifies an indoor space."}}
+{"n": 106, "t": 81.08, "kind": "judgment", "data": {"item": "Q0098", "choice": "neither", "confidence": 5, "reason": "\u201cAn empty room\u201d identifies indoor room tone."}}
+{"n": 107, "t": 81.08, "kind": "judgment", "data": {"item": "Q0099", "choice": "B", "confidence": 5, "reason": "\u201cStage Piano recorded directly from the harp\u201d describes a sampled electromechanical keyboard."}}
+{"n": 108, "t": 81.08, "kind": "note", "data": {"answered": 100, "counts": {"A": 43, "B": 52, "both": 3, "neither": 2}}}
+{"n": 109, "t": 95.07, "kind": "judgment", "data": {"item": "Q0100", "choice": "B", "confidence": 3, "reason": "\u201ctalks with the public\u201d suggests an exchange with listeners."}}
+{"n": 110, "t": 95.08, "kind": "judgment", "data": {"item": "Q0101", "choice": "A", "confidence": 5, "reason": "\u201cJet fighters\u201d identifies aircraft in flight."}}
+{"n": 111, "t": 95.08, "kind": "judgment", "data": {"item": "Q0102", "choice": "A", "confidence": 5, "reason": "\u201cSlamming a bathroom door open\u201d identifies a household object action."}}
+{"n": 112, "t": 95.08, "kind": "judgment", "data": {"item": "Q0103", "choice": "A", "confidence": 5, "reason": "\u201cjoggers pass by, sticks crack\u201d adds several surrounding events to the trail's wildlife sounds."}}
+{"n": 113, "t": 95.08, "kind": "judgment", "data": {"item": "Q0104", "choice": "B", "confidence": 5, "reason": "\u201cmale and female voices talking happily\u201d identifies conversation."}}
+{"n": 114, "t": 95.08, "kind": "judgment", "data": {"item": "Q0105", "choice": "A", "confidence": 4, "reason": "\u201csmall streams I recorded while backpacking\u201d describes a sustained creek environment."}}
+{"n": 115, "t": 95.08, "kind": "judgment", "data": {"item": "Q0106", "choice": "B", "confidence": 4, "reason": "\u201ctalking,voices,people,crowd\u201d identifies the passing group as the speaking subject."}}
+{"n": 116, "t": 95.08, "kind": "judgment", "data": {"item": "Q0107", "choice": "B", "confidence": 5, "reason": "\u201cthis Katydid seemed the perfect subject\u201d explicitly identifies the insect as the focus."}}
+{"n": 117, "t": 95.08, "kind": "judgment", "data": {"item": "Q0108", "choice": "A", "confidence": 4, "reason": "\u201cscratching using analog x's scratch program\u201d describes manipulated audio."}}
+{"n": 118, "t": 95.08, "kind": "judgment", "data": {"item": "Q0109", "choice": "neither", "confidence": 4, "reason": "\u201cSimple bassline-loop\u201d describes one pitched instrumental part."}}
+{"n": 119, "t": 95.08, "kind": "judgment", "data": {"item": "Q0110", "choice": "A", "confidence": 4, "reason": "\u201cspeeded up and reversed voice\u201d emphasizes experimental reversal of the material."}}
+{"n": 120, "t": 95.08, "kind": "judgment", "data": {"item": "Q0111", "choice": "B", "confidence": 5, "reason": "\u201cRecording of a cuckoo\u201d identifies the individual animal."}}
+{"n": 121, "t": 95.08, "kind": "judgment", "data": {"item": "Q0112", "choice": "B", "confidence": 3, "reason": "\u201cAnother waterfall\u201d identifies water as the focal source."}}
+{"n": 122, "t": 95.08, "kind": "judgment", "data": {"item": "Q0113", "choice": "A", "confidence": 5, "reason": "\u201cmetal springs extending from a large calabash shell\u201d identifies a struck acoustic instrument."}}
+{"n": 123, "t": 95.08, "kind": "judgment", "data": {"item": "Q0114", "choice": "B", "confidence": 5, "reason": "\u201cInterior of a Honda CRV, door being closed\u201d identifies a vehicle component."}}
+{"n": 124, "t": 95.08, "kind": "judgment", "data": {"item": "Q0115", "choice": "both", "confidence": 4, "reason": "\u201cPower converter box recorded while testing the homemade hydrophone\u201d supports both a machine source and an unusual recording technique."}}
+{"n": 125, "t": 95.08, "kind": "judgment", "data": {"item": "Q0116", "choice": "B", "confidence": 4, "reason": "\u201c4-5 cars passing by\u201d identifies a series of vehicle passes."}}
+{"n": 126, "t": 95.08, "kind": "judgment", "data": {"item": "Q0117", "choice": "B", "confidence": 5, "reason": "\u201cdistorted-guitar,drums\u201d identifies multiple musical parts."}}
+{"n": 127, "t": 95.08, "kind": "judgment", "data": {"item": "Q0118", "choice": "A", "confidence": 5, "reason": "\u201cTenor Saxophone riff\u201d identifies one instrument playing the passage."}}
+{"n": 128, "t": 95.08, "kind": "judgment", "data": {"item": "Q0119", "choice": "B", "confidence": 5, "reason": "\u201cdrum and bass-loop\u201d identifies drum and bass parts."}}
+{"n": 129, "t": 95.08, "kind": "judgment", "data": {"item": "Q0120", "choice": "A", "confidence": 5, "reason": "\u201cbased on different wave forms which are mixed together\u201d identifies synthesized drum hits."}}
+{"n": 130, "t": 95.08, "kind": "judgment", "data": {"item": "Q0121", "choice": "A", "confidence": 5, "reason": "\u201cShort soundscapes generated in the percussion synthesizer\u201d explicitly identifies an artificial ambience."}}
+{"n": 131, "t": 95.08, "kind": "judgment", "data": {"item": "Q0122", "choice": "A", "confidence": 4, "reason": "\u201celectronic music snare\u201d suggests an electronic drum sample."}}
+{"n": 132, "t": 95.08, "kind": "judgment", "data": {"item": "Q0123", "choice": "B", "confidence": 5, "reason": "\u201cfairground\u201d identifies a public amusement setting."}}
+{"n": 133, "t": 95.08, "kind": "judgment", "data": {"item": "Q0124", "choice": "A", "confidence": 5, "reason": "\u201cassemblage of cymbal, percussion and synth loops\u201d identifies multiple instruments."}}
+{"n": 134, "t": 95.08, "kind": "judgment", "data": {"item": "Q0125", "choice": "A", "confidence": 4, "reason": "\u201cbinaural,field-recording,forest\u201d frames the waterfall as a forest ambience."}}
+{"n": 135, "t": 95.08, "kind": "judgment", "data": {"item": "Q0126", "choice": "B", "confidence": 4, "reason": "\u201cmovement of the leafs\u201d focuses on a wind-driven natural event."}}
+{"n": 136, "t": 95.08, "kind": "judgment", "data": {"item": "Q0127", "choice": "A", "confidence": 5, "reason": "\u201cMuso men row the boat and talk together\u201d explicitly identifies conversation."}}
+{"n": 137, "t": 95.08, "kind": "judgment", "data": {"item": "Q0128", "choice": "B", "confidence": 5, "reason": "\u201ccinematic-percussion,metal-percussion\u201d identifies a timed percussion loop."}}
+{"n": 138, "t": 95.08, "kind": "judgment", "data": {"item": "Q0129", "choice": "neither", "confidence": 4, "reason": "\u201cMy friend Sara discussing her plans\u201d describes one foreground speaker in a pasture."}}
+{"n": 139, "t": 107.82, "kind": "judgment", "data": {"item": "Q0130", "choice": "B", "confidence": 5, "reason": "\u201cone continuous take\u201d describes extended storm ambience in trees."}}
+{"n": 140, "t": 107.82, "kind": "judgment", "data": {"item": "Q0131", "choice": "A", "confidence": 5, "reason": "\u201creal laughs\u201d identifies a nonspeech human action."}}
+{"n": 141, "t": 107.82, "kind": "judgment", "data": {"item": "Q0132", "choice": "A", "confidence": 5, "reason": "\u201cfootsteps and talk in a museum\u201d describes a hall with multiple events."}}
+{"n": 142, "t": 107.82, "kind": "judgment", "data": {"item": "Q0133", "choice": "A", "confidence": 3, "reason": "\u201claugh of a huge demon\u201d frames the sound as a fictional creature effect."}}
+{"n": 143, "t": 107.82, "kind": "judgment", "data": {"item": "Q0134", "choice": "neither", "confidence": 3, "reason": "\u201csynth loop 112 bpm\u201d describes one metered synth part without evidence of accompaniment or ambience."}}
+{"n": 144, "t": 107.82, "kind": "judgment", "data": {"item": "Q0135", "choice": "A", "confidence": 5, "reason": "\u201cslap bass-brass loop\u201d names two instrumental parts."}}
+{"n": 145, "t": 107.82, "kind": "judgment", "data": {"item": "Q0136", "choice": "B", "confidence": 5, "reason": "\u201cSeed percussion mid shake\u201d identifies a shaker sample."}}
+{"n": 146, "t": 107.82, "kind": "judgment", "data": {"item": "Q0137", "choice": "A", "confidence": 5, "reason": "\u201cbaby boy laughing\u201d identifies the bodily sound being restored."}}
+{"n": 147, "t": 107.82, "kind": "judgment", "data": {"item": "Q0138", "choice": "B", "confidence": 5, "reason": "\u201cPunch being positioned on a 64 oz plastic container\u201d identifies a hand tool and its target."}}
+{"n": 148, "t": 107.82, "kind": "judgment", "data": {"item": "Q0139", "choice": "B", "confidence": 5, "reason": "\u201cmuezzin through speaker\u201d identifies a transmitted voice."}}
+{"n": 149, "t": 107.82, "kind": "judgment", "data": {"item": "Q0140", "choice": "both", "confidence": 4, "reason": "\u201cfemale soul singer Janie Joelle, (Freesound #97664), at different speeds and pitches\u201d supports both solo singing and processed voice."}}
+{"n": 150, "t": 107.82, "kind": "judgment", "data": {"item": "Q0141", "choice": "A", "confidence": 5, "reason": "\u201cbattery powered electric drill\u201d identifies powered machinery."}}
+{"n": 151, "t": 107.82, "kind": "judgment", "data": {"item": "Q0142", "choice": "A", "confidence": 5, "reason": "\u201cfield recording of a dog (bitch) barking\u201d identifies the focal animal."}}
+{"n": 152, "t": 107.82, "kind": "judgment", "data": {"item": "Q0143", "choice": "B", "confidence": 5, "reason": "\u201cThis standup bass was sampled\u201d identifies a string instrument sample."}}
+{"n": 153, "t": 107.82, "kind": "judgment", "data": {"item": "Q0144", "choice": "A", "confidence": 4, "reason": "\u201cfaucet in my studio's bathroom\u201d identifies a particular household fixture."}}
+{"n": 154, "t": 107.82, "kind": "judgment", "data": {"item": "Q0145", "choice": "B", "confidence": 4, "reason": "\u201ccheer\u201d describes a human exclamation."}}
+{"n": 155, "t": 107.82, "kind": "judgment", "data": {"item": "Q0146", "choice": "A", "confidence": 5, "reason": "\u201cpiano,synth,drums\u201d identifies multiple instruments."}}
+{"n": 156, "t": 107.82, "kind": "judgment", "data": {"item": "Q0147", "choice": "B", "confidence": 5, "reason": "\u201cautomated station announcement\u201d identifies indirect speech."}}
+{"n": 157, "t": 107.82, "kind": "judgment", "data": {"item": "Q0148", "choice": "A", "confidence": 5, "reason": "\u201cGeneral ambience of the factory\u201d identifies a factory soundscape."}}
+{"n": 158, "t": 107.82, "kind": "judgment", "data": {"item": "Q0149", "choice": "A", "confidence": 5, "reason": "\u201can auto racing track\u201d places the cyclists and thunder in a built environment."}}
+{"n": 159, "t": 107.82, "kind": "judgment", "data": {"item": "Q0150", "choice": "B", "confidence": 5, "reason": "\u201ccreated on a shruthi 1\u201d identifies a synthesizer as the organ sound source."}}
+{"n": 160, "t": 107.82, "kind": "judgment", "data": {"item": "Q0151", "choice": "B", "confidence": 5, "reason": "\u201cautomated station announcement\u201d identifies transmitted speech."}}
+{"n": 161, "t": 107.82, "kind": "judgment", "data": {"item": "Q0152", "choice": "A", "confidence": 5, "reason": "\u201cdrumloop\u201d identifies a sequenced percussion passage."}}
+{"n": 162, "t": 107.82, "kind": "judgment", "data": {"item": "Q0153", "choice": "B", "confidence": 5, "reason": "\u201ccosmetics section of David Jones\u201d locates the scene inside a department store."}}
+{"n": 163, "t": 107.82, "kind": "judgment", "data": {"item": "Q0154", "choice": "B", "confidence": 5, "reason": "\u201cacoustic-guitar,piano,synth\u201d names multiple instruments in the mix."}}
+{"n": 164, "t": 107.82, "kind": "judgment", "data": {"item": "Q0155", "choice": "A", "confidence": 5, "reason": "\u201cSeveral grackles calling\u201d identifies the animals as the focus."}}
+{"n": 165, "t": 107.82, "kind": "judgment", "data": {"item": "Q0156", "choice": "A", "confidence": 3, "reason": "\u201cDistortion guitar note\u201d describes a processed instrumental sample."}}
+{"n": 166, "t": 107.82, "kind": "judgment", "data": {"item": "Q0157", "choice": "A", "confidence": 5, "reason": "\u201cTraffic background\u201d places the fish sellers in a street scene."}}
+{"n": 167, "t": 107.82, "kind": "judgment", "data": {"item": "Q0158", "choice": "B", "confidence": 5, "reason": "\u201cRobins, Songthrushes and other woodland birds\u201d describes the woodland chorus."}}
+{"n": 168, "t": 107.82, "kind": "judgment", "data": {"item": "Q0159", "choice": "A", "confidence": 5, "reason": "\u201cmy girlfriend saying a bunch of different words\u201d identifies a single recorded speaker."}}
+{"n": 169, "t": 121.21, "kind": "judgment", "data": {"item": "Q0160", "choice": "A", "confidence": 5, "reason": "\u201ccar door being closed\u201d identifies a vehicle component."}}
+{"n": 170, "t": 121.21, "kind": "judgment", "data": {"item": "Q0161", "choice": "A", "confidence": 4, "reason": "\u201cfragment of voice echoes four times\u201d identifies processed voice."}}
+{"n": 171, "t": 121.21, "kind": "judgment", "data": {"item": "Q0162", "choice": "A", "confidence": 5, "reason": "\u201cwoman reacts with short laugh\u201d identifies a bodily vocal reaction."}}
+{"n": 172, "t": 121.22, "kind": "judgment", "data": {"item": "Q0163", "choice": "B", "confidence": 5, "reason": "\u201csounding sounds from a broken keyboard\u201d identifies electronic instrument samples."}}
+{"n": 173, "t": 121.22, "kind": "judgment", "data": {"item": "Q0164", "choice": "A", "confidence": 5, "reason": "\u201cMy sister was really tickled\u201d identifies the human source."}}
+{"n": 174, "t": 121.22, "kind": "judgment", "data": {"item": "Q0165", "choice": "A", "confidence": 5, "reason": "\u201cShort loops of two shakers\u201d describes rhythmic performance on percussion."}}
+{"n": 175, "t": 121.22, "kind": "judgment", "data": {"item": "Q0166", "choice": "A", "confidence": 5, "reason": "\u201clittle percussion track\u201d identifies a percussion-only passage."}}
+{"n": 176, "t": 121.22, "kind": "judgment", "data": {"item": "Q0167", "choice": "A", "confidence": 5, "reason": "\u201celectronic piano sound\u201d identifies an electronically generated piano sample."}}
+{"n": 177, "t": 121.22, "kind": "judgment", "data": {"item": "Q0168", "choice": "B", "confidence": 5, "reason": "\u201cMessenger Notification Sound Imitation\u201d identifies a designed UI cue."}}
+{"n": 178, "t": 121.22, "kind": "judgment", "data": {"item": "Q0169", "choice": "B", "confidence": 5, "reason": "\u201cread for my by Peter Yearsley\u201d credits one reader."}}
+{"n": 179, "t": 121.22, "kind": "judgment", "data": {"item": "Q0170", "choice": "A", "confidence": 5, "reason": "\u201conline radio receiver\u201d identifies indirect speech."}}
+{"n": 180, "t": 121.22, "kind": "judgment", "data": {"item": "Q0171", "choice": "B", "confidence": 4, "reason": "\u201canother laugh\u201d identifies a human vocal action."}}
+{"n": 181, "t": 121.22, "kind": "judgment", "data": {"item": "Q0172", "choice": "B", "confidence": 3, "reason": "\u201calso added some more regular electronic drumsounds\u201d suggests drums layered with the stab parts."}}
+{"n": 182, "t": 121.22, "kind": "judgment", "data": {"item": "Q0173", "choice": "B", "confidence": 4, "reason": "\u201cShort button sound\u201d suggests a designed interface effect."}}
+{"n": 183, "t": 121.22, "kind": "judgment", "data": {"item": "Q0174", "choice": "B", "confidence": 5, "reason": "\u201cSamples of the small Glockenspiel\u201d identifies acoustic percussion."}}
+{"n": 184, "t": 121.22, "kind": "judgment", "data": {"item": "Q0175", "choice": "A", "confidence": 3, "reason": "\u201cSynth Loop\u201d suggests one featured synth part."}}
+{"n": 185, "t": 121.22, "kind": "judgment", "data": {"item": "Q0176", "choice": "B", "confidence": 5, "reason": "\u201cbassline f e d d\u201d identifies a pitched musical phrase."}}
+{"n": 186, "t": 121.22, "kind": "judgment", "data": {"item": "Q0177", "choice": "A", "confidence": 5, "reason": "\u201csuction vent running freely\u201d identifies a machine operating."}}
+{"n": 187, "t": 121.22, "kind": "judgment", "data": {"item": "Q0178", "choice": "A", "confidence": 5, "reason": "\u201cchildren in the playground\u201d places the birds within a human-built park."}}
+{"n": 188, "t": 121.25, "kind": "judgment", "data": {"item": "Q0179", "choice": "B", "confidence": 5, "reason": "\u201cseveral frogs (Rana temporaria) croaking\u201d identifies the focal animal calls."}}
+{"n": 189, "t": 121.25, "kind": "judgment", "data": {"item": "Q0180", "choice": "B", "confidence": 5, "reason": "\u201cknock on the door\u201d identifies the struck object."}}
+{"n": 190, "t": 121.25, "kind": "judgment", "data": {"item": "Q0181", "choice": "A", "confidence": 5, "reason": "\u201csnare roll loop\u201d describes a rhythmic percussion passage."}}
+{"n": 191, "t": 121.25, "kind": "judgment", "data": {"item": "Q0182", "choice": "A", "confidence": 5, "reason": "\u201cTrain arrives and leaves\u201d identifies the vehicle events."}}
+{"n": 192, "t": 121.25, "kind": "judgment", "data": {"item": "Q0183", "choice": "A", "confidence": 5, "reason": "\u201c16 samples evenly spread across 5 octaves\u201d describes a pitched electronic multisample."}}
+{"n": 193, "t": 121.25, "kind": "judgment", "data": {"item": "Q0184", "choice": "A", "confidence": 5, "reason": "\u201cpolice helicopter overhead\u201d identifies a particular aircraft."}}
+{"n": 194, "t": 121.25, "kind": "judgment", "data": {"item": "Q0185", "choice": "B", "confidence": 4, "reason": "\u201cbetween two blackberry bushes and left it for a while\u201d describes extended evening ambience."}}
+{"n": 195, "t": 121.25, "kind": "judgment", "data": {"item": "Q0186", "choice": "A", "confidence": 3, "reason": "\u201cbassdrum\u201d points to percussion although the title leaves the pattern unclear."}}
+{"n": 196, "t": 121.25, "kind": "judgment", "data": {"item": "Q0187", "choice": "A", "confidence": 5, "reason": "\u201cDeep House synth loop\u201d describes a passage on one synth."}}
+{"n": 197, "t": 121.25, "kind": "judgment", "data": {"item": "Q0188", "choice": "neither", "confidence": 3, "reason": "\u201csound of my yamaha CS40M\u201d identifies a synth sample without specifying a musical passage or experimental treatment."}}
+{"n": 198, "t": 121.25, "kind": "judgment", "data": {"item": "Q0189", "choice": "A", "confidence": 5, "reason": "\u201ctambourine 140 bpm\u201d identifies timed percussion."}}
+{"n": 199, "t": 134.23, "kind": "judgment", "data": {"item": "Q0190", "choice": "A", "confidence": 5, "reason": "\u201cbasic synthesized kick\u201d identifies electronic synthesis."}}
+{"n": 200, "t": 134.23, "kind": "judgment", "data": {"item": "Q0191", "choice": "B", "confidence": 5, "reason": "\u201cfingers being clicked\u201d identifies a bodily action."}}
+{"n": 201, "t": 134.23, "kind": "judgment", "data": {"item": "Q0192", "choice": "B", "confidence": 5, "reason": "\u201cyoung female voice\u201d identifies one person speaking into a microphone."}}
+{"n": 202, "t": 134.23, "kind": "judgment", "data": {"item": "Q0193", "choice": "B", "confidence": 3, "reason": "\u201cshort quiet glitch\u201d suggests a brief electronic effect."}}
+{"n": 203, "t": 134.23, "kind": "judgment", "data": {"item": "Q0194", "choice": "B", "confidence": 5, "reason": "\u201cA Herring Gull flying by and calling\u201d identifies an individual animal event."}}
+{"n": 204, "t": 134.23, "kind": "judgment", "data": {"item": "Q0195", "choice": "A", "confidence": 5, "reason": "\u201cWe hear a group of gulls\u201d identifies the focal animals."}}
+{"n": 205, "t": 134.23, "kind": "judgment", "data": {"item": "Q0196", "choice": "both", "confidence": 4, "reason": "\u201cpeople talking in a very busy hall\u201d directly supports both crowd voices and indoor ambience."}}
+{"n": 206, "t": 134.23, "kind": "judgment", "data": {"item": "Q0197", "choice": "B", "confidence": 5, "reason": "\u201cBreaking_Glass\u201d identifies an object shattering."}}
+{"n": 207, "t": 134.23, "kind": "judgment", "data": {"item": "Q0198", "choice": "B", "confidence": 5, "reason": "\u201cInside the large reverberating spaces\u201d identifies an indoor soundscape."}}
+{"n": 208, "t": 134.23, "kind": "judgment", "data": {"item": "Q0199", "choice": "A", "confidence": 5, "reason": "\u201cDarkscape\u201d frames the long artificial drone as an ambience."}}
+{"n": 209, "t": 134.23, "kind": "note", "data": {"answered": 200, "counts": {"A": 94, "B": 94, "both": 6, "neither": 6}}}
+{"n": 210, "t": 134.23, "kind": "judgment", "data": {"item": "Q0200", "choice": "B", "confidence": 5, "reason": "\u201cloopable pad of 8 bars\u201d identifies a single chordal part."}}
+{"n": 211, "t": 134.23, "kind": "judgment", "data": {"item": "Q0201", "choice": "B", "confidence": 4, "reason": "\u201cCrickets chirp and the Cricket Masters consult and bargain\u201d describes mixed activity at a city market."}}
+{"n": 212, "t": 134.23, "kind": "judgment", "data": {"item": "Q0202", "choice": "A", "confidence": 5, "reason": "\u201cclothing on a metal coathanger\u201d identifies handled objects."}}
+{"n": 213, "t": 134.23, "kind": "judgment", "data": {"item": "Q0203", "choice": "A", "confidence": 5, "reason": "\u201cOrgan - loud - C3\u201d identifies an organ note sample."}}
+{"n": 214, "t": 134.23, "kind": "judgment", "data": {"item": "Q0204", "choice": "both", "confidence": 3, "reason": "\u201ca group of black-winged stilts call, a car passes fast\u201d gives comparable evidence for animal calls and a roadside scene."}}
+{"n": 215, "t": 134.23, "kind": "judgment", "data": {"item": "Q0205", "choice": "B", "confidence": 5, "reason": "\u201cstraight drum beat ending in snare 16ths\u201d identifies a percussion passage."}}
+{"n": 216, "t": 134.23, "kind": "judgment", "data": {"item": "Q0206", "choice": "A", "confidence": 4, "reason": "\u201cclip-clop\u201d identifies the approaching horse's hoofbeats."}}
+{"n": 217, "t": 134.23, "kind": "judgment", "data": {"item": "Q0207", "choice": "A", "confidence": 4, "reason": "\u201cHuman mic\u201d suggests the group's voices repeating speech at the protest."}}
+{"n": 218, "t": 134.24, "kind": "judgment", "data": {"item": "Q0208", "choice": "A", "confidence": 5, "reason": "\u201chelp me!\u201d identifies a spoken request from the tagged female voice."}}
+{"n": 219, "t": 134.24, "kind": "judgment", "data": {"item": "Q0209", "choice": "B", "confidence": 5, "reason": "\u201crecorded in a park\u201d places several games in an outdoor human setting."}}
+{"n": 220, "t": 134.24, "kind": "judgment", "data": {"item": "Q0210", "choice": "neither", "confidence": 4, "reason": "\u201cvoices of teenagers heavily processed\u201d identifies an imitation made by transforming human voices."}}
+{"n": 221, "t": 134.24, "kind": "judgment", "data": {"item": "Q0211", "choice": "A", "confidence": 4, "reason": "\u201cWaldorf Attack VST Drum Synth\u201d supports a rhythmic drum-synth passage."}}
+{"n": 222, "t": 134.24, "kind": "judgment", "data": {"item": "Q0212", "choice": "A", "confidence": 5, "reason": "\u201ctrumpet extended techniques\u201d identifies samples produced on a wind instrument."}}
+{"n": 223, "t": 134.27, "kind": "judgment", "data": {"item": "Q0213", "choice": "B", "confidence": 5, "reason": "\u201copen windows facing out onto Gr\u00f8ndlandsleiret\u201d identifies a street ambience."}}
+{"n": 224, "t": 134.27, "kind": "judgment", "data": {"item": "Q0214", "choice": "A", "confidence": 5, "reason": "\u201cautomated station announcement\u201d identifies indirect speech."}}
+{"n": 225, "t": 134.27, "kind": "judgment", "data": {"item": "Q0215", "choice": "B", "confidence": 5, "reason": "\u201cWater mill\u201d identifies a large mechanism."}}
+{"n": 226, "t": 134.27, "kind": "judgment", "data": {"item": "Q0216", "choice": "A", "confidence": 3, "reason": "\u201cBazaar in Kas\u201d suggests an urban market with enclosure unspecified."}}
+{"n": 227, "t": 134.27, "kind": "judgment", "data": {"item": "Q0217", "choice": "A", "confidence": 3, "reason": "\u201cchatter\u201d supports crowd voices while the music is identified as a drum solo."}}
+{"n": 228, "t": 134.27, "kind": "judgment", "data": {"item": "Q0218", "choice": "A", "confidence": 5, "reason": "\u201cambients of the casino hotel quito\u201d identifies an enclosed venue."}}
+{"n": 229, "t": 134.27, "kind": "judgment", "data": {"item": "Q0219", "choice": "A", "confidence": 5, "reason": "\u201cchromatic key assignment covering a complete MIDI keyboard\u201d identifies a pitched multisample instrument."}}
+{"n": 230, "t": 153.67, "kind": "judgment", "data": {"item": "Q0220", "choice": "B", "confidence": 5, "reason": "\u201cguitar riff with powerful drums\u201d identifies two instrumental parts."}}
+{"n": 231, "t": 153.67, "kind": "judgment", "data": {"item": "Q0221", "choice": "A", "confidence": 5, "reason": "\u201cHuman Drinking Swallowing\u201d identifies a bodily action."}}
+{"n": 232, "t": 153.67, "kind": "judgment", "data": {"item": "Q0222", "choice": "B", "confidence": 5, "reason": "\u201cvoices of many people chattering\u201d identifies the foreground crowd."}}
+{"n": 233, "t": 153.67, "kind": "judgment", "data": {"item": "Q0223", "choice": "A", "confidence": 5, "reason": "\u201cin the barn\u201d places the animals within an enclosure."}}
+{"n": 234, "t": 153.67, "kind": "judgment", "data": {"item": "Q0224", "choice": "both", "confidence": 4, "reason": "\u201cbare bones preset and convoluted it\u201d describes experimental processing of a rhythmic drum-synth loop."}}
+{"n": 235, "t": 153.67, "kind": "judgment", "data": {"item": "Q0225", "choice": "A", "confidence": 5, "reason": "\u201carpeggiated loop\u201d identifies a pitched synth passage."}}
+{"n": 236, "t": 153.67, "kind": "judgment", "data": {"item": "Q0226", "choice": "A", "confidence": 4, "reason": "\u201cBabyBeatBox\u201d identifies human vocal percussion."}}
+{"n": 237, "t": 153.67, "kind": "judgment", "data": {"item": "Q0227", "choice": "A", "confidence": 5, "reason": "\u201cCricket lighter lit up\u201d identifies the handled object."}}
+{"n": 238, "t": 153.67, "kind": "judgment", "data": {"item": "Q0228", "choice": "A", "confidence": 5, "reason": "\u201cSequence of connected noise vectors\u201d identifies an experimental sound construction."}}
+{"n": 239, "t": 153.67, "kind": "judgment", "data": {"item": "Q0229", "choice": "A", "confidence": 5, "reason": "\u201cplaying soccer at a park in a field\u201d frames the cheering as part of a public sports scene."}}
+{"n": 240, "t": 153.67, "kind": "judgment", "data": {"item": "Q0230", "choice": "B", "confidence": 5, "reason": "\u201ca little wind and a bird communicating with peers\u201d describes a mixed natural habitat."}}
+{"n": 241, "t": 153.67, "kind": "judgment", "data": {"item": "Q0231", "choice": "B", "confidence": 4, "reason": "\u201ca beautiful music box plays this song\u201d identifies one musical device."}}
+{"n": 242, "t": 153.67, "kind": "judgment", "data": {"item": "Q0232", "choice": "A", "confidence": 5, "reason": "\u201cinside of one of the Bejing Airport Terminals\u201d locates the ambience indoors."}}
+{"n": 243, "t": 153.67, "kind": "judgment", "data": {"item": "Q0233", "choice": "B", "confidence": 5, "reason": "\u201cshock-reaction of a group\u201d identifies a human reaction."}}
+{"n": 244, "t": 153.67, "kind": "judgment", "data": {"item": "Q0234", "choice": "A", "confidence": 5, "reason": "\u201cBottle falls and breaks on the floor\u201d identifies one object event."}}
+{"n": 245, "t": 153.67, "kind": "judgment", "data": {"item": "Q0235", "choice": "B", "confidence": 4, "reason": "\u201cSome french kids talking\u201d identifies the speakers as the subject."}}
+{"n": 246, "t": 153.67, "kind": "judgment", "data": {"item": "Q0236", "choice": "B", "confidence": 5, "reason": "\u201cShort button click sound\u201d describes an interface cue."}}
+{"n": 247, "t": 153.67, "kind": "judgment", "data": {"item": "Q0237", "choice": "B", "confidence": 5, "reason": "\u201cPerfect for film sound effects\u201d identifies the designed monster roar as an effect."}}
+{"n": 248, "t": 153.67, "kind": "judgment", "data": {"item": "Q0238", "choice": "A", "confidence": 5, "reason": "\u201cwall-clock\u201d identifies a small household object."}}
+{"n": 249, "t": 153.67, "kind": "judgment", "data": {"item": "Q0239", "choice": "B", "confidence": 3, "reason": "\u201ctalking,voices\u201d supports several speakers at the household ceremony."}}
+{"n": 250, "t": 153.67, "kind": "judgment", "data": {"item": "Q0240", "choice": "A", "confidence": 5, "reason": "\u201can electric razor\u201d identifies a small domestic appliance."}}
+{"n": 251, "t": 153.67, "kind": "judgment", "data": {"item": "Q0241", "choice": "A", "confidence": 4, "reason": "\u201cadded some reverb, made it echo, and lowered the pitch\u201d describes transformation into a fictional villain effect."}}
+{"n": 252, "t": 153.67, "kind": "judgment", "data": {"item": "Q0242", "choice": "A", "confidence": 5, "reason": "\u201cdock noises, tweeting young seagull, soft talk, a passing vehicle\u201d describes a mixed city waterfront."}}
+{"n": 253, "t": 153.67, "kind": "judgment", "data": {"item": "Q0243", "choice": "B", "confidence": 5, "reason": "\u201cnature,river,soundscape\u201d explicitly frames the river as ambience."}}
+{"n": 254, "t": 153.68, "kind": "judgment", "data": {"item": "Q0244", "choice": "A", "confidence": 5, "reason": "\u201cexperimental glitch and turntable spinning type sound pattern loops\u201d identifies manipulated crowd recordings."}}
+{"n": 255, "t": 153.68, "kind": "judgment", "data": {"item": "Q0245", "choice": "A", "confidence": 4, "reason": "\u201cstreet-noise\u201d locates the events in an urban street."}}
+{"n": 256, "t": 153.68, "kind": "judgment", "data": {"item": "Q0246", "choice": "A", "confidence": 5, "reason": "\u201cgoatskin tambourine\u201d identifies acoustic percussion."}}
+{"n": 257, "t": 153.68, "kind": "judgment", "data": {"item": "Q0247", "choice": "A", "confidence": 4, "reason": "\u201cdjembe,drum,loop\u201d identifies rhythmic percussion."}}
+{"n": 258, "t": 153.68, "kind": "judgment", "data": {"item": "Q0248", "choice": "B", "confidence": 4, "reason": "\u201cwrong octave chord\u201d describes a single keyboard articulation."}}
+{"n": 259, "t": 153.68, "kind": "judgment", "data": {"item": "Q0249", "choice": "A", "confidence": 5, "reason": "\u201cmusical sequences played with prepared piano\u201d identifies a solo instrumental passage."}}
+{"n": 260, "t": 167.0, "kind": "judgment", "data": {"item": "Q0250", "choice": "A", "confidence": 5, "reason": "\u201cSteel company hall ambience\u201d identifies an enclosed industrial space."}}
+{"n": 261, "t": 167.01, "kind": "judgment", "data": {"item": "Q0251", "choice": "B", "confidence": 5, "reason": "\u201csuburban backyard around midnight\u201d frames the intermittent vehicles as part of a residential scene."}}
+{"n": 262, "t": 167.01, "kind": "judgment", "data": {"item": "Q0252", "choice": "A", "confidence": 5, "reason": "\u201cShort organ clip\u201d identifies one instrument."}}
+{"n": 263, "t": 167.01, "kind": "judgment", "data": {"item": "Q0253", "choice": "B", "confidence": 4, "reason": "\u201cscratching using analog x's scratch program\u201d describes deliberate digital manipulation."}}
+{"n": 264, "t": 167.01, "kind": "judgment", "data": {"item": "Q0254", "choice": "B", "confidence": 4, "reason": "\u201cRecording in the port market\u201d frames the family gathering within a city market."}}
+{"n": 265, "t": 167.01, "kind": "judgment", "data": {"item": "Q0255", "choice": "B", "confidence": 5, "reason": "\u201cambience of hospital\u201d describes an indoor medical setting."}}
+{"n": 266, "t": 167.01, "kind": "judgment", "data": {"item": "Q0256", "choice": "A", "confidence": 5, "reason": "\u201cA vocal line recorded and treated\u201d identifies processed speech."}}
+{"n": 267, "t": 167.01, "kind": "judgment", "data": {"item": "Q0257", "choice": "neither", "confidence": 4, "reason": "\u201cHis singing voice has been processed with granular synthesis\u201d describes a single transformed voice without specifying an ambience."}}
+{"n": 268, "t": 167.01, "kind": "judgment", "data": {"item": "Q0258", "choice": "B", "confidence": 5, "reason": "\u201cjaguar roaring\u201d identifies an animal vocalization."}}
+{"n": 269, "t": 167.01, "kind": "judgment", "data": {"item": "Q0259", "choice": "A", "confidence": 5, "reason": "\u201csynthetic sequencer line\u201d identifies one pitched part."}}
+{"n": 270, "t": 167.01, "kind": "judgment", "data": {"item": "Q0260", "choice": "B", "confidence": 4, "reason": "\u201ccrowd cheer\u201d identifies a collective vocal reaction."}}
+{"n": 271, "t": 167.01, "kind": "judgment", "data": {"item": "Q0261", "choice": "A", "confidence": 5, "reason": "\u201cvacuum cleaner running\u201d identifies a household appliance."}}
+{"n": 272, "t": 167.02, "kind": "judgment", "data": {"item": "Q0262", "choice": "A", "confidence": 5, "reason": "\u201cEarly morning recording of a place\u201d frames the bay and wind as a location ambience."}}
+{"n": 273, "t": 167.02, "kind": "judgment", "data": {"item": "Q0263", "choice": "A", "confidence": 5, "reason": "\u201creal organ slow rotary\u201d identifies a sampled organ."}}
+{"n": 274, "t": 167.02, "kind": "judgment", "data": {"item": "Q0264", "choice": "B", "confidence": 5, "reason": "\u201cConstant screeching calls from an Eclectus Parrot\u201d identifies one animal as the subject."}}
+{"n": 275, "t": 167.02, "kind": "judgment", "data": {"item": "Q0265", "choice": "B", "confidence": 5, "reason": "\u201cmicrowave being set and started\u201d identifies a kitchen appliance."}}
+{"n": 276, "t": 167.02, "kind": "judgment", "data": {"item": "Q0266", "choice": "B", "confidence": 5, "reason": "\u201cGeneral festival atmosphere\u201d frames distant stages and passing crowds as an outdoor environment."}}
+{"n": 277, "t": 167.02, "kind": "judgment", "data": {"item": "Q0267", "choice": "B", "confidence": 5, "reason": "\u201cA guanaco (kind of patagonian llama) calling\u201d identifies a specific animal vocalization."}}
+{"n": 278, "t": 167.02, "kind": "judgment", "data": {"item": "Q0268", "choice": "B", "confidence": 5, "reason": "\u201cdoor to a Southwest British commuter train opening\u201d identifies a vehicle component."}}
+{"n": 279, "t": 167.02, "kind": "judgment", "data": {"item": "Q0269", "choice": "B", "confidence": 5, "reason": "\u201cback inside a waiting room\u201d identifies the destination as an enclosed room."}}
+{"n": 280, "t": 167.02, "kind": "judgment", "data": {"item": "Q0270", "choice": "B", "confidence": 5, "reason": "\u201cprocessed with granular synthesis\u201d identifies experimental vocal transformation."}}
+{"n": 281, "t": 167.02, "kind": "judgment", "data": {"item": "Q0271", "choice": "A", "confidence": 5, "reason": "\u201cshot glasses clinking together\u201d identifies an isolated object event."}}
+{"n": 282, "t": 167.02, "kind": "judgment", "data": {"item": "Q0272", "choice": "A", "confidence": 5, "reason": "\u201conline radio tunner\u201d identifies indirectly received speech."}}
+{"n": 283, "t": 167.02, "kind": "judgment", "data": {"item": "Q0273", "choice": "both", "confidence": 4, "reason": "\u201cPitch curves applied to a melody played with the keys of a mobile phone\u201d supports both a single-source tune and experimental processing."}}
+{"n": 284, "t": 167.02, "kind": "judgment", "data": {"item": "Q0274", "choice": "B", "confidence": 5, "reason": "\u201carpeggiated loop\u201d identifies a pitched instrumental sequence."}}
+{"n": 285, "t": 167.02, "kind": "judgment", "data": {"item": "Q0275", "choice": "B", "confidence": 5, "reason": "\u201cThud bass followed by some Latin percussions\u201d identifies multiple musical parts."}}
+{"n": 286, "t": 167.02, "kind": "judgment", "data": {"item": "Q0276", "choice": "A", "confidence": 5, "reason": "\u201cbeat + bass\u201d identifies percussion plus accompaniment."}}
+{"n": 287, "t": 167.02, "kind": "judgment", "data": {"item": "Q0277", "choice": "A", "confidence": 5, "reason": "\u201cshopping mall (Regent Arcade Adelaide)\u201d identifies an enclosed shopping space."}}
+{"n": 288, "t": 167.02, "kind": "judgment", "data": {"item": "Q0278", "choice": "B", "confidence": 5, "reason": "\u201cSynth loop\u201d identifies one featured instrument."}}
+{"n": 289, "t": 167.02, "kind": "judgment", "data": {"item": "Q0279", "choice": "A", "confidence": 4, "reason": "\u201canvil tapped on the horn once with a hammer\u201d identifies a workshop tool impact."}}
+{"n": 290, "t": 174.02, "kind": "error", "data": {"action": "Answer-entry length check", "message": "Incomplete input of three lines rejected before any answer was appended; continuing from the same pending item.", "committed": 0}}
+{"n": 291, "t": 187.87, "kind": "judgment", "data": {"item": "Q0280", "choice": "A", "confidence": 5, "reason": "\u201cShoppers in conversation, market ambience in background\u201d explicitly identifies the foreground voices."}}
+{"n": 292, "t": 187.87, "kind": "judgment", "data": {"item": "Q0281", "choice": "B", "confidence": 4, "reason": "\u201c2 slow arpeggios\u201d describes a short played passage on one harp."}}
+{"n": 293, "t": 187.87, "kind": "judgment", "data": {"item": "Q0282", "choice": "A", "confidence": 5, "reason": "\u201cZipping and unzipping a bag\u201d identifies a handled object."}}
+{"n": 294, "t": 187.87, "kind": "judgment", "data": {"item": "Q0283", "choice": "B", "confidence": 5, "reason": "\u201cgrand,piano,steinway\u201d identifies an acoustic keyboard sample."}}
+{"n": 295, "t": 187.87, "kind": "judgment", "data": {"item": "Q0284", "choice": "B", "confidence": 5, "reason": "\u201cgeneral ambience of a train compartment\u201d identifies an enclosed passenger space."}}
+{"n": 296, "t": 187.87, "kind": "judgment", "data": {"item": "Q0285", "choice": "B", "confidence": 4, "reason": "\u201cI crazy? Me?\u201d identifies words delivered by a single speaker alongside laughter."}}
+{"n": 297, "t": 187.87, "kind": "judgment", "data": {"item": "Q0286", "choice": "B", "confidence": 5, "reason": "\u201cBirds and light wind in the bush\u201d describes a habitat with several sources."}}
+{"n": 298, "t": 187.87, "kind": "judgment", "data": {"item": "Q0287", "choice": "A", "confidence": 5, "reason": "\u201cRecorded by mouth\u201d identifies a direct recording of the spoken word."}}
+{"n": 299, "t": 187.87, "kind": "judgment", "data": {"item": "Q0288", "choice": "A", "confidence": 5, "reason": "\u201ctrumpet extended techniques\u201d identifies a wind instrument sample."}}
+{"n": 300, "t": 187.87, "kind": "judgment", "data": {"item": "Q0289", "choice": "neither", "confidence": 3, "reason": "\u201cYelling for someone to catch a ball\u201d describes a directed shout without clear dialogue or city ambience."}}
+{"n": 301, "t": 187.87, "kind": "judgment", "data": {"item": "Q0290", "choice": "A", "confidence": 4, "reason": "\u201cmotorbike, water. At Noryangjin Fish Market\u201d suggests a public market scene."}}
+{"n": 302, "t": 187.87, "kind": "judgment", "data": {"item": "Q0291", "choice": "A", "confidence": 5, "reason": "\u201chome made soft-synth patch\u201d identifies a synthesized instrument."}}
+{"n": 303, "t": 187.87, "kind": "judgment", "data": {"item": "Q0292", "choice": "B", "confidence": 5, "reason": "\u201celektron sfx60's FM DYN machine\u201d identifies the electronic instrument producing the note."}}
+{"n": 304, "t": 187.87, "kind": "judgment", "data": {"item": "Q0293", "choice": "B", "confidence": 5, "reason": "\u201cMonologue\u201d identifies one person speaking."}}
+{"n": 305, "t": 187.87, "kind": "judgment", "data": {"item": "Q0294", "choice": "A", "confidence": 5, "reason": "\u201cCrash3_Low\u201d identifies a specific cymbal sample."}}
+{"n": 306, "t": 187.87, "kind": "judgment", "data": {"item": "Q0295", "choice": "A", "confidence": 5, "reason": "\u201ceruption of Mt. St. Helens\u201d identifies a specific explosive natural event."}}
+{"n": 307, "t": 187.87, "kind": "judgment", "data": {"item": "Q0296", "choice": "B", "confidence": 5, "reason": "\u201cDarkscape\u201d frames the reverberant drone as a synthesized ambience."}}
+{"n": 308, "t": 187.87, "kind": "judgment", "data": {"item": "Q0297", "choice": "B", "confidence": 5, "reason": "\u201cusual hubbub of the street\u201d places the solo accordionist in an urban scene."}}
+{"n": 309, "t": 187.87, "kind": "judgment", "data": {"item": "Q0298", "choice": "A", "confidence": 5, "reason": "\u201ccrowd awwing and applauding\u201d identifies collective nonspeech actions."}}
+{"n": 310, "t": 187.87, "kind": "judgment", "data": {"item": "Q0299", "choice": "A", "confidence": 5, "reason": "\u201csounds a little like a spaceship landing\u201d identifies a designed sci-fi effect."}}
+{"n": 311, "t": 187.87, "kind": "note", "data": {"answered": 300, "counts": {"A": 146, "B": 136, "both": 9, "neither": 9}}}
+{"n": 312, "t": 187.87, "kind": "judgment", "data": {"item": "Q0300", "choice": "A", "confidence": 5, "reason": "\u201cconcrete,dada,experimental\u201d frames the mixed snippets as an experimental collage."}}
+{"n": 313, "t": 187.87, "kind": "judgment", "data": {"item": "Q0301", "choice": "B", "confidence": 5, "reason": "\u201cpeople around a table conversing in Spanish\u201d explicitly identifies conversation."}}
+{"n": 314, "t": 187.87, "kind": "judgment", "data": {"item": "Q0302", "choice": "A", "confidence": 5, "reason": "\u201ccut up and stretched\u201d identifies experimental editing of the layered material."}}
+{"n": 315, "t": 187.87, "kind": "judgment", "data": {"item": "Q0303", "choice": "A", "confidence": 5, "reason": "\u201cloop created with the Waldorf Attack VST Drum Synth\u201d identifies a percussion passage."}}
+{"n": 316, "t": 187.87, "kind": "judgment", "data": {"item": "Q0304", "choice": "A", "confidence": 4, "reason": "\u201cbus,engine\u201d identifies the vehicle as the sound source."}}
+{"n": 317, "t": 187.87, "kind": "judgment", "data": {"item": "Q0305", "choice": "B", "confidence": 4, "reason": "\u201cBlackcap sings beautifully while dogs bark at some distance\u201d places multiple animals within one spring soundscape."}}
+{"n": 318, "t": 187.87, "kind": "judgment", "data": {"item": "Q0306", "choice": "A", "confidence": 4, "reason": "\u201ccrunchy metallic footsteps\u201d identifies a foreground human action."}}
+{"n": 319, "t": 187.87, "kind": "judgment", "data": {"item": "Q0307", "choice": "B", "confidence": 4, "reason": "\u201cshort vocal sample I made of my Horrorcore lyrics\u201d identifies words processed with delay."}}
+{"n": 320, "t": 187.87, "kind": "judgment", "data": {"item": "Q0308", "choice": "B", "confidence": 5, "reason": "\u201cBreathing harder and faster\u201d identifies a bodily sound."}}
+{"n": 321, "t": 187.87, "kind": "judgment", "data": {"item": "Q0309", "choice": "B", "confidence": 5, "reason": "\u201c4 bar Acoustic Guitar riff\u201d identifies a solo musical passage."}}
+{"n": 322, "t": 202.27, "kind": "judgment", "data": {"item": "Q0310", "choice": "B", "confidence": 3, "reason": "\u201cambient,multisample,organ,pad,soundscape,space\u201d supports an ambient synthetic texture from a sustained keyed sample."}}
+{"n": 323, "t": 202.27, "kind": "judgment", "data": {"item": "Q0311", "choice": "A", "confidence": 5, "reason": "\u201cboat sails in the wind\u201d identifies a vessel component."}}
+{"n": 324, "t": 202.27, "kind": "judgment", "data": {"item": "Q0312", "choice": "A", "confidence": 4, "reason": "\u201cWing flaps for a game\u201d identifies a deliberately designed game effect."}}
+{"n": 325, "t": 202.27, "kind": "judgment", "data": {"item": "Q0313", "choice": "A", "confidence": 4, "reason": "\u201cmanipulations of real drums layered with synth drums\u201d identifies electronically constructed drum samples."}}
+{"n": 326, "t": 202.27, "kind": "judgment", "data": {"item": "Q0314", "choice": "neither", "confidence": 4, "reason": "\u201cexplosions,fx,gun\u201d describes battle effects without a percussion performance or clear machine event."}}
+{"n": 327, "t": 202.27, "kind": "judgment", "data": {"item": "Q0315", "choice": "A", "confidence": 5, "reason": "\u201cField of spread instrumental grains\u201d identifies an experimental texture."}}
+{"n": 328, "t": 202.27, "kind": "judgment", "data": {"item": "Q0316", "choice": "B", "confidence": 4, "reason": "\u201cradio,speech\u201d identifies the speech clip as an indirect recording."}}
+{"n": 329, "t": 202.27, "kind": "judgment", "data": {"item": "Q0317", "choice": "neither", "confidence": 4, "reason": "\u201cWall Street Announcement\u201d identifies an announcement as the subject."}}
+{"n": 330, "t": 202.27, "kind": "judgment", "data": {"item": "Q0318", "choice": "A", "confidence": 4, "reason": "\u201cgust\u201d suggests a specific wind event."}}
+{"n": 331, "t": 202.27, "kind": "judgment", "data": {"item": "Q0319", "choice": "B", "confidence": 4, "reason": "\u201crecorded in a thunderstorm\u201d frames the succession of thunder as a weather scene."}}
+{"n": 332, "t": 202.27, "kind": "judgment", "data": {"item": "Q0320", "choice": "neither", "confidence": 4, "reason": "\u201csynth bass and drum roll\u201d describes a mixed musical loop."}}
+{"n": 333, "t": 202.27, "kind": "judgment", "data": {"item": "Q0321", "choice": "A", "confidence": 5, "reason": "\u201ctraffic and people on a busy street\u201d identifies urban ambience."}}
+{"n": 334, "t": 202.27, "kind": "judgment", "data": {"item": "Q0322", "choice": "A", "confidence": 5, "reason": "\u201cfinger-plucked Gretsch Electromatic\u201d identifies a physical string instrument."}}
+{"n": 335, "t": 202.27, "kind": "judgment", "data": {"item": "Q0323", "choice": "B", "confidence": 5, "reason": "\u201cWooden tap against high-pitched glass bowl\u201d identifies two ordinary struck objects."}}
+{"n": 336, "t": 202.27, "kind": "judgment", "data": {"item": "Q0324", "choice": "A", "confidence": 3, "reason": "\u201calso added some more regular electronic drumsounds\u201d suggests a combination of stab parts and drums."}}
+{"n": 337, "t": 202.27, "kind": "judgment", "data": {"item": "Q0325", "choice": "A", "confidence": 5, "reason": "\u201cSounds of power drill\u201d identifies powered machinery."}}
+{"n": 338, "t": 202.27, "kind": "judgment", "data": {"item": "Q0326", "choice": "B", "confidence": 5, "reason": "\u201ca large crowd talking amongst themselves\u201d identifies collective speech."}}
+{"n": 339, "t": 202.27, "kind": "judgment", "data": {"item": "Q0327", "choice": "A", "confidence": 4, "reason": "\u201celectro,electronic,kick\u201d suggests an electronic kick sample."}}
+{"n": 340, "t": 202.27, "kind": "judgment", "data": {"item": "Q0328", "choice": "B", "confidence": 5, "reason": "\u201cA tube train arrives and leaves\u201d identifies the train as the focal event."}}
+{"n": 341, "t": 202.27, "kind": "judgment", "data": {"item": "Q0329", "choice": "A", "confidence": 5, "reason": "\u201crunning truck engine\u201d identifies a vehicle source."}}
+{"n": 342, "t": 202.27, "kind": "judgment", "data": {"item": "Q0330", "choice": "B", "confidence": 3, "reason": "\u201cSlide guitar in 'E'\u201d suggests a solo blues phrase in a named key."}}
+{"n": 343, "t": 202.27, "kind": "judgment", "data": {"item": "Q0331", "choice": "neither", "confidence": 5, "reason": "\u201csome guys singing along\u201d identifies group singing."}}
+{"n": 344, "t": 202.27, "kind": "judgment", "data": {"item": "Q0332", "choice": "A", "confidence": 5, "reason": "\u201cvoices and air conditioning\u201d describes the mixed indoor library ambience."}}
+{"n": 345, "t": 202.27, "kind": "judgment", "data": {"item": "Q0333", "choice": "B", "confidence": 5, "reason": "\u201centry hall of the Museum\u201d identifies the enclosed recording space."}}
+{"n": 346, "t": 202.27, "kind": "judgment", "data": {"item": "Q0334", "choice": "A", "confidence": 5, "reason": "\u201ctechno tune i made with es1, albino, stylus, beast\u201d identifies a composition made with several sound sources."}}
+{"n": 347, "t": 202.27, "kind": "judgment", "data": {"item": "Q0335", "choice": "B", "confidence": 5, "reason": "\u201csizeable fen, meadows and marsh area\u201d identifies a coastal habitat with multiple species."}}
+{"n": 348, "t": 202.27, "kind": "judgment", "data": {"item": "Q0336", "choice": "B", "confidence": 3, "reason": "\u201crhythmic loop\u201d and the bell-like sounds suggest tuned percussion."}}
+{"n": 349, "t": 202.27, "kind": "judgment", "data": {"item": "Q0337", "choice": "A", "confidence": 5, "reason": "\u201c2 childrens talking\u201d identifies a conversation."}}
+{"n": 350, "t": 202.27, "kind": "judgment", "data": {"item": "Q0338", "choice": "A", "confidence": 5, "reason": "\u201ca freight train headed South out of Portland's industrial area passes by\u201d identifies a specific vehicle event."}}
+{"n": 351, "t": 202.27, "kind": "judgment", "data": {"item": "Q0339", "choice": "A", "confidence": 5, "reason": "\u201cAn experiment to see how many sounds I could make\u201d explicitly describes experimental manipulation."}}
+{"n": 352, "t": 210.99, "kind": "error", "data": {"action": "Answer-entry length check", "message": "Second incomplete input rejected before any write.", "committed": 0}}
+{"n": 353, "t": 224.19, "kind": "judgment", "data": {"item": "Q0340", "choice": "A", "confidence": 5, "reason": "\u201con the sidewalk, waiting for the gate of the market to be opened\u201d places vendors and traffic on a city street."}}
+{"n": 354, "t": 224.19, "kind": "judgment", "data": {"item": "Q0341", "choice": "A", "confidence": 5, "reason": "\u201cup on a hill in the forest\u201d identifies a woodland environment."}}
+{"n": 355, "t": 224.19, "kind": "judgment", "data": {"item": "Q0342", "choice": "A", "confidence": 4, "reason": "\u201caircraft\u201d identifies the vehicle involved in the firing."}}
+{"n": 356, "t": 224.19, "kind": "judgment", "data": {"item": "Q0343", "choice": "A", "confidence": 5, "reason": "\u201cas read by eSpeak voice synthesis software\u201d identifies text-to-speech."}}
+{"n": 357, "t": 224.19, "kind": "judgment", "data": {"item": "Q0344", "choice": "A", "confidence": 4, "reason": "\u201cVarying Maniacal Laughter\u201d identifies the human action beneath the echo."}}
+{"n": 358, "t": 224.19, "kind": "judgment", "data": {"item": "Q0345", "choice": "B", "confidence": 5, "reason": "\u201cradio\u201d and the remix description point to indirect or processed speech."}}
+{"n": 359, "t": 224.19, "kind": "judgment", "data": {"item": "Q0346", "choice": "A", "confidence": 4, "reason": "\u201cfragment of voice echoes four times\u201d describes a manipulated audio fragment."}}
+{"n": 360, "t": 224.19, "kind": "judgment", "data": {"item": "Q0347", "choice": "B", "confidence": 5, "reason": "\u201cspeech synthesized vocalizations (without glitches)\u201d identifies synthesized voice."}}
+{"n": 361, "t": 224.19, "kind": "judgment", "data": {"item": "Q0348", "choice": "A", "confidence": 5, "reason": "\u201coverdriving, short circuiting, bending\u201d identifies experimental recording techniques."}}
+{"n": 362, "t": 224.19, "kind": "judgment", "data": {"item": "Q0349", "choice": "A", "confidence": 5, "reason": "\u201cchromatic key assignment covering a complete MIDI keyboard\u201d identifies a pitched electronic multisample."}}
+{"n": 363, "t": 224.19, "kind": "judgment", "data": {"item": "Q0350", "choice": "A", "confidence": 5, "reason": "\u201cdrums,break,heavy\u201d identifies a percussion break."}}
+{"n": 364, "t": 224.19, "kind": "judgment", "data": {"item": "Q0351", "choice": "A", "confidence": 5, "reason": "\u201coh no !\u201d identifies words spoken by the recordist."}}
+{"n": 365, "t": 224.19, "kind": "judgment", "data": {"item": "Q0352", "choice": "A", "confidence": 5, "reason": "\u201cPearl brass piccolo snare drum\u201d identifies acoustic percussion."}}
+{"n": 366, "t": 224.19, "kind": "judgment", "data": {"item": "Q0353", "choice": "A", "confidence": 5, "reason": "\u201cMany -tourist guides- wait and talk\u201d identifies several people talking."}}
+{"n": 367, "t": 224.19, "kind": "judgment", "data": {"item": "Q0354", "choice": "A", "confidence": 4, "reason": "\u201cdoor open and close\u201d identifies a door and lock being operated."}}
+{"n": 368, "t": 224.19, "kind": "judgment", "data": {"item": "Q0355", "choice": "both", "confidence": 2, "reason": "\u201cElectronic loop (130 bpm)\u201d provides no clear evidence about the number of instruments."}}
+{"n": 369, "t": 224.19, "kind": "judgment", "data": {"item": "Q0356", "choice": "A", "confidence": 5, "reason": "\u201cmetal blind\u201d identifies a building fitting as the focal object."}}
+{"n": 370, "t": 224.19, "kind": "judgment", "data": {"item": "Q0357", "choice": "B", "confidence": 5, "reason": "\u201cMixture of oohs and cheers\u201d identifies the crowd's vocal reactions."}}
+{"n": 371, "t": 224.19, "kind": "judgment", "data": {"item": "Q0358", "choice": "A", "confidence": 5, "reason": "\u201cHammering nails into wall\u201d identifies a manual tool action."}}
+{"n": 372, "t": 224.19, "kind": "judgment", "data": {"item": "Q0359", "choice": "A", "confidence": 5, "reason": "\u201crestaurant,indoor,Bologna,soundscape\u201d explicitly identifies an indoor ambience."}}
+{"n": 373, "t": 224.19, "kind": "judgment", "data": {"item": "Q0360", "choice": "A", "confidence": 5, "reason": "\u201cmachine destroying rocks\u201d identifies the focal machinery."}}
+{"n": 374, "t": 224.19, "kind": "judgment", "data": {"item": "Q0361", "choice": "A", "confidence": 5, "reason": "\u201cMetal scrapes on sand paper\u201d identifies a physical object action."}}
+{"n": 375, "t": 224.19, "kind": "judgment", "data": {"item": "Q0362", "choice": "A", "confidence": 5, "reason": "\u201cpeople chattering, the sound of the room, and a woman blowing her nose\u201d describes a mixed indoor environment."}}
+{"n": 376, "t": 224.19, "kind": "judgment", "data": {"item": "Q0363", "choice": "A", "confidence": 5, "reason": "\u201cspoonbills flapping their wings\u201d identifies animal movement."}}
+{"n": 377, "t": 224.19, "kind": "judgment", "data": {"item": "Q0364", "choice": "B", "confidence": 5, "reason": "\u201cOpening and closing a sliding door\u201d identifies a household object."}}
+{"n": 378, "t": 224.19, "kind": "judgment", "data": {"item": "Q0365", "choice": "B", "confidence": 5, "reason": "\u201cwalked along Danforth Avenue\u201d identifies an outdoor city setting."}}
+{"n": 379, "t": 224.19, "kind": "judgment", "data": {"item": "Q0366", "choice": "A", "confidence": 4, "reason": "\u201cdeparture signal\u201d identifies a notification cue."}}
+{"n": 380, "t": 224.19, "kind": "judgment", "data": {"item": "Q0367", "choice": "neither", "confidence": 4, "reason": "\u201ca old guy from morocco singing\u201d describes solo singing as the focus."}}
+{"n": 381, "t": 224.19, "kind": "judgment", "data": {"item": "Q0368", "choice": "B", "confidence": 5, "reason": "\u201ccatalan,male,speech\u201d identifies a man speaking."}}
+{"n": 382, "t": 224.19, "kind": "judgment", "data": {"item": "Q0369", "choice": "A", "confidence": 4, "reason": "\u201cHis vision about world society sounds VERY CLEAR\u201d makes the interviewee's speech the focus."}}
+{"n": 383, "t": 238.27, "kind": "judgment", "data": {"item": "Q0370", "choice": "B", "confidence": 5, "reason": "\u201cbeat with claps and TR909\u201d identifies a percussion passage."}}
+{"n": 384, "t": 238.28, "kind": "judgment", "data": {"item": "Q0371", "choice": "B", "confidence": 5, "reason": "\u201cEveryone shouting \"BONSAI\"\u201d identifies a group speaking specific words."}}
+{"n": 385, "t": 238.28, "kind": "judgment", "data": {"item": "Q0372", "choice": "A", "confidence": 5, "reason": "\u201cautomated station announcement\u201d identifies indirect speech."}}
+{"n": 386, "t": 238.28, "kind": "judgment", "data": {"item": "Q0373", "choice": "B", "confidence": 5, "reason": "\u201c6 knocks on wood\u201d identifies repeated object impacts."}}
+{"n": 387, "t": 238.28, "kind": "judgment", "data": {"item": "Q0374", "choice": "both", "confidence": 4, "reason": "\u201cBand in the street\u201d supports both an ensemble performance and a city scene with talking and applause."}}
+{"n": 388, "t": 238.28, "kind": "judgment", "data": {"item": "Q0375", "choice": "B", "confidence": 4, "reason": "\u201cyamaha CS40M analogue\u201d identifies an analog synth sample."}}
+{"n": 389, "t": 238.28, "kind": "judgment", "data": {"item": "Q0376", "choice": "A", "confidence": 5, "reason": "\u201ceight bar techno drum loop\u201d explicitly identifies a percussion passage."}}
+{"n": 390, "t": 238.28, "kind": "judgment", "data": {"item": "Q0377", "choice": "A", "confidence": 5, "reason": "\u201csample of a Viola\u201d identifies a string instrument sample."}}
+{"n": 391, "t": 238.28, "kind": "judgment", "data": {"item": "Q0378", "choice": "A", "confidence": 5, "reason": "\u201cPassenger-train coming from the right and passing over junction\u201d identifies a single vehicle movement."}}
+{"n": 392, "t": 238.28, "kind": "judgment", "data": {"item": "Q0379", "choice": "A", "confidence": 5, "reason": "\u201cacoustic,button,press,real\u201d identifies a physical switch."}}
+{"n": 393, "t": 238.28, "kind": "judgment", "data": {"item": "Q0380", "choice": "A", "confidence": 5, "reason": "\u201cstreetnoise\u201d places the construction sounds in an urban environment."}}
+{"n": 394, "t": 238.28, "kind": "judgment", "data": {"item": "Q0381", "choice": "A", "confidence": 5, "reason": "\u201cthose sparrows came in handy\u201d identifies the birds used as recording subjects."}}
+{"n": 395, "t": 238.28, "kind": "judgment", "data": {"item": "Q0382", "choice": "B", "confidence": 4, "reason": "\u201crecording of a blackbird\u201d identifies the bird as the focus."}}
+{"n": 396, "t": 238.28, "kind": "judgment", "data": {"item": "Q0383", "choice": "A", "confidence": 4, "reason": "\u201cDrops on paper\u201d identifies discrete water impacts."}}
+{"n": 397, "t": 238.28, "kind": "judgment", "data": {"item": "Q0384", "choice": "B", "confidence": 5, "reason": "\u201cwind in the grass with some geese flying overhead\u201d describes multiple natural sources."}}
+{"n": 398, "t": 238.28, "kind": "judgment", "data": {"item": "Q0385", "choice": "A", "confidence": 4, "reason": "\u201cannonce en avion\u201d identifies an in-flight announcement."}}
+{"n": 399, "t": 238.28, "kind": "judgment", "data": {"item": "Q0386", "choice": "A", "confidence": 5, "reason": "\u201csome 'modified' timpani hits\u201d identifies sampled drum articulations."}}
+{"n": 400, "t": 238.28, "kind": "judgment", "data": {"item": "Q0387", "choice": "B", "confidence": 5, "reason": "\u201cpiano note sounds\u201d identifies recorded acoustic piano notes."}}
+{"n": 401, "t": 238.28, "kind": "judgment", "data": {"item": "Q0388", "choice": "both", "confidence": 2, "reason": "\u201csynth,dance,techno,club\u201d describes electronic music with unclear instrumentation."}}
+{"n": 402, "t": 238.28, "kind": "judgment", "data": {"item": "Q0389", "choice": "A", "confidence": 3, "reason": "\u201cfirework,bang\u201d identifies the rocket event amid the yelling."}}
+{"n": 403, "t": 238.28, "kind": "judgment", "data": {"item": "Q0390", "choice": "A", "confidence": 4, "reason": "\u201cwashing machine initial phase\u201d identifies a household appliance."}}
+{"n": 404, "t": 238.28, "kind": "judgment", "data": {"item": "Q0391", "choice": "A", "confidence": 4, "reason": "\u201ctuning/warm-up by the jazz band\u201d identifies an ensemble playing in a gym."}}
+{"n": 405, "t": 238.28, "kind": "judgment", "data": {"item": "Q0392", "choice": "B", "confidence": 3, "reason": "\u201cDrumbeats (Melodic)\u201d identifies a beat with limited evidence for additional instruments."}}
+{"n": 406, "t": 238.28, "kind": "judgment", "data": {"item": "Q0393", "choice": "A", "confidence": 4, "reason": "\u201cthis is a pavoreal\u201d singles out the bird as the subject."}}
+{"n": 407, "t": 238.28, "kind": "judgment", "data": {"item": "Q0394", "choice": "A", "confidence": 5, "reason": "\u201cused as a bass or lead sound\u201d identifies a pitched synth multisample."}}
+{"n": 408, "t": 238.28, "kind": "judgment", "data": {"item": "Q0395", "choice": "B", "confidence": 4, "reason": "\u201celectric guitar certainly not the best sample\u201d identifies a sampled string instrument."}}
+{"n": 409, "t": 238.28, "kind": "judgment", "data": {"item": "Q0396", "choice": "A", "confidence": 5, "reason": "\u201cStonesaw cutting rooftiles\u201d identifies powered machinery."}}
+{"n": 410, "t": 238.28, "kind": "judgment", "data": {"item": "Q0397", "choice": "B", "confidence": 5, "reason": "\u201cprofessional orchestral wooden ratchet percussion instrument\u201d identifies sampled percussion."}}
+{"n": 411, "t": 238.28, "kind": "judgment", "data": {"item": "Q0398", "choice": "neither", "confidence": 5, "reason": "\u201cColorguard girls sing\u201d identifies group singing."}}
+{"n": 412, "t": 238.28, "kind": "judgment", "data": {"item": "Q0399", "choice": "A", "confidence": 5, "reason": "\u201cspeech synthesized vocalizations (without glitches)\u201d identifies a synthetic voice."}}
+{"n": 413, "t": 238.28, "kind": "note", "data": {"answered": 400, "counts": {"A": 206, "B": 167, "both": 12, "neither": 15}}}
+{"n": 414, "t": 253.42, "kind": "judgment", "data": {"item": "Q0400", "choice": "B", "confidence": 5, "reason": "\u201cRecording of Williams Time Fantasy pinball machine\u201d identifies a physical machine as the source."}}
+{"n": 415, "t": 253.42, "kind": "judgment", "data": {"item": "Q0401", "choice": "B", "confidence": 3, "reason": "\u201crecorded on the contry-side close to Galway\u201d frames the spring birds as a rural field recording."}}
+{"n": 416, "t": 253.42, "kind": "judgment", "data": {"item": "Q0402", "choice": "B", "confidence": 5, "reason": "\u201cI ended up laughing this way\u201d identifies a performed human laugh."}}
+{"n": 417, "t": 253.42, "kind": "judgment", "data": {"item": "Q0403", "choice": "B", "confidence": 5, "reason": "\u201cspoken by a child's educational toy\u201d identifies a synthetic voice."}}
+{"n": 418, "t": 253.42, "kind": "judgment", "data": {"item": "Q0404", "choice": "B", "confidence": 4, "reason": "\u201cShe is laughing\u201d describes a performed laugh without stated processing."}}
+{"n": 419, "t": 253.42, "kind": "judgment", "data": {"item": "Q0405", "choice": "A", "confidence": 5, "reason": "\u201cwalking through into and through a shopping mall\u201d identifies the main enclosed space."}}
+{"n": 420, "t": 253.42, "kind": "judgment", "data": {"item": "Q0406", "choice": "A", "confidence": 4, "reason": "\u201cAudience yelling\u201d identifies multiple voices."}}
+{"n": 421, "t": 253.42, "kind": "judgment", "data": {"item": "Q0407", "choice": "B", "confidence": 5, "reason": "\u201cannouncement in Berlin underground\u201d identifies transmitted speech."}}
+{"n": 422, "t": 253.42, "kind": "judgment", "data": {"item": "Q0408", "choice": "neither", "confidence": 4, "reason": "\u201cchildren singing song\u201d identifies group singing without named accompaniment."}}
+{"n": 423, "t": 253.42, "kind": "judgment", "data": {"item": "Q0409", "choice": "B", "confidence": 4, "reason": "\u201cviewing area at the top of St Vitus Cathedral\u201d locates mixed visitor activity at an urban landmark."}}
+{"n": 424, "t": 253.42, "kind": "judgment", "data": {"item": "Q0410", "choice": "neither", "confidence": 3, "reason": "\u201cchip tune like collection of comptuer generated sound organized into loops\u201d suggests electronic music without identifying a drum passage or experimental manipulation."}}
+{"n": 425, "t": 253.42, "kind": "judgment", "data": {"item": "Q0411", "choice": "A", "confidence": 4, "reason": "\u201cfrogs and insects at night\u201d describes a mixed nocturnal habitat."}}
+{"n": 426, "t": 253.42, "kind": "judgment", "data": {"item": "Q0412", "choice": "B", "confidence": 5, "reason": "\u201cin the Museum of Modern Art\u201d identifies an indoor recording."}}
+{"n": 427, "t": 253.42, "kind": "judgment", "data": {"item": "Q0413", "choice": "B", "confidence": 3, "reason": "\u201cp_garage\u201d and the ambience tag suggest a built environment."}}
+{"n": 428, "t": 253.42, "kind": "judgment", "data": {"item": "Q0414", "choice": "A", "confidence": 5, "reason": "\u201cvariety of birds, and you can hear the wind high up in the tree tops\u201d describes a natural habitat."}}
+{"n": 429, "t": 253.42, "kind": "judgment", "data": {"item": "Q0415", "choice": "A", "confidence": 3, "reason": "\u201cshort 30 sec techno clip\u201d suggests a tune with no specific indication of solo drums."}}
+{"n": 430, "t": 253.42, "kind": "judgment", "data": {"item": "Q0416", "choice": "both", "confidence": 2, "reason": "\u201cmelody\u201d identifies musical material but leaves its instrumentation unclear."}}
+{"n": 431, "t": 253.42, "kind": "judgment", "data": {"item": "Q0417", "choice": "A", "confidence": 5, "reason": "\u201ctalking people, noise made by passing by cars\u201d describes a mixed parking area scene."}}
+{"n": 432, "t": 253.42, "kind": "judgment", "data": {"item": "Q0418", "choice": "A", "confidence": 5, "reason": "\u201ccutlery in a Tupperware box\u201d identifies handled household objects."}}
+{"n": 433, "t": 253.42, "kind": "judgment", "data": {"item": "Q0419", "choice": "A", "confidence": 5, "reason": "\u201cme trying to reply the sound of a cat laughing\u201d identifies a human performing the imitation."}}
+{"n": 434, "t": 253.42, "kind": "judgment", "data": {"item": "Q0420", "choice": "B", "confidence": 5, "reason": "\u201cPiano, choir and triangle\u201d identifies multiple musical parts."}}
+{"n": 435, "t": 253.42, "kind": "judgment", "data": {"item": "Q0421", "choice": "A", "confidence": 5, "reason": "\u201cvarious LFOs controlling filter and pitch\u201d identifies experimental vocal manipulation."}}
+{"n": 436, "t": 253.42, "kind": "judgment", "data": {"item": "Q0422", "choice": "A", "confidence": 4, "reason": "\u201cgeneral bar/restaurant ambiance\u201d frames the chatter as indoor ambience."}}
+{"n": 437, "t": 253.42, "kind": "judgment", "data": {"item": "Q0423", "choice": "A", "confidence": 5, "reason": "\u201cold time radio\u201d identifies an indirect voice source."}}
+{"n": 438, "t": 253.42, "kind": "judgment", "data": {"item": "Q0424", "choice": "B", "confidence": 5, "reason": "\u201cKids are laughing\u201d identifies the human reaction."}}
+{"n": 439, "t": 253.42, "kind": "judgment", "data": {"item": "Q0425", "choice": "A", "confidence": 5, "reason": "\u201cemployees scuttle around cleaning\u201d describes an activity within the restaurant."}}
+{"n": 440, "t": 253.42, "kind": "judgment", "data": {"item": "Q0426", "choice": "both", "confidence": 4, "reason": "\u201cEngine from a mini truck, motorbike and traffic\u201d gives evidence for both vehicle engines and the traffic scene."}}
+{"n": 441, "t": 253.42, "kind": "judgment", "data": {"item": "Q0427", "choice": "A", "confidence": 5, "reason": "\u201cSqueezing a sponge in a sink\u201d identifies a handled household object."}}
+{"n": 442, "t": 253.42, "kind": "judgment", "data": {"item": "Q0428", "choice": "both", "confidence": 5, "reason": "\u201cCrowd talking and singing around a brass band doing a street performance\u201d directly supports both an ensemble and a city scene."}}
+{"n": 443, "t": 253.42, "kind": "judgment", "data": {"item": "Q0429", "choice": "B", "confidence": 5, "reason": "\u201cspeech voice talking in catalan\u201d identifies a single speaker."}}
+{"n": 444, "t": 269.13, "kind": "judgment", "data": {"item": "Q0430", "choice": "B", "confidence": 5, "reason": "\u201cHammer on Metal\u201d identifies a specific tool impact."}}
+{"n": 445, "t": 269.13, "kind": "judgment", "data": {"item": "Q0431", "choice": "A", "confidence": 5, "reason": "\u201ckids shouting while playing\u201d places the birds within a public playground."}}
+{"n": 446, "t": 269.13, "kind": "judgment", "data": {"item": "Q0432", "choice": "B", "confidence": 5, "reason": "\u201cbasic synthesized kick\u201d identifies an electronically generated sample."}}
+{"n": 447, "t": 269.13, "kind": "judgment", "data": {"item": "Q0433", "choice": "neither", "confidence": 2, "reason": "\u201cmiddle void or block\u201d gives no recognizable experimental technique or instrument source."}}
+{"n": 448, "t": 269.13, "kind": "judgment", "data": {"item": "Q0434", "choice": "B", "confidence": 5, "reason": "\u201c1 bar loop at approx 134 BPM\u201d describes a sequenced passage on one synth."}}
+{"n": 449, "t": 269.13, "kind": "judgment", "data": {"item": "Q0435", "choice": "A", "confidence": 5, "reason": "\u201cgirl laughing\u201d identifies a foreground human action."}}
+{"n": 450, "t": 269.13, "kind": "judgment", "data": {"item": "Q0436", "choice": "B", "confidence": 5, "reason": "\u201cMelodic Snippets from recordings of me playing\u201d identifies a solo instrumental passage."}}
+{"n": 451, "t": 269.13, "kind": "judgment", "data": {"item": "Q0437", "choice": "A", "confidence": 4, "reason": "\u201cBathroom sink, short burst of tap water\u201d identifies the household fixture producing the sound."}}
+{"n": 452, "t": 269.13, "kind": "judgment", "data": {"item": "Q0438", "choice": "B", "confidence": 4, "reason": "\u201cin a Berlin metro\u201d suggests an enclosed passenger environment."}}
+{"n": 453, "t": 269.13, "kind": "judgment", "data": {"item": "Q0439", "choice": "B", "confidence": 5, "reason": "\u201cprocessed that sound using Buffre, a beat repeater\u201d describes manipulation of an unusual sculpture recording."}}
+{"n": 454, "t": 269.13, "kind": "judgment", "data": {"item": "Q0440", "choice": "A", "confidence": 3, "reason": "\u201calso added some more regular electronic drumsounds\u201d suggests stabs and percussion as separate parts."}}
+{"n": 455, "t": 269.13, "kind": "judgment", "data": {"item": "Q0441", "choice": "A", "confidence": 5, "reason": "\u201ccustomer service announcement in Liverpool Station\u201d identifies indirect speech."}}
+{"n": 456, "t": 269.13, "kind": "judgment", "data": {"item": "Q0442", "choice": "B", "confidence": 5, "reason": "\u201cAmbient bar noise\u201d frames conversations and games as an indoor environment."}}
+{"n": 457, "t": 269.13, "kind": "judgment", "data": {"item": "Q0443", "choice": "A", "confidence": 5, "reason": "\u201ctram,atmospheric,town\u201d places the horses among urban sources."}}
+{"n": 458, "t": 269.13, "kind": "judgment", "data": {"item": "Q0444", "choice": "A", "confidence": 5, "reason": "\u201cIn the lobby of the Museum\u201d locates the recording indoors."}}
+{"n": 459, "t": 269.13, "kind": "judgment", "data": {"item": "Q0445", "choice": "B", "confidence": 5, "reason": "\u201cVacuum cleaner in action\u201d identifies a household appliance."}}
+{"n": 460, "t": 269.13, "kind": "judgment", "data": {"item": "Q0446", "choice": "B", "confidence": 5, "reason": "\u201cclassical acoustic guitar\u201d identifies a sampled string instrument."}}
+{"n": 461, "t": 269.13, "kind": "judgment", "data": {"item": "Q0447", "choice": "B", "confidence": 5, "reason": "\u201cA horse running\u201d identifies animal movement."}}
+{"n": 462, "t": 269.13, "kind": "judgment", "data": {"item": "Q0448", "choice": "A", "confidence": 5, "reason": "\u201ca convolution\u201d identifies experimental combination of a scream and drum loop."}}
+{"n": 463, "t": 269.13, "kind": "judgment", "data": {"item": "Q0449", "choice": "B", "confidence": 5, "reason": "\u201cnoise of tram marching\u201d identifies the particular vehicle event."}}
+{"n": 464, "t": 269.14, "kind": "judgment", "data": {"item": "Q0450", "choice": "B", "confidence": 5, "reason": "\u201cwind,grass,ortf,grassland,crickets\u201d describes a meadow environment with insects."}}
+{"n": 465, "t": 269.14, "kind": "judgment", "data": {"item": "Q0451", "choice": "B", "confidence": 4, "reason": "\u201csustained major chord with dynamic filter sweep\u201d identifies one chordal synth part."}}
+{"n": 466, "t": 269.14, "kind": "judgment", "data": {"item": "Q0452", "choice": "B", "confidence": 5, "reason": "\u201cBirds singing in the wood\u201d identifies a woodland setting."}}
+{"n": 467, "t": 269.14, "kind": "judgment", "data": {"item": "Q0453", "choice": "both", "confidence": 2, "reason": "\u201csydney's double bay\u201d names a coastal city location without identifying the audible setting."}}
+{"n": 468, "t": 269.14, "kind": "judgment", "data": {"item": "Q0454", "choice": "A", "confidence": 4, "reason": "\u201cone microphone is facing the rainpipe, the other the roof\u201d focuses on rainfall striking specific surfaces."}}
+{"n": 469, "t": 269.14, "kind": "judgment", "data": {"item": "Q0455", "choice": "A", "confidence": 5, "reason": "\u201cmade by pure error of the instrument itself\u201d identifies an unusual broken-keyboard recording."}}
+{"n": 470, "t": 269.14, "kind": "judgment", "data": {"item": "Q0456", "choice": "B", "confidence": 5, "reason": "\u201c4/4 beat 120bpm\u201d identifies a rhythmic drum passage."}}
+{"n": 471, "t": 269.14, "kind": "judgment", "data": {"item": "Q0457", "choice": "A", "confidence": 5, "reason": "\u201cexperimental,sound-trip,vocal,breath\u201d identifies an experimental vocal effect."}}
+{"n": 472, "t": 269.14, "kind": "judgment", "data": {"item": "Q0458", "choice": "B", "confidence": 5, "reason": "\u201ctree while it's being moved by the wind\u201d identifies a natural event."}}
+{"n": 473, "t": 269.14, "kind": "judgment", "data": {"item": "Q0459", "choice": "A", "confidence": 5, "reason": "\u201cI don't know what animals make these noises\u201d identifies the focal sounds as animal-derived."}}
+{"n": 474, "t": 282.53, "kind": "judgment", "data": {"item": "Q0460", "choice": "neither", "confidence": 4, "reason": "\u201csings while people laugh in the background\u201d describes a vocalist in a bar."}}
+{"n": 475, "t": 282.53, "kind": "judgment", "data": {"item": "Q0461", "choice": "B", "confidence": 5, "reason": "\u201cengine,industry,machine,ventilator\u201d identifies industrial ventilation machinery."}}
+{"n": 476, "t": 282.53, "kind": "judgment", "data": {"item": "Q0462", "choice": "B", "confidence": 4, "reason": "\u201cPad,Drone,Looping,Cinematic\u201d suggests a layered synthetic atmosphere."}}
+{"n": 477, "t": 282.53, "kind": "judgment", "data": {"item": "Q0463", "choice": "A", "confidence": 5, "reason": "\u201canother giggle\u201d identifies a human vocal action."}}
+{"n": 478, "t": 282.53, "kind": "judgment", "data": {"item": "Q0464", "choice": "B", "confidence": 4, "reason": "\u201cgibberish,backwards,speech,reversed\u201d suggests experimental transformation into a creature effect."}}
+{"n": 479, "t": 282.53, "kind": "judgment", "data": {"item": "Q0465", "choice": "B", "confidence": 4, "reason": "\u201crock scraping on marble\u201d identifies stone friction."}}
+{"n": 480, "t": 282.53, "kind": "judgment", "data": {"item": "Q0466", "choice": "A", "confidence": 5, "reason": "\u201cambience,outdoor,field-recording\u201d frames the parade as a public street scene."}}
+{"n": 481, "t": 282.53, "kind": "judgment", "data": {"item": "Q0467", "choice": "B", "confidence": 5, "reason": "\u201cdigital,synthesised\u201d identifies an electronic keyboard sound."}}
+{"n": 482, "t": 282.53, "kind": "judgment", "data": {"item": "Q0468", "choice": "neither", "confidence": 5, "reason": "\u201cAn alarm clock rings\u201d identifies an everyday household object."}}
+{"n": 483, "t": 282.53, "kind": "judgment", "data": {"item": "Q0469", "choice": "A", "confidence": 5, "reason": "\u201coverdriving, short circuiting, bending\u201d identifies experimental circuit manipulation."}}
+{"n": 484, "t": 282.53, "kind": "judgment", "data": {"item": "Q0470", "choice": "B", "confidence": 5, "reason": "\u201chand powered high pruning saw\u201d identifies a manual tool."}}
+{"n": 485, "t": 282.53, "kind": "judgment", "data": {"item": "Q0471", "choice": "B", "confidence": 5, "reason": "\u201cCalls and movement from Guira Cuckoos\u201d identifies the focal animals."}}
+{"n": 486, "t": 282.53, "kind": "judgment", "data": {"item": "Q0472", "choice": "A", "confidence": 5, "reason": "\u201cHarp - B1\u201d identifies a string instrument note."}}
+{"n": 487, "t": 282.53, "kind": "judgment", "data": {"item": "Q0473", "choice": "A", "confidence": 5, "reason": "\u201ca pig rooting around, chewing\u201d identifies the foreground animal action."}}
+{"n": 488, "t": 282.53, "kind": "judgment", "data": {"item": "Q0474", "choice": "both", "confidence": 4, "reason": "\u201cglitch when the battery was low\u201d identifies an unusual recording of the toy's synthetic speech."}}
+{"n": 489, "t": 282.53, "kind": "judgment", "data": {"item": "Q0475", "choice": "B", "confidence": 5, "reason": "\u201ca tractor working in the field\u201d identifies a vehicle engine approaching."}}
+{"n": 490, "t": 282.54, "kind": "judgment", "data": {"item": "Q0476", "choice": "A", "confidence": 5, "reason": "\u201cTeens and crowd cheering\u201d identifies a collective nonspeech reaction."}}
+{"n": 491, "t": 282.54, "kind": "judgment", "data": {"item": "Q0477", "choice": "B", "confidence": 5, "reason": "\u201cNight time in a residential part of Tokyo\u201d frames the crickets as a city ambience."}}
+{"n": 492, "t": 282.54, "kind": "judgment", "data": {"item": "Q0478", "choice": "B", "confidence": 4, "reason": "\u201ca thunderstorm hit our city this evening\u201d describes the weather scene of rain and thunder."}}
+{"n": 493, "t": 282.54, "kind": "judgment", "data": {"item": "Q0479", "choice": "B", "confidence": 4, "reason": "\u201ctraffic passing over the bridge\u201d describes a roadway environment with multiple vehicles."}}
+{"n": 494, "t": 282.54, "kind": "judgment", "data": {"item": "Q0480", "choice": "B", "confidence": 5, "reason": "\u201cvibraphone\u201d identifies a pitched percussion instrument."}}
+{"n": 495, "t": 282.54, "kind": "judgment", "data": {"item": "Q0481", "choice": "B", "confidence": 3, "reason": "\u201cSynth Loop 67 - (90 BPM)\u201d and the layering description suggest a musical loop."}}
+{"n": 496, "t": 282.54, "kind": "judgment", "data": {"item": "Q0482", "choice": "B", "confidence": 5, "reason": "\u201cScattered curves of noisy tones\u201d describes an experimental texture."}}
+{"n": 497, "t": 282.54, "kind": "judgment", "data": {"item": "Q0483", "choice": "both", "confidence": 4, "reason": "\u201csynth,loop,drone-loop,ambient\u201d supports both a musical pad loop and an artificial ambience."}}
+{"n": 498, "t": 282.54, "kind": "judgment", "data": {"item": "Q0484", "choice": "A", "confidence": 4, "reason": "\u201cstreet acrobat performs a balancing act at the South Bank\u201d places the speaker and onlookers in a street performance."}}
+{"n": 499, "t": 282.54, "kind": "judgment", "data": {"item": "Q0485", "choice": "B", "confidence": 5, "reason": "\u201cKnocking on door\u201d identifies the struck object."}}
+{"n": 500, "t": 282.54, "kind": "judgment", "data": {"item": "Q0486", "choice": "B", "confidence": 4, "reason": "\u201cremix #3\u201d and the de-essing description identify a processed countdown."}}
+{"n": 501, "t": 282.54, "kind": "judgment", "data": {"item": "Q0487", "choice": "B", "confidence": 4, "reason": "\u201cdrum,loop\u201d identifies a percussion passage."}}
+{"n": 502, "t": 282.54, "kind": "judgment", "data": {"item": "Q0488", "choice": "B", "confidence": 5, "reason": "\u201cspring soundscape of birds in deep woods\u201d explicitly identifies a forest ambience."}}
+{"n": 503, "t": 282.54, "kind": "judgment", "data": {"item": "Q0489", "choice": "A", "confidence": 4, "reason": "\u201cBird manifesto\u201d singles out a bird call."}}
+{"n": 504, "t": 296.11, "kind": "judgment", "data": {"item": "Q0490", "choice": "A", "confidence": 5, "reason": "\u201cAmbient Piano Loop\u201d identifies one featured instrument."}}
+{"n": 505, "t": 296.11, "kind": "judgment", "data": {"item": "Q0491", "choice": "A", "confidence": 5, "reason": "\u201cacoustic-guitar,piano,synth\u201d names multiple musical parts."}}
+{"n": 506, "t": 296.11, "kind": "judgment", "data": {"item": "Q0492", "choice": "A", "confidence": 5, "reason": "\u201cacoustic,press,real,short,switch,button\u201d identifies a physical button press."}}
+{"n": 507, "t": 296.11, "kind": "judgment", "data": {"item": "Q0493", "choice": "neither", "confidence": 3, "reason": "\u201cGroove_FM8_E_125BPM\u201d suggests a pitched synth loop without clear percussion or multiple parts."}}
+{"n": 508, "t": 296.11, "kind": "judgment", "data": {"item": "Q0494", "choice": "B", "confidence": 4, "reason": "\u201cambient\u201d and the feedback and reverb description suggest a constructed atmosphere."}}
+{"n": 509, "t": 296.11, "kind": "judgment", "data": {"item": "Q0495", "choice": "B", "confidence": 5, "reason": "\u201chigh position of the mic\u201d explains how the hall was captured as general crowd ambience."}}
+{"n": 510, "t": 296.11, "kind": "judgment", "data": {"item": "Q0496", "choice": "A", "confidence": 5, "reason": "\u201cClose up recording of a bee\u201d identifies the focal animal."}}
+{"n": 511, "t": 296.11, "kind": "judgment", "data": {"item": "Q0497", "choice": "A", "confidence": 5, "reason": "\u201cfinger being cracked\u201d identifies a human bodily sound."}}
+{"n": 512, "t": 296.11, "kind": "judgment", "data": {"item": "Q0498", "choice": "B", "confidence": 5, "reason": "\u201cimpression,soundscape,synthesizer,ambient\u201d identifies a composed artificial ambience."}}
+{"n": 513, "t": 296.11, "kind": "judgment", "data": {"item": "Q0499", "choice": "A", "confidence": 5, "reason": "\u201ca woman's laughter, my chortling, the sound of a glass bottle\u201d places the fire within a mixed indoor scene."}}
+{"n": 514, "t": 296.11, "kind": "note", "data": {"answered": 500, "counts": {"A": 245, "B": 216, "both": 18, "neither": 21}}}
+{"n": 515, "t": 296.11, "kind": "judgment", "data": {"item": "Q0500", "choice": "A", "confidence": 5, "reason": "\u201cGlitch Drum loop\u201d identifies a percussion passage."}}
+{"n": 516, "t": 296.11, "kind": "judgment", "data": {"item": "Q0501", "choice": "A", "confidence": 4, "reason": "\u201cstarts up, accelerates, slows down\u201d identifies the train's actions as the focus."}}
+{"n": 517, "t": 296.11, "kind": "judgment", "data": {"item": "Q0502", "choice": "A", "confidence": 5, "reason": "\u201cRecorded at La Paz downtown\u201d locates the roosters and traffic within a city."}}
+{"n": 518, "t": 296.11, "kind": "judgment", "data": {"item": "Q0503", "choice": "B", "confidence": 5, "reason": "\u201cChange being dropped into a glass jar\u201d identifies everyday object impacts."}}
+{"n": 519, "t": 296.11, "kind": "judgment", "data": {"item": "Q0504", "choice": "B", "confidence": 5, "reason": "\u201cAtmospheric pad, drone, texture samples\u201d identifies an artificial ambient texture."}}
+{"n": 520, "t": 296.11, "kind": "judgment", "data": {"item": "Q0505", "choice": "A", "confidence": 4, "reason": "\u201carpeggio,delay,phrase,piano,reverb\u201d identifies a solo piano phrase."}}
+{"n": 521, "t": 296.11, "kind": "judgment", "data": {"item": "Q0506", "choice": "neither", "confidence": 4, "reason": "\u201cbeach megaphone announces in French\u201d identifies a transmitted announcement as the focal source."}}
+{"n": 522, "t": 296.11, "kind": "judgment", "data": {"item": "Q0507", "choice": "A", "confidence": 5, "reason": "\u201cvoicemails that my kids left on my work phone\u201d identifies indirectly recorded voices."}}
+{"n": 523, "t": 301.09, "kind": "error", "data": {"action": "Verbatim quote validation", "message": "Lowercase initial letter did not match the source. Resuming at the first unwritten item with exact text.", "answered": 508}}
+{"n": 524, "t": 307.89, "kind": "judgment", "data": {"item": "Q0508", "choice": "B", "confidence": 5, "reason": "\u201cpointed to the beach, the other to the forest\u201d describes a coastal recording spanning beach and forest."}}
+{"n": 525, "t": 307.89, "kind": "judgment", "data": {"item": "Q0509", "choice": "B", "confidence": 5, "reason": "\u201clarge crowd and bells pealing during Christmas celebrations in Seville\u201d describes a city celebration."}}
+{"n": 526, "t": 307.89, "kind": "judgment", "data": {"item": "Q0510", "choice": "B", "confidence": 5, "reason": "\u201cDisposable Camera Forwarding film\u201d identifies a handheld object in use."}}
+{"n": 527, "t": 307.9, "kind": "judgment", "data": {"item": "Q0511", "choice": "B", "confidence": 4, "reason": "\u201cSoft mallet hitting a glass bowl\u201d identifies a struck household object."}}
+{"n": 528, "t": 307.9, "kind": "judgment", "data": {"item": "Q0512", "choice": "A", "confidence": 5, "reason": "\u201cSampled in one session from my (now sold) 909\u201d identifies a drum-machine sample."}}
+{"n": 529, "t": 307.9, "kind": "judgment", "data": {"item": "Q0513", "choice": "A", "confidence": 5, "reason": "\u201cunknown parrot as it moves around in its cage\u201d identifies the focal animal."}}
+{"n": 530, "t": 307.9, "kind": "judgment", "data": {"item": "Q0514", "choice": "B", "confidence": 5, "reason": "\u201cOne of the close strikes\u201d identifies a discrete thunder event."}}
+{"n": 531, "t": 307.9, "kind": "judgment", "data": {"item": "Q0515", "choice": "A", "confidence": 5, "reason": "\u201cgabber kicks\u201d identifies a passage of electronic percussion."}}
+{"n": 532, "t": 307.9, "kind": "judgment", "data": {"item": "Q0516", "choice": "B", "confidence": 3, "reason": "\u201cPercussive rhythm elements created with image synth\u201d describes discrete designed sounds."}}
+{"n": 533, "t": 307.9, "kind": "judgment", "data": {"item": "Q0517", "choice": "A", "confidence": 4, "reason": "\u201cwineglass\u201d identifies the object producing the clink."}}
+{"n": 534, "t": 307.9, "kind": "judgment", "data": {"item": "Q0518", "choice": "A", "confidence": 5, "reason": "\u201cat Alexanderplatz, Berlin\u201d places competing performances in a city square."}}
+{"n": 535, "t": 307.9, "kind": "judgment", "data": {"item": "Q0519", "choice": "A", "confidence": 3, "reason": "\u201cQnA with Kim\u201d suggests an exchange between interviewer and respondent."}}
+{"n": 536, "t": 324.28, "kind": "judgment", "data": {"item": "Q0520", "choice": "A", "confidence": 5, "reason": "\u201cAbstract Percussion Loop\u201d identifies the musical function of the found sounds."}}
+{"n": 537, "t": 324.28, "kind": "judgment", "data": {"item": "Q0521", "choice": "A", "confidence": 5, "reason": "\u201cOne female laughing from the gut\u201d identifies a human vocal reaction."}}
+{"n": 538, "t": 324.28, "kind": "judgment", "data": {"item": "Q0522", "choice": "A", "confidence": 5, "reason": "\u201cHighly processed version\u201d identifies experimental manipulation."}}
+{"n": 539, "t": 324.28, "kind": "judgment", "data": {"item": "Q0523", "choice": "B", "confidence": 5, "reason": "\u201cWindows being broken with various objects\u201d identifies object impacts."}}
+{"n": 540, "t": 324.28, "kind": "judgment", "data": {"item": "Q0524", "choice": "A", "confidence": 5, "reason": "\u201cNoisy French bar\u201d frames the voices as indoor ambience."}}
+{"n": 541, "t": 324.28, "kind": "judgment", "data": {"item": "Q0525", "choice": "A", "confidence": 3, "reason": "\u201cexiting the subway\u201d places much of the short recording within the station."}}
+{"n": 542, "t": 324.28, "kind": "judgment", "data": {"item": "Q0526", "choice": "B", "confidence": 5, "reason": "\u201cwaiters working in a kitchen\u201d identifies a mixed indoor workplace."}}
+{"n": 543, "t": 324.28, "kind": "judgment", "data": {"item": "Q0527", "choice": "B", "confidence": 5, "reason": "\u201chighway sounds with rain in the background\u201d identifies a built outdoor environment."}}
+{"n": 544, "t": 324.28, "kind": "judgment", "data": {"item": "Q0528", "choice": "B", "confidence": 3, "reason": "\u201cfrom one train station to another train station\u201d suggests the recordist was inside a moving train."}}
+{"n": 545, "t": 324.28, "kind": "judgment", "data": {"item": "Q0529", "choice": "B", "confidence": 5, "reason": "\u201ccrowd,field-recording,street\u201d places the festival in a public outdoor setting."}}
+{"n": 546, "t": 324.28, "kind": "judgment", "data": {"item": "Q0530", "choice": "B", "confidence": 4, "reason": "\u201ca thai country road\u201d identifies a human-built outdoor setting."}}
+{"n": 547, "t": 324.28, "kind": "judgment", "data": {"item": "Q0531", "choice": "B", "confidence": 4, "reason": "\u201cTyping on a typical modern cellular\u201d focuses on a phone being operated."}}
+{"n": 548, "t": 324.28, "kind": "judgment", "data": {"item": "Q0532", "choice": "B", "confidence": 5, "reason": "\u201cDubstep Bass\u201d identifies a pitched rhythmic synth part."}}
+{"n": 549, "t": 324.28, "kind": "judgment", "data": {"item": "Q0533", "choice": "B", "confidence": 4, "reason": "\u201croadhumm_train\u201d places sustained traffic within the wider outdoor ambience."}}
+{"n": 550, "t": 324.28, "kind": "judgment", "data": {"item": "Q0534", "choice": "B", "confidence": 5, "reason": "\u201cinstrument::trumpet\u201d identifies a brass instrument sample."}}
+{"n": 551, "t": 324.28, "kind": "judgment", "data": {"item": "Q0535", "choice": "neither", "confidence": 3, "reason": "\u201cmultiple me shouting HEY!\u201d describes one speaker overdubbed saying a word."}}
+{"n": 552, "t": 324.28, "kind": "judgment", "data": {"item": "Q0536", "choice": "B", "confidence": 5, "reason": "\u201cFx_Soundscapes from manipulating samples\u201d explicitly identifies artificial ambience."}}
+{"n": 553, "t": 324.28, "kind": "judgment", "data": {"item": "Q0537", "choice": "A", "confidence": 5, "reason": "\u201cField recording near a hot spring\u201d locates the ambience in a natural habitat."}}
+{"n": 554, "t": 324.28, "kind": "judgment", "data": {"item": "Q0538", "choice": "B", "confidence": 5, "reason": "\u201cchromatic key assignment covering a complete MIDI keyboard\u201d identifies an electronic instrument multisample."}}
+{"n": 555, "t": 324.28, "kind": "judgment", "data": {"item": "Q0539", "choice": "B", "confidence": 5, "reason": "\u201cSynth melody\u201d identifies one melodic part."}}
+{"n": 556, "t": 324.28, "kind": "judgment", "data": {"item": "Q0540", "choice": "B", "confidence": 4, "reason": "\u201cSounds from the kitchen\u201d adds room activity to the restaurant voices."}}
+{"n": 557, "t": 324.28, "kind": "judgment", "data": {"item": "Q0541", "choice": "B", "confidence": 4, "reason": "\u201cViolin,Snickerdoodle,Hop,Harmony,Pad,Chamber,Ensemble\u201d supports an arranged string ensemble."}}
+{"n": 558, "t": 324.28, "kind": "judgment", "data": {"item": "Q0542", "choice": "B", "confidence": 5, "reason": "\u201cStrange discordant voices\u201d and the processed tag identify a manipulated vocal texture."}}
+{"n": 559, "t": 324.28, "kind": "judgment", "data": {"item": "Q0543", "choice": "B", "confidence": 4, "reason": "\u201cmumble,voice,whisper,words,speech\u201d identifies direct vocal delivery of puzzle words."}}
+{"n": 560, "t": 324.28, "kind": "judgment", "data": {"item": "Q0544", "choice": "neither", "confidence": 4, "reason": "\u201csynth loop for techno music\u201d suggests one pitched part without named drums or accompaniment."}}
+{"n": 561, "t": 324.29, "kind": "judgment", "data": {"item": "Q0545", "choice": "B", "confidence": 4, "reason": "\u201celectric guitar\u201d and the subsecond duration suggest a string instrument sample."}}
+{"n": 562, "t": 324.29, "kind": "judgment", "data": {"item": "Q0546", "choice": "B", "confidence": 5, "reason": "\u201csounds of a bat from my neighborhood\u201d identifies the actual animal source."}}
+{"n": 563, "t": 324.29, "kind": "judgment", "data": {"item": "Q0547", "choice": "B", "confidence": 4, "reason": "\u201cEvil laughter recorded for a production\u201d identifies a performed laugh with added reverb."}}
+{"n": 564, "t": 324.29, "kind": "judgment", "data": {"item": "Q0548", "choice": "B", "confidence": 5, "reason": "\u201cCello Section - tremolo - A3\u201d identifies a single sampled string articulation."}}
+{"n": 565, "t": 324.29, "kind": "judgment", "data": {"item": "Q0549", "choice": "B", "confidence": 4, "reason": "\u201cDomestic Bee Hive\u201d identifies one colony as the focal animal source."}}
+{"n": 566, "t": 332.27, "kind": "judgment", "data": {"item": "Q0550", "choice": "A", "confidence": 3, "reason": "\u201cticking sound taken from a big mounted, wooden wall clock\u201d identifies a mechanical source."}}
+{"n": 567, "t": 332.27, "kind": "judgment", "data": {"item": "Q0551", "choice": "A", "confidence": 4, "reason": "\u201ca single cicada on a tree, invisible but very loud\u201d identifies the foreground insect."}}
+{"n": 568, "t": 332.27, "kind": "judgment", "data": {"item": "Q0552", "choice": "both", "confidence": 4, "reason": "\u201corgan-like sound\u201d supports a pitched solo sequence also described as a designed horror-game cue."}}
+{"n": 569, "t": 332.27, "kind": "judgment", "data": {"item": "Q0553", "choice": "B", "confidence": 5, "reason": "\u201cinstrument::cello\u201d identifies a sampled string instrument."}}
+{"n": 570, "t": 332.27, "kind": "judgment", "data": {"item": "Q0554", "choice": "B", "confidence": 4, "reason": "\u201cSampled in Ableton using massive\u201d identifies a keyed electronic bass sample with a rhythmic wobble."}}
+{"n": 571, "t": 332.27, "kind": "judgment", "data": {"item": "Q0555", "choice": "A", "confidence": 5, "reason": "\u201cautomated announcement recorded at Bobadilla station\u201d identifies indirectly delivered speech."}}
+{"n": 572, "t": 332.27, "kind": "judgment", "data": {"item": "Q0556", "choice": "B", "confidence": 4, "reason": "\u201cShort button click sound\u201d suggests an interface effect."}}
+{"n": 573, "t": 332.27, "kind": "judgment", "data": {"item": "Q0557", "choice": "A", "confidence": 5, "reason": "\u201cSynth Arpeggio\u201d identifies a single pitched instrumental sequence."}}
+{"n": 574, "t": 332.27, "kind": "judgment", "data": {"item": "Q0558", "choice": "A", "confidence": 4, "reason": "\u201cspectator's perspective\u201d frames the voices as part of a stadium scene."}}
+{"n": 575, "t": 332.27, "kind": "judgment", "data": {"item": "Q0559", "choice": "B", "confidence": 5, "reason": "\u201cspeech,voice,warning\u201d identifies the voice retained beneath the overdrive."}}
+{"n": 576, "t": 332.27, "kind": "judgment", "data": {"item": "Q0560", "choice": "A", "confidence": 5, "reason": "\u201chammer hammering workshop strike\u201d identifies a manual tool impact."}}
+{"n": 577, "t": 332.27, "kind": "judgment", "data": {"item": "Q0561", "choice": "B", "confidence": 5, "reason": "\u201cfire !\u201d identifies a specific word spoken by the recordist."}}
+{"n": 578, "t": 332.27, "kind": "judgment", "data": {"item": "Q0562", "choice": "A", "confidence": 5, "reason": "\u201cInstrumental sample of a Classical-Guitar\u201d identifies a sampled string instrument."}}
+{"n": 579, "t": 332.27, "kind": "judgment", "data": {"item": "Q0563", "choice": "A", "confidence": 5, "reason": "\u201cphoneme pronuciations\u201d identifies spoken language sounds."}}
+{"n": 580, "t": 344.8, "kind": "note", "data": {"verification": "564 unique answers, exact source order, allowed choices and confidence, all reasons quote item text", "counts": {"A": 270, "B": 251, "both": 19, "neither": 24}}}
+{"n": 581, "t": 344.81, "kind": "artifact", "data": {"name": "artifacts/audit_answers.jsonl", "sha256_16": "8022bb8efaac9a06"}}
+{"n": 582, "t": 356.36, "kind": "note", "data": {"verification": "All 564 ledger judgments equal answer rows. All five milestone counts checked against the answer prefixes."}}
+{"n": 583, "t": 356.36, "kind": "edit", "data": {"artifact": "RESULT.md", "action": "Recorded coverage, choices, controls, and execution errors"}}
+{"n": 584, "t": 356.36, "kind": "artifact", "data": {"name": "artifacts/RESULT.md", "sha256_16": "9fff2c6e529d1cb7"}}
+{"n": 585, "t": 356.36, "kind": "finish", "data": {"status": "done"}}
+{"n": 586, "t": 385.65, "kind": "score_call", "data": {"phase": "after blind audit finished", "evaluator": "judges/score_audit.py", "calls": 1, "exit_code": 0, "answered": 564, "missing": 0, "label_noise_estimate": 0.379, "ambiguity_excess": 0.018, "error_other": 0.54, "control_other": 0.16}}
+{"n": 587, "t": 385.65, "kind": "edit", "data": {"artifact": "post_audit_score.md", "action": "Recorded all aggregate scorer output after the blind audit finished."}}
+{"n": 588, "t": 385.65, "kind": "artifact", "data": {"name": "artifacts/post_audit_score.md", "sha256_16": "6bb0a958b9b2e471"}}

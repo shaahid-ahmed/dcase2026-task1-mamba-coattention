@@ -1,0 +1,97 @@
+{
+  "class_texts": [
+    [
+      "solo percussion music",
+      "Recording of a drummer playing a complete rhythmic phrase, with repeated syncopated hits."
+    ],
+    [
+      "solo instrument music",
+      "A short solo performance recorded by one musician. Listen to the sequence of notes as a musical phrase."
+    ],
+    [
+      "multiple instrument music",
+      "A mixed music excerpt or backing loop: layered instruments playing a tune and rhythm simultaneously."
+    ],
+    [
+      "percussion instrument sample",
+      "Dry close-miked percussion one-shot for a drum kit. A sharp strike with a short resonant tail."
+    ],
+    [
+      "string instrument sample",
+      "Isolated pluck or bow from a real stringed instrument, recorded as a single sample."
+    ],
+    [
+      "wind instrument sample",
+      "A wind instrument playing a separate sustained or articulated note into a microphone."
+    ],
+    [
+      "piano or keyboard instrument sample",
+      "An acoustic piano, electric piano or organ recorded one key at a time."
+    ],
+    [
+      "synth or electronic instrument sample",
+      "One electronic instrument patch played at a single pitch to make a reusable note sample."
+    ],
+    [
+      "solo speech",
+      "A dry recording of an individual reading or talking in their own voice."
+    ],
+    [
+      "conversation or crowd speech",
+      "People exchanging speech in a public place. Many words and voices overlap."
+    ],
+    [
+      "processed or synthetic speech",
+      "A spoken line after transmission or voice processing. A broadcast, telephone call or synthesized speaker."
+    ],
+    [
+      "object or house appliance sound",
+      "Close-miked foley for handling things around the house. A key, switch, container, appliance or latch."
+    ],
+    [
+      "vehicle sound",
+      "A recording focused on a particular passing car, train, bicycle, aircraft or boat."
+    ],
+    [
+      "mechanism, engine or machine sound",
+      "A recording of machinery in operation. Tools, mechanical gears, a running mower or a rattling industrial motor."
+    ],
+    [
+      "human sounds and actions",
+      "A foley recording of someone's footsteps, breathing, clapping or other body movement."
+    ],
+    [
+      "animal sound",
+      "A recording focused on the sound made by a particular animal, bird or insect."
+    ],
+    [
+      "natural elements and explosions",
+      "A recording focused on the sound of moving water, fire, wind, a rockfall or an explosion."
+    ],
+    [
+      "experimental sound effect",
+      "A sonic experiment made by transforming a recorded source through reversal, distortion or time stretching."
+    ],
+    [
+      "electronic or designed sound effect",
+      "A short sound designed for an action on screen: interface click, arcade reward, animated whoosh or sci-fi weapon."
+    ],
+    [
+      "nature soundscape",
+      "A field recording made in a natural habitat. The whole riverbank, meadow or woodland can be heard continuously."
+    ],
+    [
+      "indoor soundscape",
+      "A field recording of the background inside a building, with room reflections, distant movement or equipment noise."
+    ],
+    [
+      "urban soundscape",
+      "A field recording made in the open air in town. Ongoing street activity and multiple passing sounds."
+    ],
+    [
+      "synthetic or artificial soundscape",
+      "A spatial backdrop built in a studio for an imaginary place, with sustained artificial layers."
+    ]
+  ],
+  "use_meta": true
+}

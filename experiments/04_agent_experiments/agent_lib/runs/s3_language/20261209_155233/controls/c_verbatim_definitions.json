@@ -1,0 +1,28 @@
+{
+  "class_texts": [
+    "Music, Solo percussion: Music excerpts with solo percussive instruments. Examples: rhythmic patterns, unpitched percussion excerpt, drum passage, drum loop",
+    "Music, Solo instrument: Music excerpts with only one instrument, excluding percussion. Examples: isolated melody or sequence of notes, solo singing, chords from one instrument",
+    "Music, Multiple instruments: Music excerpts with more than one instrument. Examples: orchestra, band, duet, multi-instrument composition or loop",
+    "Instrument samples, Percussion: Instrument samples that are percussive (idiophones or membraphones). Examples: drum, snare, gong, bell, xylophone",
+    "Instrument samples, String: Instrument samples that belong to the string instrument family. Examples: guitar, violin, harp, mandolin",
+    "Instrument samples, Wind: Instrument samples that belong to the wind instrument family (aerophones). Examples: woodwind, brass, flute, trumpet, saxophone",
+    "Instrument samples, Piano / Keyboard instruments: Instrument samples of piano or other keyboard instruments, not synthesized. Examples: piano, harspichord, organ",
+    "Instrument samples, Synths / Electronic: Instrument samples synthesized or produced by electronic means. Examples: synthesizers (analog/digital), synthesized or electronic samples",
+    "Speech, Solo speech: Recording of a single voice speaking, excluding singing. Examples: talking, script reading",
+    "Speech, Conversation / Crowd: Several people talking, having a conversation or dialogue. Examples: playground, people talking in public places, conversations",
+    "Speech, Processed / Synthetic: Voice(s) from an indirect source (e.g. radio), heavily processed, or synthesized. Examples: phone/radio recordings, robotic voice, text-to-speech",
+    "Sound effects, Objects / House appliances: Everyday objects, inside the home or smaller in size. Examples: daily or small objects, tools, weapons, clothes, iron",
+    "Sound effects, Vehicles: Sounds produced from a vehicle. Examples: car passing by, car screeching, wiper, car break, bike, plane, ship",
+    "Sound effects, Other mechanisms, engines, machines: Machine-like sounds, except vehicles and small house electric devices. Examples: drill, lawn mower, gear, electric chainsaw",
+    "Sound effects, Human sounds and actions: Sounds from the human body, excluding speech. Examples: breath, heartbeat, sneeze, crying, walking, clapping",
+    "Sound effects, Animals: Animal vocalizations or sounds. Examples: cat, insect, sheep, animal walk, growl, purr",
+    "Sound effects, Natural elements and explosions: Sound events occuring by natural processes. Examples: single gusts of wind, fire flames, ice cracks, rocks, water splash, stones, explosions",
+    "Sound effects, Experimental: Experimental sounds or heavily processed audio recordings. Examples: reversed sounds, weird effects, unusual record techniques or processing",
+    "Sound effects, Electronic / Design: Sound effects that are computer-made or designed for user interfaces or animations. Examples: sci-fi, laser, whoosh, boink, cartoon, ui, sound alerts or notifications",
+    "Soundscapes, Nature: Soundscapes from natural habitats. Examples: forest ambiance, seaside, river with surrounding nature, farmland",
+    "Soundscapes, Indoors: Soundscapes from closed or indoor spaces. Examples: closed room ambience, room tone, office, factory, bar",
+    "Soundscapes, Urban: Soundscapes from cityscapes or outdoor places with human intervention. Examples: city ambience, outside airport, busy road",
+    "Soundscapes, Synthetic / Artificial: Soundscapes that are synthesized or computer-made ambiences. Examples: artificially-created soundscapes, soundscapes from imaginary places"
+  ],
+  "use_meta": true
+}

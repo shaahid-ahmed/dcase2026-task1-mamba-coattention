@@ -1,0 +1,108 @@
+/private/tmp/claude-501/-Users-shaah-Documents-Fall2026-Machine-Lsitening-Project/8381d917-1e37-41d1-92b5-bc4b621fc650/scratchpad/exp6/p1_read_train.py:15: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  eff_rank=erank, k90=k90, minrank=min(W.shape), s_last=float(s[-1]), bias_norm=float(mod.bias.norm()))
+float scalars total 7341273  trainable(no running stats) 7319513
+
+== Linear layer spectra ==
+audio_emb_extractor.input_projection.0                  (512, 512)   fro= 25.33 s1=  4.29 srank=  34.9 erank= 170.4 k90= 190/512 smin=0.002
+audio_emb_extractor.residual_blocks.0.linear1           (1024, 512)  fro= 29.65 s1=  5.41 srank=  30.1 erank= 206.0 k90= 267/512 smin=0.276
+audio_emb_extractor.residual_blocks.0.linear2           (512, 1024)  fro= 22.33 s1=  4.98 srank=  20.1 erank= 141.5 k90= 245/512 smin=0.193
+audio_emb_extractor.residual_blocks.1.linear1           (1024, 512)  fro= 24.98 s1=  5.15 srank=  23.6 erank= 191.5 k90= 275/512 smin=0.239
+audio_emb_extractor.residual_blocks.1.linear2           (512, 1024)  fro= 19.48 s1=  5.10 srank=  14.6 erank= 132.2 k90= 251/512 smin=0.173
+audio_emb_extractor.residual_blocks.2.linear1           (1024, 512)  fro= 21.13 s1=  5.25 srank=  16.2 erank= 202.6 k90= 286/512 smin=0.216
+audio_emb_extractor.residual_blocks.2.linear2           (512, 1024)  fro= 17.90 s1=  6.48 srank=   7.6 erank= 117.3 k90= 252/512 smin=0.162
+audio_emb_extractor.output_projection.0                 (256, 512)   fro= 14.02 s1=  3.68 srank=  14.5 erank=  77.2 k90= 121/256 smin=0.145
+audio_emb_extractor.output_projection.3                 (128, 256)   fro=  8.61 s1=  2.32 srank=  13.7 erank=  55.9 k90=  68/128 smin=0.168
+text_emb_extractor.input_projection.0                   (512, 512)   fro= 24.43 s1=  4.00 srank=  37.3 erank= 167.1 k90= 190/512 smin=0.001
+text_emb_extractor.residual_blocks.0.linear1            (1024, 512)  fro= 28.71 s1=  5.21 srank=  30.3 erank= 211.4 k90= 270/512 smin=0.270
+text_emb_extractor.residual_blocks.0.linear2            (512, 1024)  fro= 21.91 s1=  5.24 srank=  17.5 erank= 147.7 k90= 248/512 smin=0.194
+text_emb_extractor.residual_blocks.1.linear1            (1024, 512)  fro= 24.74 s1=  4.97 srank=  24.7 erank= 197.1 k90= 276/512 smin=0.243
+text_emb_extractor.residual_blocks.1.linear2            (512, 1024)  fro= 19.36 s1=  4.56 srank=  18.0 erank= 138.5 k90= 254/512 smin=0.174
+text_emb_extractor.residual_blocks.2.linear1            (1024, 512)  fro= 21.08 s1=  4.68 srank=  20.3 erank= 211.8 k90= 287/512 smin=0.216
+text_emb_extractor.residual_blocks.2.linear2            (512, 1024)  fro= 17.68 s1=  6.06 srank=   8.5 erank= 124.9 k90= 256/512 smin=0.161
+text_emb_extractor.output_projection.0                  (256, 512)   fro= 13.93 s1=  3.49 srank=  15.9 erank=  79.6 k90= 121/256 smin=0.101
+text_emb_extractor.output_projection.3                  (128, 256)   fro=  8.60 s1=  2.21 srank=  15.1 erank=  57.3 k90=  68/128 smin=0.168
+fusion.attention.0                                      (128, 256)   fro=  7.26 s1=  1.69 srank=  18.5 erank=  84.1 k90=  80/128 smin=0.169
+fusion.attention.2                                      (2, 128)     fro=  0.61 s1=  0.61 srank=   1.0 erank=   1.0 k90=   1/2 smin=0.052
+latent_projector.0                                      (256, 128)   fro= 11.95 s1=  2.85 srank=  17.6 erank=  64.0 k90=  72/128 smin=0.255
+latent_projector.3                                      (128, 256)   fro=  9.89 s1=  2.79 srank=  12.6 erank=  52.4 k90=  66/128 smin=0.191
+latent_projector.6                                      (64, 128)    fro=  6.28 s1=  1.77 srank=  12.6 erank=  34.8 k90=  35/64 smin=0.141
+residual_classifier.0.linear1                           (128, 64)    fro=  7.33 s1=  1.80 srank=  16.6 erank=  44.2 k90=  41/64 smin=0.277
+residual_classifier.0.linear2                           (64, 128)    fro=  5.69 s1=  1.62 srank=  12.3 erank=  39.1 k90=  38/64 smin=0.185
+residual_classifier.1.linear1                           (128, 64)    fro=  7.35 s1=  2.00 srank=  13.5 erank=  43.5 k90=  40/64 smin=0.244
+residual_classifier.1.linear2                           (64, 128)    fro=  5.88 s1=  1.68 srank=  12.2 erank=  39.6 k90=  38/64 smin=0.195
+class_predictor.0                                       (32, 64)     fro=  4.51 s1=  1.50 srank=   9.0 erank=  20.9 k90=  18/32 smin=0.176
+class_predictor.3                                       (23, 32)     fro=  4.21 s1=  1.73 srank=   5.9 erank=  12.9 k90=  11/23 smin=0.094
+
+train acc 0.9639138496648124
+train audio-only(w=1) acc 0.8610754528597917  text-only(w=0) acc 0.8312651547568107  disagree(a vs t) 0.2698616459848809  oracle 0.9703323349022964
+
+== BN: eval-mode train input stats vs running stats (ratio var_eval/running_var; mean shift in running-sd units) ==
+audio_emb_extractor.residual_blocks.0.norm1        var_ratio median=1.852 mean=1.851 | |mean shift| median=0.193 sd
+audio_emb_extractor.residual_blocks.0.norm2        var_ratio median=1.700 mean=1.701 | |mean shift| median=0.176 sd
+audio_emb_extractor.residual_blocks.1.norm1        var_ratio median=1.765 mean=1.766 | |mean shift| median=0.113 sd
+audio_emb_extractor.residual_blocks.1.norm2        var_ratio median=1.742 mean=1.744 | |mean shift| median=0.123 sd
+audio_emb_extractor.residual_blocks.2.norm1        var_ratio median=1.763 mean=1.767 | |mean shift| median=0.138 sd
+audio_emb_extractor.residual_blocks.2.norm2        var_ratio median=1.907 mean=1.911 | |mean shift| median=0.209 sd
+audio_emb_extractor.input_norm                     var_ratio median=1.471 mean=1.471 | |mean shift| median=0.081 sd
+audio_emb_extractor.output_norm                    var_ratio median=1.723 mean=1.725 | |mean shift| median=0.091 sd
+text_emb_extractor.residual_blocks.0.norm1         var_ratio median=1.918 mean=1.921 | |mean shift| median=0.242 sd
+text_emb_extractor.residual_blocks.0.norm2         var_ratio median=1.688 mean=1.682 | |mean shift| median=0.323 sd
+text_emb_extractor.residual_blocks.1.norm1         var_ratio median=1.727 mean=1.731 | |mean shift| median=0.118 sd
+text_emb_extractor.residual_blocks.1.norm2         var_ratio median=1.642 mean=1.648 | |mean shift| median=0.117 sd
+text_emb_extractor.residual_blocks.2.norm1         var_ratio median=1.663 mean=1.664 | |mean shift| median=0.118 sd
+text_emb_extractor.residual_blocks.2.norm2         var_ratio median=1.674 mean=1.684 | |mean shift| median=0.192 sd
+text_emb_extractor.input_norm                      var_ratio median=1.488 mean=1.492 | |mean shift| median=0.084 sd
+text_emb_extractor.output_norm                     var_ratio median=1.515 mean=1.517 | |mean shift| median=0.061 sd
+residual_classifier.0.norm1                        var_ratio median=1.646 mean=1.649 | |mean shift| median=0.102 sd
+residual_classifier.0.norm2                        var_ratio median=1.560 mean=1.561 | |mean shift| median=0.176 sd
+residual_classifier.1.norm1                        var_ratio median=1.617 mean=1.617 | |mean shift| median=0.091 sd
+residual_classifier.1.norm2                        var_ratio median=1.577 mean=1.583 | |mean shift| median=0.170 sd
+
+== LeakyReLU unit activity on TRAIN (fraction of samples with positive pre-activation) ==
+lp1   dim= 256 dead(<1% pos)=  0 always-on(>99%)=  0 median pos frac=0.42
+lp4   dim= 128 dead(<1% pos)=  5 always-on(>99%)=  0 median pos frac=0.44
+lp7   dim=  64 dead(<1% pos)=  3 always-on(>99%)=  0 median pos frac=0.47
+rc0   dim=  64 dead(<1% pos)=  0 always-on(>99%)=  0 median pos frac=0.60
+rc1   dim=  64 dead(<1% pos)=  0 always-on(>99%)=  0 median pos frac=0.64
+cp_h  dim=  32 dead(<1% pos)=  1 always-on(>99%)=  0 median pos frac=0.58
+cp_h (32-d bottleneck) per-unit pos frac: [0.45 0.41 0.68 0.41 0.54 0.77 0.45 0.55 0.56 0.79 0.6  0.44 0.31 0.66
+ 0.65 0.31 0.69 0.59 0.12 0.54 0.55 0.59 0.65 0.   0.66 0.66 0.49 0.53
+ 0.68 0.69 0.59 0.83]
+
+gate audio mean=0.5118 sd=0.0279 min=0.439 max=0.590
+||fa|| mean=14.23  ||ft|| mean=13.24  cos(fa,ft) mean=0.546 sd=0.169
+per-class cos(audio class-mean, text class-mean): [0.65 0.66 0.67 0.69 0.62 0.77 0.49 0.71 0.77 0.67 0.71 0.75 0.81 0.73
+ 0.8  0.7  0.67 0.77 0.71 0.75 0.71 0.73 0.76]
+agreement argmax(fused) vs argmax(avg of branch logits) on train: 0.979032948224219
+
+class  ntr  nval ntest  train_acc  final_bias  ||W_c||  log_prior
+m-sp    437  109  137   0.982     +0.133    0.84   -2.78
+m-si    461  116  144   0.928     +0.163    0.79   -2.72
+m-m     206   52   65   0.898     +0.119    0.93   -3.53
+is-p    388   97  121   0.972     +0.001    0.82   -2.89
+is-s    338   84  106   0.988     +0.086    0.94   -3.03
+is-w    362   91  113   0.997     +0.109    1.03   -2.96
+is-k    231   58   73   0.991     +0.118    1.11   -3.41
+is-e    190   48   59   0.911     -0.010    0.83   -3.61
+sp-s    516  129  161   0.998     -0.046    1.03   -2.61
+sp-c    114   28   35   0.886     -0.173    0.85   -4.12
+sp-p    233   58   73   0.944     -0.002    0.88   -3.40
+fx-o    774  194  243   0.987     +0.150    0.79   -2.20
+fx-v    129   32   40   0.899     +0.019    1.05   -4.00
+fx-m    179   45   55   0.994     -0.119    0.89   -3.67
+fx-h    624  156  195   0.986     -0.115    0.81   -2.42
+fx-a    106   26   34   0.830     +0.164    0.92   -4.19
+fx-n    418  104  130   0.998     +0.173    0.96   -2.82
+fx-ex   190   48   59   0.953     +0.129    0.68   -3.61
+fx-el   133   33   42   0.932     -0.139    0.85   -3.96
+ss-n    250   62   79   0.972     +0.039    0.78   -3.33
+ss-i    133   33   41   0.857     +0.162    0.75   -3.96
+ss-u    460  115  144   0.930     +0.041    0.69   -2.72
+ss-s    139   35   43   0.993     +0.172    0.81   -3.92
+corr(final bias, log prior) = 0.13212128500003903  corr(||W_c||, log prior) = -0.05804609611359027
+
+top train confusions (true->pred): [(('fx-a', 'ss-n'), 17), (('m-m', 'm-sp'), 17), (('m-si', 'ss-s'), 15), (('ss-u', 'ss-i'), 15), (('fx-v', 'ss-u'), 13), (('ss-i', 'ss-u'), 13), (('ss-u', 'sp-c'), 11), (('sp-p', 'sp-s'), 10), (('sp-c', 'ss-u'), 8), (('is-e', 'is-k'), 7), (('m-si', 'm-m'), 7), (('fx-el', 'fx-ex'), 7)]
+train logit margin median=5.44  10%=1.72; max logit median=11.04
+train softmax max-prob median 0.9938942
+train errors within same top-level group: 0.4624505928853755  n errors 253

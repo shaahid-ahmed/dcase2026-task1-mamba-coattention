@@ -1,0 +1,26 @@
+2026-12-09  align check + feature export  26141837
+# 2026-12-09 Step 4.1: baseline + c1a, folds 1-4, 3 seeds, head-lr 1e-4 (bstrep --fold patch)
+2026-12-09  lclap  26185125  head_lr=1e-4 seed=865021 fold=1
+2026-12-09  lclap  26185126  head_lr=1e-4 seed=865022 fold=1
+2026-12-09  lclap  26185127  head_lr=1e-4 seed=865023 fold=1
+2026-12-09  lclap_c1a  26185128  head_lr=1e-4 seed=865021 fold=1
+2026-12-09  lclap_c1a  26185129  head_lr=1e-4 seed=865022 fold=1
+2026-12-09  lclap_c1a  26185130  head_lr=1e-4 seed=865023 fold=1
+2026-12-09  lclap  26185131  head_lr=1e-4 seed=865021 fold=2
+2026-12-09  lclap  26185132  head_lr=1e-4 seed=865022 fold=2
+2026-12-09  lclap  26185133  head_lr=1e-4 seed=865023 fold=2
+2026-12-09  lclap_c1a  26185134  head_lr=1e-4 seed=865021 fold=2
+2026-12-09  lclap_c1a  26185135  head_lr=1e-4 seed=865022 fold=2
+2026-12-09  lclap_c1a  26185136  head_lr=1e-4 seed=865023 fold=2
+2026-12-09  lclap  26185137  head_lr=1e-4 seed=865021 fold=3
+2026-12-09  lclap  26185138  head_lr=1e-4 seed=865022 fold=3
+2026-12-09  lclap  26185139  head_lr=1e-4 seed=865023 fold=3
+2026-12-09  lclap_c1a  26185140  head_lr=1e-4 seed=865021 fold=3
+2026-12-09  lclap_c1a  26185141  head_lr=1e-4 seed=865022 fold=3
+2026-12-09  lclap_c1a  26185142  head_lr=1e-4 seed=865023 fold=3
+2026-12-09  lclap  26185143  head_lr=1e-4 seed=865021 fold=4
+2026-12-09  lclap  26185144  head_lr=1e-4 seed=865022 fold=4
+2026-12-09  lclap  26185145  head_lr=1e-4 seed=865023 fold=4
+2026-12-09  lclap_c1a  26185146  head_lr=1e-4 seed=865021 fold=4
+2026-12-09  lclap_c1a  26185147  head_lr=1e-4 seed=865022 fold=4
+2026-12-09  lclap_c1a  26185148  head_lr=1e-4 seed=865023 fold=4

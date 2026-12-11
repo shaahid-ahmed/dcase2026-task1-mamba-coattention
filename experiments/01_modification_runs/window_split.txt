@@ -1,0 +1,107 @@
+
+test clips 2192; by window count: {1: 1305, 2: 299, 3: 588}
+
+check: recomputed overall hF vs the training log
+  s1_lclap_c1a_nollm_hlr1e-4_865021         80.31  log  80.25
+  s1_lclap_c1b_nollm_865021                 77.49  log  77.45
+  s1_lclap_c1b_nollm_hlr1e-4_865021         79.65  log  79.65
+  s1_lclap_c1c_nollm_865021                 78.29  log  78.32
+  s1_lclap_c1c_nollm_hlr1e-4_865021         78.65  log  78.66
+  s1_lclap_c2_nollm_865021                  64.46  log  61.66
+  s1_lclap_c2_nollm_hlr1e-4_865021          78.46  log  78.46
+  s1_lclap_m1_nollm_865021                  78.42  log  78.35
+  s1_lclap_m1_nollm_hlr1e-4_865021          78.44  log  78.44
+  s1_lclap_m2_nollm_865021                  78.30  log  78.31
+  s1_lclap_m2_nollm_hlr1e-4_865021          79.81  log  79.81
+  s1_lclap_nollm_865021                     78.05  log  78.07
+  s1_lclap_nollm_hlr1e-4_865021             79.84  log  79.77
+
+hF by group (single n=1305, multi n=887)
+  s1_lclap_c1a_nollm_hlr1e-4_865021        single  81.91   multi  75.61
+  s1_lclap_c1b_nollm_865021                single  74.01   multi  72.62
+  s1_lclap_c1b_nollm_hlr1e-4_865021        single  81.19   multi  73.85
+  s1_lclap_c1c_nollm_865021                single  75.93   multi  73.18
+  s1_lclap_c1c_nollm_hlr1e-4_865021        single  73.53   multi  74.35
+  s1_lclap_c2_nollm_865021                 single  60.42   multi  57.03
+  s1_lclap_c2_nollm_hlr1e-4_865021         single  80.27   multi  74.19
+  s1_lclap_m1_nollm_865021                 single  77.20   multi  73.56
+  s1_lclap_m1_nollm_hlr1e-4_865021         single  73.40   multi  73.40
+  s1_lclap_m2_nollm_865021                 single  75.17   multi  73.11
+  s1_lclap_m2_nollm_hlr1e-4_865021         single  80.00   multi  76.49
+  s1_lclap_nollm_865021                    single  73.41   multi  74.19
+  s1_lclap_nollm_hlr1e-4_865021            single  79.87   multi  73.77
+
+paired differences, 95% bootstrap interval over clips (stratified by class)
+  lclap_m1_nollm minus lclap_nollm
+      single         +3.80  [ -2.20,  +7.67]
+      multi          -0.63  [ -3.45,  +1.57]
+      multi-single   -4.43  [ -9.24,  +2.11]
+  lclap_m1_nollm minus lclap_c1b_nollm
+      single         +3.19  [ -2.57,  +9.65]
+      multi          +0.94  [ -1.31,  +3.22]
+      multi-single   -2.25  [ -8.99,  +4.07]
+  lclap_m1_nollm minus lclap_c1c_nollm
+      single         +1.28  [ +0.07,  +3.07]
+      multi          +0.38  [ -0.68,  +2.37]
+      multi-single   -0.90  [ -3.03,  +1.54]
+  lclap_m1_nollm_hlr1e-4 minus lclap_nollm_hlr1e-4
+      single         -6.47  [ -9.93,  +1.68]
+      multi          -0.37  [ -3.00,  +2.65]
+      multi-single   +6.10  [ -2.47, +10.45]
+  lclap_m1_nollm_hlr1e-4 minus lclap_c1a_nollm_hlr1e-4
+      single         -8.51  [-11.56,  -0.98]
+      multi          -2.21  [ -4.96,  -0.01]
+      multi-single   +6.30  [ -1.88,  +9.77]
+  lclap_m1_nollm_hlr1e-4 minus lclap_c1b_nollm_hlr1e-4
+      single         -7.79  [-10.93,  -1.03]
+      multi          -0.45  [ -2.80,  +1.74]
+      multi-single   +7.34  [ +0.12, +11.02]
+  lclap_m1_nollm_hlr1e-4 minus lclap_c1c_nollm_hlr1e-4
+      single         -0.13  [ -4.41,  +6.67]
+      multi          -0.95  [ -2.59,  +0.77]
+      multi-single   -0.82  [ -7.61,  +3.94]
+
+classes with fewer than 10 test clips in a group (single, multi):
+   {'is-p': (117, 4), 'is-s': (102, 4), 'is-w': (110, 3), 'is-e': (51, 8), 'fx-v': (4, 36), 'fx-a': (8, 26), 'fx-el': (38, 4), 'ss-n': (3, 76), 'ss-i': (3, 38), 'ss-u': (9, 135), 'ss-s': (0, 43)}
+
+macro hF over the 12 classes with >=10 clips in both groups
+  s1_lclap_c1a_nollm_hlr1e-4_865021        single  84.59   multi  79.13
+  s1_lclap_c1b_nollm_865021                single  83.04   multi  76.55
+  s1_lclap_c1b_nollm_hlr1e-4_865021        single  83.82   multi  77.78
+  s1_lclap_c1c_nollm_865021                single  84.12   multi  78.32
+  s1_lclap_c1c_nollm_hlr1e-4_865021        single  82.52   multi  78.16
+  s1_lclap_c2_nollm_865021                 single  66.08   multi  61.39
+  s1_lclap_c2_nollm_hlr1e-4_865021         single  83.30   multi  78.10
+  s1_lclap_m1_nollm_865021                 single  84.31   multi  78.08
+  s1_lclap_m1_nollm_hlr1e-4_865021         single  81.70   multi  76.19
+  s1_lclap_m2_nollm_865021                 single  81.73   multi  75.59
+  s1_lclap_m2_nollm_hlr1e-4_865021         single  84.04   multi  78.68
+  s1_lclap_nollm_865021                    single  83.36   multi  77.36
+  s1_lclap_nollm_hlr1e-4_865021            single  85.46   multi  79.49
+  paired differences with 95% interval
+    m1 - lclap      4e-6  single +0.96 [-1.31,+3.06]  multi +0.72 [-2.03,+3.31]  diff -0.24 [-3.71,+3.16]
+    m1 - lclap_c1c  4e-6  single +0.19 [+0.03,+0.42]  multi -0.24 [-1.15,+0.51]  diff -0.44 [-1.39,+0.33]
+    m1 - lclap      1e-4  single -3.76 [-6.78,-1.08]  multi -3.30 [-6.51,-0.22]  diff +0.47 [-3.83,+4.74]
+    m1 - lclap_c1a  1e-4  single -2.90 [-5.65,-0.36]  multi -2.94 [-5.80,-0.37]  diff -0.04 [-3.89,+3.57]
+    m1 - lclap_c1c  1e-4  single -0.83 [-2.31,+0.53]  multi -1.97 [-4.11,+0.10]  diff -1.15 [-3.80,+1.28]
+
+mean hierarchical credit per clip
+  s1_lclap_c1a_nollm_hlr1e-4_865021        single  89.29   multi  77.87
+  s1_lclap_c1b_nollm_865021                single  88.03   multi  74.79
+  s1_lclap_c1b_nollm_hlr1e-4_865021        single  89.73   multi  76.48
+  s1_lclap_c1c_nollm_865021                single  88.80   multi  76.11
+  s1_lclap_c1c_nollm_hlr1e-4_865021        single  87.96   multi  76.97
+  s1_lclap_c2_nollm_865021                 single  80.71   multi  63.85
+  s1_lclap_c2_nollm_hlr1e-4_865021         single  89.35   multi  75.55
+  s1_lclap_m1_nollm_865021                 single  89.08   multi  75.75
+  s1_lclap_m1_nollm_hlr1e-4_865021         single  87.97   multi  76.38
+  s1_lclap_m2_nollm_865021                 single  88.77   multi  74.61
+  s1_lclap_m2_nollm_hlr1e-4_865021         single  89.37   multi  77.24
+  s1_lclap_nollm_865021                    single  88.94   multi  75.21
+  s1_lclap_nollm_hlr1e-4_865021            single  89.79   multi  76.73
+  paired differences with 95% interval
+    m1 - lclap      4e-6  single +0.14 [-1.06,+1.27]  multi +0.54 [-1.71,+2.69]  diff +0.39 [-2.13,+2.78]
+    m1 - lclap_c1c  4e-6  single +0.28 [+0.05,+0.58]  multi -0.37 [-0.94,+0.18]  diff -0.64 [-1.29,-0.05]
+    m1 - lclap      1e-4  single -1.82 [-3.08,-0.56]  multi -0.35 [-2.45,+1.56]  diff +1.47 [-1.08,+3.79]
+    m1 - lclap_c1a  1e-4  single -1.32 [-2.55,-0.04]  multi -1.49 [-3.55,+0.37]  diff -0.17 [-2.64,+2.03]
+    m1 - lclap_c1c  1e-4  single +0.01 [-0.86,+0.86]  multi -0.59 [-1.94,+0.70]  diff -0.60 [-2.25,+0.96]

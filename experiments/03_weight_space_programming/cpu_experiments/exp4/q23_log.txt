@@ -1,0 +1,261 @@
+  f0 both  single:base                                val=80.60 test=79.52
+  f0 both  single:base+BNreset                        val=80.95 test=79.56
+  f0 both  single:mix03                               val=80.72 test=80.43
+  f0 both  single:mix03+BNreset                       val=80.55 test=80.34
+  f0 both  single:xswap                               val=80.66 test=79.93
+  f0 both  single:xswap+BNreset                       val=80.43 test=79.70
+  f0 both  single:mix02h07                            val=80.55 test=79.38
+  f0 both  single:mix02h07+BNreset                    val=80.55 test=79.84
+  f0 both  best_single(val-selected)                  val=80.72 test=80.43
+  f0 both  logit_ensemble(all members)                val=81.23 test=80.93
+  f0 both  avg[none]+BNavg                            val=19.91 test=20.03
+  f0 both  noise_ctrl(norm of avg[none]+BNavg)        val=76.52 test=75.05
+  f0 both  avg[none]+BNreset                          val=67.14 test=66.83
+  f0 both  noise_ctrl(norm of avg[none]+BNreset)      val=77.09 test=75.33
+  f0 both  avg[WM]+BNavg                              val=19.91 test=20.03
+  f0 both  noise_ctrl(norm of avg[WM]+BNavg)          val=76.52 test=75.05
+  f0 both  avg[WM]+BNreset                            val=67.14 test=66.83
+  f0 both  noise_ctrl(norm of avg[WM]+BNreset)        val=77.09 test=75.33
+  f0 both  avg[AM]+BNavg                              val=55.45 test=54.33
+  f0 both  noise_ctrl(norm of avg[AM]+BNavg)          val=71.34 test=70.45
+  f0 both  avg[AM]+BNreset                            val=73.19 test=73.49
+  f0 both  noise_ctrl(norm of avg[AM]+BNreset)        val=73.21 test=72.37
+  f0 both  best_weight_merge(val-selected)            val=73.19 test=73.49
+  f0 both  single:balmed                              val=79.75 test=78.70
+  f0 both  ext5:logit_ensemble                        val=81.46 test=80.79
+  f0 both  ext5:avg[none]+BNavg                       val=11.07 test=11.13
+  f0 both  ext5:avg[none]+BNreset                     val=63.83 test=62.27
+  f0 both  ext5:avg[WM]+BNavg                         val=11.07 test=11.13
+  f0 both  ext5:avg[WM]+BNreset                       val=63.83 test=62.27
+fold 0 both done in 38s
+  f1 both  single:base                                val=79.52 test=80.19
+  f1 both  single:base+BNreset                        val=79.24 test=79.60
+  f1 both  single:mix03                               val=80.15 test=80.65
+  f1 both  single:mix03+BNreset                       val=80.03 test=81.52
+  f1 both  single:xswap                               val=79.92 test=81.15
+  f1 both  single:xswap+BNreset                       val=79.98 test=81.10
+  f1 both  single:mix02h07                            val=80.26 test=81.10
+  f1 both  single:mix02h07+BNreset                    val=79.52 test=81.38
+  f1 both  best_single(val-selected)                  val=80.26 test=81.10
+  f1 both  logit_ensemble(all members)                val=80.66 test=81.56
+  f1 both  avg[none]+BNavg                            val=6.56 test=6.57
+  f1 both  noise_ctrl(norm of avg[none]+BNavg)        val=54.17 test=53.48
+  f1 both  avg[none]+BNreset                          val=8.27 test=8.17
+  f1 both  noise_ctrl(norm of avg[none]+BNreset)      val=53.70 test=53.46
+  f1 both  avg[WM]+BNavg                              val=19.51 test=19.31
+  f1 both  noise_ctrl(norm of avg[WM]+BNavg)          val=65.62 test=65.71
+  f1 both  avg[WM]+BNreset                            val=28.24 test=28.12
+  f1 both  noise_ctrl(norm of avg[WM]+BNreset)        val=64.38 test=64.90
+  f1 both  avg[AM]+BNavg                              val=53.11 test=52.40
+  f1 both  noise_ctrl(norm of avg[AM]+BNavg)          val=64.29 test=64.34
+  f1 both  avg[AM]+BNreset                            val=66.51 test=67.59
+  f1 both  noise_ctrl(norm of avg[AM]+BNreset)        val=62.94 test=63.18
+  f1 both  best_weight_merge(val-selected)            val=66.51 test=67.59
+  f1 both  single:balmed                              val=79.24 test=80.01
+  f1 both  ext5:logit_ensemble                        val=80.43 test=82.25
+  f1 both  ext5:avg[none]+BNavg                       val=6.56 test=6.57
+  f1 both  ext5:avg[none]+BNreset                     val=7.13 test=5.84
+  f1 both  ext5:avg[WM]+BNavg                         val=6.56 test=6.57
+  f1 both  ext5:avg[WM]+BNreset                       val=30.18 test=29.71
+fold 1 both done in 78s
+  f2 both  single:base                                val=81.06 test=78.32
+  f2 both  single:base+BNreset                        val=80.78 test=78.69
+  f2 both  single:mix03                               val=81.80 test=79.60
+  f2 both  single:mix03+BNreset                       val=81.35 test=79.60
+  f2 both  single:xswap                               val=81.63 test=79.05
+  f2 both  single:xswap+BNreset                       val=81.57 test=79.51
+  f2 both  single:mix02h07                            val=81.69 test=80.01
+  f2 both  single:mix02h07+BNreset                    val=81.35 test=80.51
+  f2 both  best_single(val-selected)                  val=81.80 test=79.60
+  f2 both  logit_ensemble(all members)                val=82.37 test=80.24
+  f2 both  avg[none]+BNavg                            val=11.07 test=11.05
+  f2 both  noise_ctrl(norm of avg[none]+BNavg)        val=58.85 test=56.67
+  f2 both  avg[none]+BNreset                          val=11.01 test=12.09
+  f2 both  noise_ctrl(norm of avg[none]+BNreset)      val=61.76 test=59.26
+  f2 both  avg[WM]+BNavg                              val=11.07 test=11.05
+  f2 both  noise_ctrl(norm of avg[WM]+BNavg)          val=68.26 test=65.74
+  f2 both  avg[WM]+BNreset                            val=25.27 test=26.06
+  f2 both  noise_ctrl(norm of avg[WM]+BNreset)        val=68.87 test=66.54
+  f2 both  avg[AM]+BNavg                              val=44.84 test=46.46
+  f2 both  noise_ctrl(norm of avg[AM]+BNavg)          val=66.48 test=64.37
+  f2 both  avg[AM]+BNreset                            val=69.59 test=68.96
+  f2 both  noise_ctrl(norm of avg[AM]+BNreset)        val=67.71 test=65.25
+  f2 both  best_weight_merge(val-selected)            val=69.59 test=68.96
+  f2 both  single:balmed                              val=80.72 test=79.69
+  f2 both  ext5:logit_ensemble                        val=82.43 test=80.37
+  f2 both  ext5:avg[none]+BNavg                       val=11.07 test=11.05
+  f2 both  ext5:avg[none]+BNreset                     val=10.61 test=11.68
+  f2 both  ext5:avg[WM]+BNavg                         val=11.07 test=11.05
+  f2 both  ext5:avg[WM]+BNreset                       val=22.08 test=23.82
+fold 2 both done in 98s
+  f3 both  single:base                                val=80.43 test=80.33
+  f3 both  single:base+BNreset                        val=80.49 test=80.15
+  f3 both  single:mix03                               val=81.75 test=81.29
+  f3 both  single:mix03+BNreset                       val=81.57 test=80.79
+  f3 both  single:xswap                               val=81.40 test=79.69
+  f3 both  single:xswap+BNreset                       val=81.69 test=80.47
+  f3 both  single:mix02h07                            val=81.40 test=80.15
+  f3 both  single:mix02h07+BNreset                    val=81.63 test=80.24
+  f3 both  best_single(val-selected)                  val=81.75 test=81.29
+  f3 both  logit_ensemble(all members)                val=82.03 test=81.29
+  f3 both  avg[none]+BNavg                            val=11.07 test=11.05
+  f3 both  noise_ctrl(norm of avg[none]+BNavg)        val=54.90 test=55.50
+  f3 both  avg[none]+BNreset                          val=9.58 test=9.13
+  f3 both  noise_ctrl(norm of avg[none]+BNreset)      val=56.97 test=57.86
+  f3 both  avg[WM]+BNavg                              val=11.07 test=11.05
+  f3 both  noise_ctrl(norm of avg[WM]+BNavg)          val=66.17 test=67.41
+  f3 both  avg[WM]+BNreset                            val=28.75 test=29.80
+  f3 both  noise_ctrl(norm of avg[WM]+BNreset)        val=68.76 test=69.37
+  f3 both  avg[AM]+BNavg                              val=43.47 test=43.77
+  f3 both  noise_ctrl(norm of avg[AM]+BNavg)          val=64.54 test=65.78
+  f3 both  avg[AM]+BNreset                            val=65.15 test=66.13
+  f3 both  noise_ctrl(norm of avg[AM]+BNreset)        val=67.81 test=68.13
+  f3 both  best_weight_merge(val-selected)            val=65.15 test=66.13
+  f3 both  single:balmed                              val=81.29 test=80.05
+  f3 both  ext5:logit_ensemble                        val=82.37 test=81.52
+  f3 both  ext5:avg[none]+BNavg                       val=6.56 test=6.57
+  f3 both  ext5:avg[none]+BNreset                     val=9.18 test=8.81
+  f3 both  ext5:avg[WM]+BNavg                         val=11.47 test=11.23
+  f3 both  ext5:avg[WM]+BNreset                       val=26.58 test=24.92
+fold 3 both done in 102s
+  f4 both  single:base                                val=80.38 test=79.87
+  f4 both  single:base+BNreset                        val=80.95 test=81.10
+  f4 both  single:mix03                               val=80.55 test=81.06
+  f4 both  single:mix03+BNreset                       val=80.49 test=81.10
+  f4 both  single:xswap                               val=81.00 test=80.69
+  f4 both  single:xswap+BNreset                       val=81.12 test=80.97
+  f4 both  single:mix02h07                            val=80.83 test=80.79
+  f4 both  single:mix02h07+BNreset                    val=80.55 test=81.01
+  f4 both  best_single(val-selected)                  val=81.00 test=80.69
+  f4 both  logit_ensemble(all members)                val=81.69 test=82.02
+  f4 both  avg[none]+BNavg                            val=8.90 test=8.90
+  f4 both  noise_ctrl(norm of avg[none]+BNavg)        val=53.95 test=54.75
+  f4 both  avg[none]+BNreset                          val=9.41 test=10.31
+  f4 both  noise_ctrl(norm of avg[none]+BNreset)      val=56.74 test=56.90
+  f4 both  avg[WM]+BNavg                              val=15.40 test=15.52
+  f4 both  noise_ctrl(norm of avg[WM]+BNavg)          val=66.48 test=66.65
+  f4 both  avg[WM]+BNreset                            val=35.14 test=34.92
+  f4 both  noise_ctrl(norm of avg[WM]+BNreset)        val=69.92 test=69.98
+  f4 both  avg[AM]+BNavg                              val=50.54 test=50.80
+  f4 both  noise_ctrl(norm of avg[AM]+BNavg)          val=63.38 test=63.88
+  f4 both  avg[AM]+BNreset                            val=60.52 test=59.79
+  f4 both  noise_ctrl(norm of avg[AM]+BNreset)        val=66.34 test=66.68
+  f4 both  best_weight_merge(val-selected)            val=60.52 test=59.79
+  f4 both  single:balmed                              val=79.81 test=78.73
+  f4 both  ext5:logit_ensemble                        val=81.80 test=81.93
+  f4 both  ext5:avg[none]+BNavg                       val=8.90 test=8.90
+  f4 both  ext5:avg[none]+BNreset                     val=8.78 test=8.90
+  f4 both  ext5:avg[WM]+BNavg                         val=11.18 test=11.05
+  f4 both  ext5:avg[WM]+BNreset                       val=27.27 test=25.70
+fold 4 both done in 89s
+  f0 audio single:base                                val=77.64 test=77.55
+  f0 audio single:base+BNreset                        val=77.47 test=77.74
+  f0 audio single:mix03                               val=78.38 test=76.96
+  f0 audio single:mix03+BNreset                       val=78.44 test=77.69
+  f0 audio single:mix02h07                            val=77.98 test=77.51
+  f0 audio single:mix02h07+BNreset                    val=77.64 test=78.01
+  f0 audio best_single(val-selected)                  val=78.38 test=76.96
+  f0 audio logit_ensemble(all members)                val=78.61 test=78.06
+  f0 audio avg[none]+BNavg                            val=11.07 test=11.09
+  f0 audio noise_ctrl(norm of avg[none]+BNavg)        val=49.44 test=48.87
+  f0 audio avg[none]+BNreset                          val=13.01 test=12.50
+  f0 audio noise_ctrl(norm of avg[none]+BNreset)      val=50.26 test=49.85
+  f0 audio avg[WM]+BNavg                              val=11.07 test=11.09
+  f0 audio noise_ctrl(norm of avg[WM]+BNavg)          val=61.10 test=60.14
+  f0 audio avg[WM]+BNreset                            val=41.64 test=40.01
+  f0 audio noise_ctrl(norm of avg[WM]+BNreset)        val=61.63 test=60.93
+  f0 audio avg[AM]+BNavg                              val=51.17 test=50.36
+  f0 audio noise_ctrl(norm of avg[AM]+BNavg)          val=60.07 test=58.82
+  f0 audio avg[AM]+BNreset                            val=68.68 test=66.42
+  f0 audio noise_ctrl(norm of avg[AM]+BNreset)        val=60.56 test=59.72
+  f0 audio best_weight_merge(val-selected)            val=68.68 test=66.42
+fold 0 audio done in 17s
+  f1 audio single:base                                val=77.07 test=77.64
+  f1 audio single:base+BNreset                        val=77.81 test=77.91
+  f1 audio single:mix03                               val=78.15 test=77.36
+  f1 audio single:mix03+BNreset                       val=78.04 test=77.82
+  f1 audio single:mix02h07                            val=77.58 test=77.73
+  f1 audio single:mix02h07+BNreset                    val=77.30 test=77.64
+  f1 audio best_single(val-selected)                  val=78.15 test=77.36
+  f1 audio logit_ensemble(all members)                val=78.09 test=78.64
+  f1 audio avg[none]+BNavg                            val=11.07 test=11.05
+  f1 audio noise_ctrl(norm of avg[none]+BNavg)        val=47.69 test=48.03
+  f1 audio avg[none]+BNreset                          val=17.23 test=17.02
+  f1 audio noise_ctrl(norm of avg[none]+BNreset)      val=48.66 test=49.41
+  f1 audio avg[WM]+BNavg                              val=11.07 test=11.05
+  f1 audio noise_ctrl(norm of avg[WM]+BNavg)          val=59.71 test=60.81
+  f1 audio avg[WM]+BNreset                            val=40.27 test=40.85
+  f1 audio noise_ctrl(norm of avg[WM]+BNreset)        val=61.17 test=61.60
+  f1 audio avg[AM]+BNavg                              val=60.92 test=60.79
+  f1 audio noise_ctrl(norm of avg[AM]+BNavg)          val=58.57 test=59.58
+  f1 audio avg[AM]+BNreset                            val=67.77 test=68.28
+  f1 audio noise_ctrl(norm of avg[AM]+BNreset)        val=60.30 test=60.55
+  f1 audio best_weight_merge(val-selected)            val=67.77 test=68.28
+fold 1 audio done in 17s
+  f2 audio single:base                                val=79.01 test=75.86
+  f2 audio single:base+BNreset                        val=79.18 test=76.40
+  f2 audio single:mix03                               val=79.63 test=77.13
+  f2 audio single:mix03+BNreset                       val=79.35 test=77.41
+  f2 audio single:mix02h07                            val=78.44 test=77.36
+  f2 audio single:mix02h07+BNreset                    val=78.21 test=76.72
+  f2 audio best_single(val-selected)                  val=79.63 test=77.13
+  f2 audio logit_ensemble(all members)                val=79.75 test=77.50
+  f2 audio avg[none]+BNavg                            val=11.07 test=11.05
+  f2 audio noise_ctrl(norm of avg[none]+BNavg)        val=54.12 test=52.53
+  f2 audio avg[none]+BNreset                          val=9.18 test=10.36
+  f2 audio noise_ctrl(norm of avg[none]+BNreset)      val=55.37 test=53.87
+  f2 audio avg[WM]+BNavg                              val=10.27 test=10.50
+  f2 audio noise_ctrl(norm of avg[WM]+BNavg)          val=63.28 test=61.87
+  f2 audio avg[WM]+BNreset                            val=32.46 test=31.45
+  f2 audio noise_ctrl(norm of avg[WM]+BNreset)        val=64.38 test=62.80
+  f2 audio avg[AM]+BNavg                              val=52.48 test=51.99
+  f2 audio noise_ctrl(norm of avg[AM]+BNavg)          val=61.27 test=59.58
+  f2 audio avg[AM]+BNreset                            val=67.03 test=66.54
+  f2 audio noise_ctrl(norm of avg[AM]+BNreset)        val=61.82 test=59.96
+  f2 audio best_weight_merge(val-selected)            val=67.03 test=66.54
+fold 2 audio done in 14s
+  f3 audio single:base                                val=78.15 test=79.10
+  f3 audio single:base+BNreset                        val=77.87 test=79.10
+  f3 audio single:mix03                               val=78.09 test=78.87
+  f3 audio single:mix03+BNreset                       val=78.49 test=79.01
+  f3 audio single:mix02h07                            val=78.61 test=78.00
+  f3 audio single:mix02h07+BNreset                    val=78.49 test=78.46
+  f3 audio best_single(val-selected)                  val=78.61 test=78.00
+  f3 audio logit_ensemble(all members)                val=78.78 test=79.14
+  f3 audio avg[none]+BNavg                            val=11.07 test=11.05
+  f3 audio noise_ctrl(norm of avg[none]+BNavg)        val=46.66 test=48.50
+  f3 audio avg[none]+BNreset                          val=17.17 test=17.48
+  f3 audio noise_ctrl(norm of avg[none]+BNreset)      val=46.62 test=47.35
+  f3 audio avg[WM]+BNavg                              val=29.15 test=29.44
+  f3 audio noise_ctrl(norm of avg[WM]+BNavg)          val=59.88 test=60.66
+  f3 audio avg[WM]+BNreset                            val=36.97 test=38.20
+  f3 audio noise_ctrl(norm of avg[WM]+BNreset)        val=60.18 test=60.90
+  f3 audio avg[AM]+BNavg                              val=51.00 test=52.49
+  f3 audio noise_ctrl(norm of avg[AM]+BNavg)          val=58.49 test=59.36
+  f3 audio avg[AM]+BNreset                            val=65.03 test=65.13
+  f3 audio noise_ctrl(norm of avg[AM]+BNreset)        val=59.04 test=59.55
+  f3 audio best_weight_merge(val-selected)            val=65.03 test=65.13
+fold 3 audio done in 15s
+  f4 audio single:base                                val=78.09 test=76.40
+  f4 audio single:base+BNreset                        val=78.09 test=77.27
+  f4 audio single:mix03                               val=78.67 test=76.81
+  f4 audio single:mix03+BNreset                       val=78.61 test=77.45
+  f4 audio single:mix02h07                            val=78.15 test=76.40
+  f4 audio single:mix02h07+BNreset                    val=78.21 test=76.91
+  f4 audio best_single(val-selected)                  val=78.67 test=76.81
+  f4 audio logit_ensemble(all members)                val=79.29 test=77.27
+  f4 audio avg[none]+BNavg                            val=11.07 test=11.05
+  f4 audio noise_ctrl(norm of avg[none]+BNavg)        val=57.75 test=57.14
+  f4 audio avg[none]+BNreset                          val=14.66 test=13.42
+  f4 audio noise_ctrl(norm of avg[none]+BNreset)      val=57.03 test=56.85
+  f4 audio avg[WM]+BNavg                              val=20.48 test=21.54
+  f4 audio noise_ctrl(norm of avg[WM]+BNavg)          val=65.94 test=65.04
+  f4 audio avg[WM]+BNreset                            val=44.15 test=43.36
+  f4 audio noise_ctrl(norm of avg[WM]+BNreset)        val=66.50 test=66.26
+  f4 audio avg[AM]+BNavg                              val=56.87 test=56.05
+  f4 audio noise_ctrl(norm of avg[AM]+BNavg)          val=64.96 test=64.19
+  f4 audio avg[AM]+BNreset                            val=69.37 test=69.01
+  f4 audio noise_ctrl(norm of avg[AM]+BNreset)        val=65.11 test=64.99
+  f4 audio best_weight_merge(val-selected)            val=69.37 test=69.01
+fold 4 audio done in 17s
+done

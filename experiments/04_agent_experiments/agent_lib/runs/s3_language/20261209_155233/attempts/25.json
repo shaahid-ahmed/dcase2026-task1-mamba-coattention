@@ -1,0 +1,97 @@
+{
+  "class_texts": [
+    [
+      "Music. A drum performance with percussion alone playing a beat or rhythmic loop.",
+      "drum loop, solo drums, percussion groove, hand drumming, rhythmic pattern"
+    ],
+    [
+      "Music. A solo musician plays or sings a passage on a single melodic instrument or voice.",
+      "solo melody, instrumental phrase, solo guitar riff, piano piece, unaccompanied performance"
+    ],
+    [
+      "Music. A band, duo, orchestra or other group plays several instrumental parts together.",
+      "band recording, full arrangement, song excerpt, ensemble, instrumental backing track"
+    ],
+    [
+      "Instrument sample. An isolated strike from a drum, bell or other percussion instrument.",
+      "one shot, drum sample, snare hit, cymbal crash, bell strike, percussion sample pack"
+    ],
+    [
+      "Instrument sample. A note from a stringed instrument such as guitar, harp or violin.",
+      "single note, bowed violin sample, plucked guitar string, string instrument multisample"
+    ],
+    [
+      "Instrument sample. A note from a wind instrument, woodwind or brass.",
+      "single note, brass, flute, saxophone, woodwind instrument sample"
+    ],
+    [
+      "Instrument sample. A note played on a piano, harpsichord, organ or other keyboard.",
+      "piano key, isolated piano note, harpsichord, sampled keyboard, note velocity"
+    ],
+    [
+      "Instrument sample. An isolated electronically generated note from a synthesizer.",
+      "synth note, analog synthesizer patch, electronic bass tone, oscillator, multisample"
+    ],
+    [
+      "Speech. A single person speaking or reading in their natural voice.",
+      "monologue, spoken sentence, narrator, one speaker, voice recording"
+    ],
+    [
+      "Speech. Several people talking in a conversation or in a crowd.",
+      "conversation, crowd chatter, people talking, dialogue, speech babble"
+    ],
+    [
+      "Speech. Audible words relayed by radio or telephone, electronically altered or synthesized.",
+      "radio voice, telephone speech, vocoder, robot voice, text to speech"
+    ],
+    [
+      "Sound effect. An individual household object, small tool or domestic appliance making a sound.",
+      "foley, household object, cupboard door, keys jangling, appliance, cutlery"
+    ],
+    [
+      "Sound effect. An individual vehicle making a sound as it moves or is operated.",
+      "vehicle pass-by, car engine rev, airplane flyover, train passing, motorcycle start"
+    ],
+    [
+      "Sound effect. A powered machine, mechanical engine or motorized tool in operation.",
+      "machinery, industrial motor, drill, gears turning, chainsaw, machine running"
+    ],
+    [
+      "Sound effect. A distinct bodily action, such as a person's breath, footfall, sneeze or clap.",
+      "body foley, footsteps, cough, breath, hands clapping, person walking"
+    ],
+    [
+      "Sound effect. A particular animal making a call, moving, growling or buzzing.",
+      "animal call, barking dog, meow, purr, insect buzz, individual bird call"
+    ],
+    [
+      "Sound effect. A distinct splash, gust, crack, explosion or other single event in nature.",
+      "water splash, thunder crack, fire crackling, explosion, single wind gust"
+    ],
+    [
+      "Sound effect. An experimental, reversed or heavily manipulated recording.",
+      "sound experiment, reversed recording, time stretched, granular processing, strange texture"
+    ],
+    [
+      "Sound effect. A designed electronic cue for a game, cartoon, notification or user interface.",
+      "game sound effect, interface beep, sci-fi laser, cartoon boing, notification"
+    ],
+    [
+      "Soundscape. Ambient field recording in a forest, on a beach or in another natural habitat.",
+      "field recording, nature ambience, forest atmosphere, woodland birds, countryside background"
+    ],
+    [
+      "Soundscape. The ongoing background in an enclosed room or building.",
+      "interior ambience, room tone, office background, inside a hall, reverberant room"
+    ],
+    [
+      "Soundscape. The outdoor atmosphere in a town, on a city street or near traffic.",
+      "city ambience, street atmosphere, busy road background, outdoor traffic bed"
+    ],
+    [
+      "Soundscape. A layered, artificially produced ambience of a fictional environment.",
+      "artificial ambience, fantasy atmosphere, space drone, imaginary landscape, synthetic environment"
+    ]
+  ],
+  "use_meta": true
+}

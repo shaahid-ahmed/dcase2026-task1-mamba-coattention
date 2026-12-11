@@ -1,0 +1,270 @@
+{
+ "task": "s5_bias",
+ "status": "done",
+ "budget": 40,
+ "scoring_calls_used": 7,
+ "final_program": "FINAL_program.py (= my_programs/p06_em_plugin.py)",
+ "final_sha256": "be2d71b126503e7dd7d47bb1fad3535d9a5b9d593e99f792b84183c1afd114eb",
+ "final": {
+  "theta": [
+   2.0,
+   1.0
+  ],
+  "lofo_mean_change": 0.3068716614358721,
+  "lofo_per_fold": {
+   "0": 0.04328550555061857,
+   "1": 0.3873855741425511,
+   "2": 0.17840019996603473,
+   "3": 0.3739295379449459,
+   "4": 0.55135748957521
+  },
+  "lofo_per_fold_theta": {
+   "0": [
+    2.0,
+    1.0
+   ],
+   "1": [
+    3.0,
+    1.0
+   ],
+   "2": [
+    3.0,
+    0.5
+   ],
+   "3": [
+    3.0,
+    1.0
+   ],
+   "4": [
+    3.0,
+    0.5
+   ]
+  },
+  "val_mean_change_in_sample": 0.45432878532629956,
+  "val_se": 0.12646304387166632,
+  "models_positive": 13,
+  "fold_mean_change_in_sample": {
+   "0": 0.04328550555061857,
+   "1": 0.6006921823502722,
+   "2": 0.3917475909330553,
+   "3": 0.525841985140957,
+   "4": 0.7100766626565947
+  },
+  "mean_abs_bias": 0.6340355758382537,
+  "per_class_recall_change": {
+   "m-sp": -2.32,
+   "m-si": 2.78,
+   "m-m": -0.26,
+   "is-p": -0.34,
+   "is-s": -1.03,
+   "is-w": -0.74,
+   "is-k": -1.84,
+   "is-e": 1.96,
+   "sp-s": -1.34,
+   "sp-c": 10.0,
+   "sp-p": -0.69,
+   "fx-o": 0.65,
+   "fx-v": 4.79,
+   "fx-m": -1.33,
+   "fx-h": -2.22,
+   "fx-a": 12.42,
+   "fx-n": 0.38,
+   "fx-ex": 3.63,
+   "fx-el": 0.4,
+   "ss-n": -4.14,
+   "ss-i": 1.01,
+   "ss-u": -1.62,
+   "ss-s": -4.0
+  }
+ },
+ "val_baseline_mean_hF1": 79.797,
+ "controls": {
+  "a_logit_adjust": {
+   "lofo": -0.058355597372089583,
+   "val_in_sample": 0.04889072206619763,
+   "lofo_per_fold": {
+    "0": -0.0759685929495788,
+    "1": -0.13911864144062255,
+    "2": -0.15194290865715723,
+    "3": 0.08266491741792,
+    "4": -0.007412761231009313
+   },
+   "lofo_folds_positive": 1,
+   "theta": 0.2,
+   "mean_abs_bias": 0.659660667050447
+  },
+  "b_shuffle_0": {
+   "lofo": -0.5459170804706511,
+   "val_in_sample": -0.4457332716378185,
+   "lofo_per_fold": {
+    "0": -0.5278848884158597,
+    "1": -0.8945786808361144,
+    "2": -0.9955756100198556,
+    "3": -0.3373677034493123,
+    "4": 0.025821480367885858
+   },
+   "lofo_folds_positive": 1,
+   "theta": [
+    3.0,
+    0.5
+   ],
+   "mean_abs_bias": 0.3117448733005129
+  },
+  "b_shuffle_1": {
+   "lofo": -0.6731050323125506,
+   "val_in_sample": -0.5520132718146262,
+   "lofo_per_fold": {
+    "0": -0.09941369632553669,
+    "1": -0.6419508544397416,
+    "2": -1.3009164027228717,
+    "3": -0.8013154583959855,
+    "4": -0.5219287496786175
+   },
+   "lofo_folds_positive": 0,
+   "theta": [
+    5.0,
+    0.5
+   ],
+   "mean_abs_bias": 0.3312954480540359
+  },
+  "b_shuffle_2": {
+   "lofo": -0.46589577909986896,
+   "val_in_sample": -0.3008149791368197,
+   "lofo_per_fold": {
+    "0": -0.9061874436273788,
+    "1": -0.6503550675379964,
+    "2": -0.33588446806163574,
+    "3": -0.13724894177004407,
+    "4": -0.2998029745022895
+   },
+   "lofo_folds_positive": 0,
+   "theta": [
+    2.0,
+    0.5
+   ],
+   "mean_abs_bias": 0.31701778791912677
+  },
+  "b_shuffle_3": {
+   "lofo": -0.654525387455117,
+   "val_in_sample": -0.5783308650880343,
+   "lofo_per_fold": {
+    "0": -0.6239507303459438,
+    "1": -0.6718453607760372,
+    "2": -1.1695433742260708,
+    "3": -0.4472889428274745,
+    "4": -0.3599985291000583
+   },
+   "lofo_folds_positive": 0,
+   "theta": [
+    5.0,
+    0.5
+   ],
+   "mean_abs_bias": 0.3312954480540359
+  },
+  "b_shuffle_4": {
+   "lofo": -0.6724129540051129,
+   "val_in_sample": -0.47333199107790447,
+   "lofo_per_fold": {
+    "0": -1.0515127344933006,
+    "1": -0.41042199872056057,
+    "2": -0.560434181634605,
+    "3": -0.6940062870698398,
+    "4": -0.6456895681072581
+   },
+   "lofo_folds_positive": 0,
+   "theta": [
+    2.0,
+    0.5
+   ],
+   "mean_abs_bias": 0.3170177879191268
+  },
+  "c_match_pred_freq": {
+   "lofo": 0.24425498326871015,
+   "val_in_sample": 0.2869151121222416,
+   "lofo_per_fold": {
+    "0": -0.05080395771504224,
+    "1": 0.3284694711958167,
+    "2": 0.16965722173914344,
+    "3": 0.2955147715042301,
+    "4": 0.47843740961940284
+   },
+   "lofo_folds_positive": 4,
+   "theta": 1.0,
+   "mean_abs_bias": 0.12198750246782013
+  }
+ },
+ "paired_final_minus_c_lofo_per_fold": {
+  "0": 0.09408946326566081,
+  "1": 0.05891610294673438,
+  "2": 0.008742978226891296,
+  "3": 0.07841476644071577,
+  "4": 0.07292007995580718
+ },
+ "prereg_validation_criteria": {
+  "lofo_gt_0": true,
+  "lofo_pos_ge_4_of_5": true,
+  "above_a_logit_adjust": true,
+  "above_all_5_shuffles": true,
+  "above_c_match_pred_freq": true
+ },
+ "pass_on_validation": true,
+ "test_status": "NOT scored by the agent. The user scores FINAL once with judges/score_s5_test.py; the claim holds only if mean test change > 0 and >= 4/5 fold means > 0.",
+ "programs_scored": [
+  {
+   "call": 1,
+   "program": "controls/match_pred_freq.py (reference R)",
+   "lofo": 0.244,
+   "val": 0.287,
+   "folds_pos": 4,
+   "decision": "baseline"
+  },
+  {
+   "call": 2,
+   "program": "p02_iter_match.py: converged argmax-frequency matching, shrink",
+   "lofo": 0.271,
+   "val": 0.353,
+   "folds_pos": 4,
+   "decision": "keep"
+  },
+  {
+   "call": 3,
+   "program": "p03_flat_match.py: matching to p_train^alpha, shrink",
+   "lofo": 0.306,
+   "val": 0.353,
+   "folds_pos": 4,
+   "decision": "keep (alpha=1 always chosen; = P02 on a coarser grid, gain is a grid artefact)"
+  },
+  {
+   "call": 4,
+   "program": "p04_plugin_hf1.py: expected-hF1 coordinate ascent, self soft labels",
+   "lofo": 0.237,
+   "val": 0.237,
+   "folds_pos": 5,
+   "decision": "revert"
+  },
+  {
+   "call": 5,
+   "program": "p05_blend.py: blend of P02 and P04",
+   "lofo": 0.26,
+   "val": 0.392,
+   "folds_pos": 4,
+   "decision": "revert"
+  },
+  {
+   "call": 6,
+   "program": "p06_em_plugin.py: expected-hF1 ascent with EM prior-corrected soft labels",
+   "lofo": 0.307,
+   "val": 0.454,
+   "folds_pos": 5,
+   "decision": "keep"
+  },
+  {
+   "call": 7,
+   "program": "FINAL_program.py (= P06)",
+   "lofo": 0.307,
+   "val": 0.454,
+   "folds_pos": 5,
+   "decision": "final"
+  }
+ ]
+}

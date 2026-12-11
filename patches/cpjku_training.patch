@@ -1,0 +1,244 @@
+diff --git a/src/dcase2026_task1/experiments/training.py b/src/dcase2026_task1/experiments/training.py
+index 6f5fd35..0dfdb18 100644
+--- a/src/dcase2026_task1/experiments/training.py
++++ b/src/dcase2026_task1/experiments/training.py
+@@ -37,6 +37,10 @@ from dcase2026_task1.models.lclap import (
+     build_lclap_embedding_model,
+     build_lclap_text_encoder,
+ )
++from dcase2026_task1.models.modifications.arm import (
++    build_lclap_audio_arm_embedding_model,
++    build_lclap_coattention_arm_embedding_model,
++)
+ from dcase2026_task1.models.passt import build_passt_embedding_model
+ 
+ import warnings
+@@ -63,6 +67,17 @@ EMBEDDING_SAMPLE_RATES = {
+     "lclap_audio": 48000,
+     "lclap_text": 48000,
+     "lclap_kw": 48000,
++    # Modifications 1/2 and their parameter-matched controls (see
++    # dcase2026_task1/models/modifications/; no GPT/LLM input anywhere in any of
++    # these six -- "llm" in this dict/CLI means the GPT-5.4-mini class-probability
++    # prior fusion toggle, --use-llm-prior-embedding-fusion, which is unrelated and
++    # unsupported with these arms; see build_embedding_model's guard below).
++    "lclap_m1": 48000,
++    "lclap_c1a": 48000,
++    "lclap_c1b": 48000,
++    "lclap_c1c": 48000,
++    "lclap_m2": 48000,
++    "lclap_c2": 48000,
+     "llm": 16000,
+     "m2d": 16000,
+     "m2d_te": 16000,
+@@ -138,12 +153,14 @@ class WaveformClassificationDataset:
+         label_map: dict[int, int],
+         target_sample_rate: int,
+         pseudo_labels: dict[str, np.ndarray] | None = None,
++        sample_weights: dict[str, float] | None = None,
+     ) -> None:
+         self.records = records
+         self.indices = indices
+         self.label_map = label_map
+         self.target_sample_rate = target_sample_rate
+         self.pseudo_labels = pseudo_labels or {}
++        self.sample_weights = sample_weights or {}
+ 
+     def __len__(self) -> int:
+         return len(self.indices)
+@@ -164,6 +181,7 @@ class WaveformClassificationDataset:
+             "waveform": waveform.astype(np.float32, copy=False),
+             "label": self.label_map[int(record["class_idx"])],
+             "pseudo_label": pseudo_label,
++            "sample_weight": float(self.sample_weights.get(resolve_record_file_id(record), 1.0)),
+             "sound_id": int(record["sound_id"]),
+             "source_dataset": str(record["source_dataset"]),
+             "metadata": dict(record["metadata"]),
+@@ -253,6 +271,17 @@ def build_parser() -> argparse.ArgumentParser:
+         ),
+     )
+     parser.add_argument("--fold", type=int, default=0)
++    parser.add_argument(
++        "--holdout-part", type=int, default=None,
++        help="Cross-fitting: drop stratified part K of this fold's BSD10k training clips (val/test unchanged). "
++             "The exported bsd10k_logits.npz then holds honest predictions for the dropped clips.",
++    )
++    parser.add_argument("--holdout-parts", type=int, default=5)
++    parser.add_argument(
++        "--sample-weight-file", default=None,
++        help="JSON {file_id: weight} for training clips (e.g. from a training-label audit); missing ids get 1.0. "
++             "Hard-label loss becomes mean(weight * CE). Val/test are never weighted.",
++    )
+     parser.add_argument("--n-splits", type=int, default=5)
+     parser.add_argument("--validation-size", type=float, default=0.2)
+     parser.add_argument(
+@@ -268,6 +297,8 @@ def build_parser() -> argparse.ArgumentParser:
+     parser.add_argument("--num-workers", "--num_workers", type=int, default=4)
+     parser.add_argument("--learning-rate", "--learning_rate", type=float, default=3e-5)
+     parser.add_argument("--weight-decay", "--weight_decay", type=float, default=0.01)
++    parser.add_argument("--head-learning-rate", type=float, default=None,
++                        help="Learning rate for every parameter outside the pretrained CLAP model.")
+     parser.add_argument("--head-dropout", type=float, default=0.1)
+     parser.add_argument(
+         "--head-hidden-layers",
+@@ -677,6 +708,33 @@ def build_embedding_model(
+             metadata_text_key=TITLE_METADATA_KEY,
+             arch="lclap_title",
+         )
++    if args.embedding_model in ("lclap_m1", "lclap_c1a", "lclap_c1b", "lclap_c1c"):
++        if getattr(args, "use_llm_prior_embedding_fusion", False):
++            raise ValueError(
++                f"{args.embedding_model!r} is a no-GPT/no-LLM arm; rerun without "
++                "--use-llm-prior-embedding-fusion."
++            )
++        return build_lclap_audio_arm_embedding_model(
++            arm=args.embedding_model.removeprefix("lclap_"),
++            checkpoint_dir=args.checkpoint_dir,
++            trust_checkpoint=args.trust_checkpoint,
++            sample_rate=sample_rate,
++        )
++    if args.embedding_model in ("lclap_m2", "lclap_c2"):
++        if getattr(args, "use_llm_prior_embedding_fusion", False):
++            raise ValueError(
++                f"{args.embedding_model!r} is a no-GPT/no-LLM arm; rerun without "
++                "--use-llm-prior-embedding-fusion."
++            )
++        if id2label is None:
++            raise ValueError(f"id2label is required for {args.embedding_model!r}.")
++        return build_lclap_coattention_arm_embedding_model(
++            arm=args.embedding_model.removeprefix("lclap_"),
++            num_classes=len(id2label),
++            checkpoint_dir=args.checkpoint_dir,
++            trust_checkpoint=args.trust_checkpoint,
++            sample_rate=sample_rate,
++        )
+     raise ValueError(f"Unsupported embedding model: {args.embedding_model!r}")
+ 
+ 
+@@ -771,6 +829,7 @@ def collate_waveforms(features: list[dict[str, Any]]) -> dict[str, Any]:
+         "labels": labels,
+         "pseudo_labels": pseudo_labels,
+         "pseudo_label_mask": pseudo_label_mask,
++        "sample_weights": torch.tensor([float(feature.get("sample_weight", 1.0)) for feature in features], dtype=torch.float32),
+         "metadata": [dict(feature["metadata"]) for feature in features],
+     }
+ 
+@@ -1036,6 +1095,26 @@ def sample_bsd35k_records_randomly(
+     }
+ 
+ 
++def split_off_holdout_part(
++    train_records: list[dict[str, Any]], part: int, parts: int
++) -> tuple[list[dict[str, Any]], dict[str, Any]]:
++    """Cross-fitting inside one fold: stratified split of the BSD10k training clips into `parts`; drop part `part`.
++    Deterministic (fixed seed), so the same clips are held out for every model seed."""
++    from sklearn.model_selection import StratifiedKFold
++
++    if not 0 <= part < parts:
++        raise ValueError(f"--holdout-part must be in [0, {parts - 1}], got {part}.")
++    if any(record["source_dataset"] != "BSD10k" for record in train_records):
++        raise ValueError("--holdout-part supports BSD10k-only training sets.")
++    labels = np.asarray([int(record["class_idx"]) for record in train_records])
++    skf = StratifiedKFold(n_splits=parts, shuffle=True, random_state=DEFAULT_BSD_SPLIT_SEED + 101)
++    _, held_idx = list(skf.split(np.zeros(len(labels)), labels))[part]
++    held = set(held_idx.tolist())
++    kept = [record for index, record in enumerate(train_records) if index not in held]
++    held_ids = [resolve_record_file_id(train_records[index]) for index in sorted(held)]
++    return kept, {"part": part, "parts": parts, "kept": len(kept), "held_out": len(held), "held_out_ids": held_ids}
++
++
+ def soft_cross_entropy(logits: torch.Tensor, targets: torch.Tensor) -> torch.Tensor:
+     return -(targets * torch.nn.functional.log_softmax(logits, dim=-1)).sum(dim=-1).mean()
+ 
+@@ -1413,6 +1492,9 @@ def run_experiment(args: argparse.Namespace) -> Path:
+         validation_size=args.validation_size,
+     )
+     label_specs = build_label_specs(train_records + val_records + test_records)
++    holdout_info = None
++    if args.holdout_part is not None:
++        train_records, holdout_info = split_off_holdout_part(train_records, args.holdout_part, args.holdout_parts)
+     label_map = build_label_map(label_specs)
+     id2label = build_id2label(label_specs)
+     pseudo_label_dir = resolve_pseudo_label_dir(args.pseudo_label_dir, args.output_root)
+@@ -1444,6 +1526,17 @@ def run_experiment(args: argparse.Namespace) -> Path:
+ 
+     sample_rate = resolve_embedding_sample_rate(args.embedding_model)
+ 
++    sample_weights = None
++    sample_weight_info = None
++    if args.sample_weight_file:
++        sample_weights = {str(k): float(v) for k, v in json.loads(Path(args.sample_weight_file).read_text()).items()}
++        train_ids = {resolve_record_file_id(record) for record in train_records}
++        held_ids = {resolve_record_file_id(record) for record in val_records + test_records}
++        used = {k: v for k, v in sample_weights.items() if k in train_ids}
++        sample_weight_info = {"file": str(args.sample_weight_file), "entries": len(sample_weights),
++                              "applied_to_train": len(used), "train_below_1": sum(v < 1 for v in used.values()),
++                              "train_weight_sum": float(sum(used.values()) + (len(train_ids) - len(used))),
++                              "entries_on_val_or_test_ignored": sum(k in held_ids for k in sample_weights)}
+     train_indices = maybe_limit(list(range(len(train_records))), args.max_train_items)
+     val_indices = maybe_limit(list(range(len(val_records))), args.max_val_items)
+     test_indices = maybe_limit(list(range(len(test_records))), args.max_test_items)
+@@ -1454,6 +1547,7 @@ def run_experiment(args: argparse.Namespace) -> Path:
+         label_map,
+         sample_rate,
+         pseudo_labels=pseudo_labels,
++        sample_weights=sample_weights,
+     )
+     val_dataset = WaveformClassificationDataset(val_records, val_indices, label_map, sample_rate)
+     test_dataset = WaveformClassificationDataset(test_records, test_indices, label_map, sample_rate)
+@@ -1566,6 +1660,7 @@ def run_experiment(args: argparse.Namespace) -> Path:
+                 label_smoothing=args.label_smoothing,
+             )
+             self.pseudo_label_weight = args.pseudo_label_weight
++            self.use_sample_weights = bool(args.sample_weight_file)
+             self.validation_outputs: list[dict[str, Any]] = []
+             self.test_outputs: list[dict[str, Any]] = []
+ 
+@@ -1632,7 +1727,14 @@ def run_experiment(args: argparse.Namespace) -> Path:
+                 batch["padding_mask"],
+                 metadata=batch["metadata"],
+             )
+-            loss = self.loss_fn(logits, batch["labels"])
++            if self.use_sample_weights:
++                per_clip = torch.nn.functional.cross_entropy(
++                    logits, batch["labels"], weight=self.loss_fn.weight,
++                    label_smoothing=self.loss_fn.label_smoothing, reduction="none",
++                )
++                loss = (per_clip * batch["sample_weights"].to(logits.device)).mean()
++            else:
++                loss = self.loss_fn(logits, batch["labels"])
+             pseudo_mask = batch["pseudo_label_mask"].to(logits.device)
+             if self.pseudo_label_weight > 0 and pseudo_mask.any():
+                 pseudo_loss = soft_cross_entropy(
+@@ -1699,8 +1801,21 @@ def run_experiment(args: argparse.Namespace) -> Path:
+             self.test_outputs.clear()
+ 
+         def configure_optimizers(self) -> Any:
++            if args.head_learning_rate is None:
++                parameter_groups = [p for p in self.parameters() if p.requires_grad]
++            else:
++                pretrained, new = [], []
++                for name, p in self.named_parameters():
++                    if p.requires_grad:
++                        (pretrained if name.startswith("embedding_model.clap_module.") else new).append(p)
++                if not pretrained or not new:
++                    raise RuntimeError("head learning rate: could not split pretrained from new parameters")
++                print(f"[lr] pretrained {sum(p.numel() for p in pretrained):,} params at {args.learning_rate}; "
++                      f"new {sum(p.numel() for p in new):,} params at {args.head_learning_rate}", flush=True)
++                parameter_groups = [{"params": pretrained},
++                                    {"params": new, "lr": args.head_learning_rate}]
+             optimizer = torch.optim.AdamW(
+-                (parameter for parameter in self.parameters() if parameter.requires_grad),
++                parameter_groups,
+                 lr=args.learning_rate,
+                 weight_decay=args.weight_decay,
+             )
+@@ -1776,6 +1891,8 @@ def run_experiment(args: argparse.Namespace) -> Path:
+             "noisy_train_size": noisy_train_size,
+             "bsd35k_pseudo_label_confidence_filter": bsd35k_pseudo_label_confidence_filter,
+             "bsd35k_random_filter": bsd35k_random_filter,
++            "holdout": holdout_info,
++            "sample_weights": sample_weight_info,
+             "train_size": len(train_indices),
+             "val_size": len(val_indices),
+             "test_size": len(test_indices),

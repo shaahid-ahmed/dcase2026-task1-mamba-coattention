@@ -1,0 +1,10 @@
+model_1: output-subspace overlap of branch-final layers (A vs B): {5: 0.325, 10: 0.734, 20: 0.523, 40: 0.448} chance k/128
+   trace-removed output Gram cosine A~B: 0.686424408429921
+   p120 input-subspace (k=20) overlap with A-out: 0.62  with B-out: 0.61
+   gate-half-A input subspace(k=20) vs A-out: 0.414  gate-half-B vs B-out: 0.421  gate-half-A vs gate-half-B: 0.267
+   corr(GAh, GBh) elementwise: -0.012673603517579218  corr(GAh, -GBh) per hidden unit mean: -0.020326119066045648
+model_3: output-subspace overlap of branch-final layers (A vs B): {5: 0.036, 10: 0.081, 20: 0.157, 40: 0.327} chance k/128
+   trace-removed output Gram cosine A~B: 0.025955973668043395
+   p120 input-subspace (k=20) overlap with A-out: 0.156  with B-out: 0.156
+   gate-half-A input subspace(k=20) vs A-out: 0.156  gate-half-B vs B-out: 0.137  gate-half-A vs gate-half-B: 0.143
+   corr(GAh, GBh) elementwise: -0.012198655006873409  corr(GAh, -GBh) per hidden unit mean: -0.011859138131011256

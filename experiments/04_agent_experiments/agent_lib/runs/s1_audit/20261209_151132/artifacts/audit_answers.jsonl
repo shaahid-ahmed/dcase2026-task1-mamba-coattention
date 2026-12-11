@@ -1,0 +1,564 @@
+{"item": "Q0000", "choice": "A", "confidence": 5, "reason": "“applause by parents and family members” identifies people clapping."}
+{"item": "Q0001", "choice": "B", "confidence": 4, "reason": "“horse race” places the helicopters and announcer in an outdoor sporting scene."}
+{"item": "Q0002", "choice": "A", "confidence": 5, "reason": "“Metal Guitar Loops” describes a timed passage played on one guitar."}
+{"item": "Q0003", "choice": "B", "confidence": 5, "reason": "“phoneme pronuciations” identifies spoken syllables."}
+{"item": "Q0004", "choice": "B", "confidence": 4, "reason": "“small streams I recorded while backpacking” describes sustained creek ambience."}
+{"item": "Q0005", "choice": "B", "confidence": 5, "reason": "“A fly buzzing” identifies the insect as the source."}
+{"item": "Q0006", "choice": "B", "confidence": 5, "reason": "“glitch-experimental project” identifies deliberate experimentation with digital noise."}
+{"item": "Q0007", "choice": "B", "confidence": 5, "reason": "“Piano key # 76” identifies an isolated keyboard sample."}
+{"item": "Q0008", "choice": "both", "confidence": 4, "reason": "“laser” supports a designed sci-fi effect alongside the explicitly experimental glitch source."}
+{"item": "Q0009", "choice": "B", "confidence": 5, "reason": "“Single note sampled from an analog synthesizer” directly identifies an electronic instrument sample."}
+{"item": "Q0010", "choice": "B", "confidence": 4, "reason": "“atmo of london's trafalgar square” frames the voices and traffic as a city scene."}
+{"item": "Q0011", "choice": "A", "confidence": 4, "reason": "“clink” describes ordinary wineglasses touching."}
+{"item": "Q0012", "choice": "B", "confidence": 4, "reason": "“speech” identifies the source preserved in the effected vocal remix."}
+{"item": "Q0013", "choice": "A", "confidence": 5, "reason": "“me whispering, then layered four times” describes an identifiable processed voice."}
+{"item": "Q0014", "choice": "A", "confidence": 4, "reason": "“A small square (50x30m) with some houses and trees” locates the recording in a settled village."}
+{"item": "Q0015", "choice": "B", "confidence": 3, "reason": "“my garden” places the wren in a human-managed setting with traffic."}
+{"item": "Q0016", "choice": "A", "confidence": 5, "reason": "“They are discussing their daily exercise regime” identifies a conversation between the walkers."}
+{"item": "Q0017", "choice": "both", "confidence": 2, "reason": "“market” supports a city market whose enclosure is unspecified."}
+{"item": "Q0018", "choice": "B", "confidence": 5, "reason": "“The faucet shuts and opens several times” identifies a household fixture being operated."}
+{"item": "Q0019", "choice": "A", "confidence": 5, "reason": "“Tama birch snare drum” identifies the acoustic percussion sampled."}
+{"item": "Q0020", "choice": "A", "confidence": 5, "reason": "“recording in a darts bar” identifies the enclosed recording space."}
+{"item": "Q0021", "choice": "B", "confidence": 5, "reason": "“rhythmic crickets” names the focal animal sound inside the bath."}
+{"item": "Q0022", "choice": "A", "confidence": 4, "reason": "“cheering” describes a human vocal action rather than dialogue."}
+{"item": "Q0023", "choice": "neither", "confidence": 5, "reason": "“daxophone” identifies a wooden idiophone in the tags."}
+{"item": "Q0024", "choice": "A", "confidence": 5, "reason": "“Closeup of a flying bee” identifies an individual insect as the subject."}
+{"item": "Q0025", "choice": "B", "confidence": 4, "reason": "“bassline” suggests a single melodic synth part on the TB303."}
+{"item": "Q0026", "choice": "B", "confidence": 5, "reason": "“Olga's India memories” attributes the spoken recollections to one woman."}
+{"item": "Q0027", "choice": "B", "confidence": 5, "reason": "“16\" crash” identifies an individual cymbal sample."}
+{"item": "Q0028", "choice": "B", "confidence": 4, "reason": "“crowd sounds, personal fireworks and other misc sounds” describes the surrounding public event."}
+{"item": "Q0029", "choice": "A", "confidence": 5, "reason": "“park with people walking and talking” describes activity in an urban park."}
+{"item": "Q0030", "choice": "A", "confidence": 4, "reason": "“Blackbird singing on the top of our roof” identifies the foreground bird."}
+{"item": "Q0031", "choice": "B", "confidence": 5, "reason": "“windscreenwiper on a Nissan Micra” identifies a vehicle mechanism."}
+{"item": "Q0032", "choice": "B", "confidence": 5, "reason": "“box being taped up” describes manual use of everyday objects."}
+{"item": "Q0033", "choice": "A", "confidence": 5, "reason": "“indoor soft play area” explicitly locates the ambience indoors."}
+{"item": "Q0034", "choice": "A", "confidence": 5, "reason": "“church bells and birds” describes a mixed city scene along Amsterdam canals."}
+{"item": "Q0035", "choice": "A", "confidence": 5, "reason": "“Drill press running freely” identifies powered workshop machinery."}
+{"item": "Q0036", "choice": "A", "confidence": 4, "reason": "“takes pictures of roaring male Red-deer” describes a wildlife scene including the photographer's shutter."}
+{"item": "Q0037", "choice": "B", "confidence": 4, "reason": "“voices of the players, as well as the announcer” describes a public sporting environment with several sound sources."}
+{"item": "Q0038", "choice": "B", "confidence": 4, "reason": "“soundscape” frames the indoor tavern chatter as ambience."}
+{"item": "Q0039", "choice": "B", "confidence": 3, "reason": "“circuit-bent Furby toy” indicates an experimental electronic source."}
+{"item": "Q0040", "choice": "A", "confidence": 5, "reason": "“tapping on a bottle” identifies a handled object."}
+{"item": "Q0041", "choice": "A", "confidence": 5, "reason": "“real laughs” identifies a natural human action."}
+{"item": "Q0042", "choice": "B", "confidence": 5, "reason": "“Human claps” directly names the source."}
+{"item": "Q0043", "choice": "B", "confidence": 4, "reason": "“re-construct the removable plastic footpath on the sand-beach” describes outdoor human activity captured at a distance."}
+{"item": "Q0044", "choice": "B", "confidence": 5, "reason": "“metal pan” identifies a kitchen object."}
+{"item": "Q0045", "choice": "B", "confidence": 5, "reason": "“features noisy geese” makes the birds the subject."}
+{"item": "Q0046", "choice": "B", "confidence": 5, "reason": "“Virtual Analog synthesizer” identifies the source of the organ patch."}
+{"item": "Q0047", "choice": "B", "confidence": 5, "reason": "“cars passing the recorder” focuses on vehicle passes."}
+{"item": "Q0048", "choice": "B", "confidence": 4, "reason": "“contrabass bowing” identifies sampled string articulations for a sampler."}
+{"item": "Q0049", "choice": "B", "confidence": 4, "reason": "“small venue (folk music), followed by applause and cheering” describes the venue across several events."}
+{"item": "Q0050", "choice": "A", "confidence": 4, "reason": "“scratching using analog x's scratch program” identifies deliberate manipulation of sound."}
+{"item": "Q0051", "choice": "B", "confidence": 4, "reason": "“ambiance at Plaza Nueva” frames the children as part of a public square."}
+{"item": "Q0052", "choice": "A", "confidence": 5, "reason": "“very loud and impressive thunder cracks” identifies distinct natural events."}
+{"item": "Q0053", "choice": "A", "confidence": 4, "reason": "“its pitch was set higher” describes an altered but recognizable voice."}
+{"item": "Q0054", "choice": "B", "confidence": 5, "reason": "“popping noises with their fingers in their mouths” identifies a bodily action."}
+{"item": "Q0055", "choice": "B", "confidence": 4, "reason": "“Dubstep Bass” identifies a rhythmic pitched synth part."}
+{"item": "Q0056", "choice": "B", "confidence": 5, "reason": "“very short sound elements taken from metal sound sources” describes an experimental grain sequence."}
+{"item": "Q0057", "choice": "A", "confidence": 5, "reason": "“Recorded inside the Thyssen Musem” places the murmurs in an enclosed exhibition."}
+{"item": "Q0058", "choice": "B", "confidence": 4, "reason": "“in the port of genova” identifies a human-built outdoor environment."}
+{"item": "Q0059", "choice": "B", "confidence": 5, "reason": "“riff (very, very un-Russian!) on my balalaika” identifies one instrument playing a passage."}
+{"item": "Q0060", "choice": "A", "confidence": 3, "reason": "“electronic creaking croaking lilting singing loop” suggests a manipulated vocal texture."}
+{"item": "Q0061", "choice": "A", "confidence": 5, "reason": "“soft street ambiance” identifies the outdoor urban setting."}
+{"item": "Q0062", "choice": "A", "confidence": 5, "reason": "“Solo Lead” explicitly identifies a single musical part."}
+{"item": "Q0063", "choice": "A", "confidence": 5, "reason": "“importing non-audio files” identifies an experimental sound-generation technique."}
+{"item": "Q0064", "choice": "B", "confidence": 5, "reason": "“Percussion,Beat” identifies a percussion loop."}
+{"item": "Q0065", "choice": "A", "confidence": 5, "reason": "“voice changer app” identifies deliberate transformation of the laugh."}
+{"item": "Q0066", "choice": "both", "confidence": 2, "reason": "“four track recorded” allows layered parts but leaves their instrumentation unclear."}
+{"item": "Q0067", "choice": "A", "confidence": 5, "reason": "“Short button sound” identifies a designed interface cue."}
+{"item": "Q0068", "choice": "B", "confidence": 4, "reason": "“having the table set” identifies the sounds of tableware being handled."}
+{"item": "Q0069", "choice": "B", "confidence": 4, "reason": "“surround field recording of Bergen city center” frames the crowd as city ambience."}
+{"item": "Q0070", "choice": "B", "confidence": 5, "reason": "“small splash in the water” identifies a discrete water event."}
+{"item": "Q0071", "choice": "A", "confidence": 5, "reason": "“reversed and then added to the original grains” describes experimental processing."}
+{"item": "Q0072", "choice": "B", "confidence": 5, "reason": "“bar interior” frames the dishes and voices as indoor ambience."}
+{"item": "Q0073", "choice": "B", "confidence": 5, "reason": "“splashing noise” identifies a natural water effect."}
+{"item": "Q0074", "choice": "A", "confidence": 5, "reason": "“celesta,bell,chimes” identifies a pitched percussion instrument sample."}
+{"item": "Q0075", "choice": "B", "confidence": 5, "reason": "“robot effects applied to Epanody's reading” identifies processed speech."}
+{"item": "Q0076", "choice": "B", "confidence": 3, "reason": "“melody” suggests a synth tune with no named accompaniment."}
+{"item": "Q0077", "choice": "B", "confidence": 5, "reason": "“birch snare drum” identifies acoustic percussion."}
+{"item": "Q0078", "choice": "B", "confidence": 5, "reason": "“waves of incoming tide and Peregrine falcons calls” describes a mixed coastal soundscape."}
+{"item": "Q0079", "choice": "B", "confidence": 4, "reason": "“people screaming” describes a bodily vocal action."}
+{"item": "Q0080", "choice": "A", "confidence": 2, "reason": "“synthesized loop 150bpm” suggests metered music although the number of parts is unclear."}
+{"item": "Q0081", "choice": "A", "confidence": 5, "reason": "“short night-drive in a honda accord” identifies a particular vehicle in motion."}
+{"item": "Q0082", "choice": "B", "confidence": 5, "reason": "“AEG Drill operating freely” identifies a powered machine."}
+{"item": "Q0083", "choice": "A", "confidence": 4, "reason": "“walking along a track through some rice fields” frames the amphibians within a habitat recording."}
+{"item": "Q0084", "choice": "A", "confidence": 5, "reason": "“metro passing over the bridge” identifies an individual vehicle pass."}
+{"item": "Q0085", "choice": "A", "confidence": 5, "reason": "“cricket chirping close” identifies an isolated animal call."}
+{"item": "Q0086", "choice": "A", "confidence": 5, "reason": "“plastic glass moved by the wind” identifies the focal object."}
+{"item": "Q0087", "choice": "B", "confidence": 5, "reason": "“instrument::oboe” identifies the sampled woodwind."}
+{"item": "Q0088", "choice": "A", "confidence": 4, "reason": "“while people walk past and a few people drop coins” places the performance within a street scene."}
+{"item": "Q0089", "choice": "A", "confidence": 5, "reason": "“processed with granular synthesis” identifies an experimentally transformed laugh."}
+{"item": "Q0090", "choice": "A", "confidence": 5, "reason": "“Bassoon loop” describes a musical woodwind passage."}
+{"item": "Q0091", "choice": "A", "confidence": 5, "reason": "“Children playing and speaker with information” describes a shared public environment."}
+{"item": "Q0092", "choice": "B", "confidence": 5, "reason": "“water running in a channel, some bird chirps” describes multiple sounds in a natural setting."}
+{"item": "Q0093", "choice": "A", "confidence": 5, "reason": "“Splash_002” identifies an individual water event."}
+{"item": "Q0094", "choice": "A", "confidence": 5, "reason": "“Opening and closing of a door” identifies a discrete object action."}
+{"item": "Q0095", "choice": "B", "confidence": 5, "reason": "“Oboe - staccato” names the sampled woodwind articulation."}
+{"item": "Q0096", "choice": "A", "confidence": 4, "reason": "“centre stage is a member of the Tit family” makes a bird the focal subject."}
+{"item": "Q0097", "choice": "B", "confidence": 5, "reason": "“main hall of Frankfurt station” identifies an indoor space."}
+{"item": "Q0098", "choice": "neither", "confidence": 5, "reason": "“An empty room” identifies indoor room tone."}
+{"item": "Q0099", "choice": "B", "confidence": 5, "reason": "“Stage Piano recorded directly from the harp” describes a sampled electromechanical keyboard."}
+{"item": "Q0100", "choice": "B", "confidence": 3, "reason": "“talks with the public” suggests an exchange with listeners."}
+{"item": "Q0101", "choice": "A", "confidence": 5, "reason": "“Jet fighters” identifies aircraft in flight."}
+{"item": "Q0102", "choice": "A", "confidence": 5, "reason": "“Slamming a bathroom door open” identifies a household object action."}
+{"item": "Q0103", "choice": "A", "confidence": 5, "reason": "“joggers pass by, sticks crack” adds several surrounding events to the trail's wildlife sounds."}
+{"item": "Q0104", "choice": "B", "confidence": 5, "reason": "“male and female voices talking happily” identifies conversation."}
+{"item": "Q0105", "choice": "A", "confidence": 4, "reason": "“small streams I recorded while backpacking” describes a sustained creek environment."}
+{"item": "Q0106", "choice": "B", "confidence": 4, "reason": "“talking,voices,people,crowd” identifies the passing group as the speaking subject."}
+{"item": "Q0107", "choice": "B", "confidence": 5, "reason": "“this Katydid seemed the perfect subject” explicitly identifies the insect as the focus."}
+{"item": "Q0108", "choice": "A", "confidence": 4, "reason": "“scratching using analog x's scratch program” describes manipulated audio."}
+{"item": "Q0109", "choice": "neither", "confidence": 4, "reason": "“Simple bassline-loop” describes one pitched instrumental part."}
+{"item": "Q0110", "choice": "A", "confidence": 4, "reason": "“speeded up and reversed voice” emphasizes experimental reversal of the material."}
+{"item": "Q0111", "choice": "B", "confidence": 5, "reason": "“Recording of a cuckoo” identifies the individual animal."}
+{"item": "Q0112", "choice": "B", "confidence": 3, "reason": "“Another waterfall” identifies water as the focal source."}
+{"item": "Q0113", "choice": "A", "confidence": 5, "reason": "“metal springs extending from a large calabash shell” identifies a struck acoustic instrument."}
+{"item": "Q0114", "choice": "B", "confidence": 5, "reason": "“Interior of a Honda CRV, door being closed” identifies a vehicle component."}
+{"item": "Q0115", "choice": "both", "confidence": 4, "reason": "“Power converter box recorded while testing the homemade hydrophone” supports both a machine source and an unusual recording technique."}
+{"item": "Q0116", "choice": "B", "confidence": 4, "reason": "“4-5 cars passing by” identifies a series of vehicle passes."}
+{"item": "Q0117", "choice": "B", "confidence": 5, "reason": "“distorted-guitar,drums” identifies multiple musical parts."}
+{"item": "Q0118", "choice": "A", "confidence": 5, "reason": "“Tenor Saxophone riff” identifies one instrument playing the passage."}
+{"item": "Q0119", "choice": "B", "confidence": 5, "reason": "“drum and bass-loop” identifies drum and bass parts."}
+{"item": "Q0120", "choice": "A", "confidence": 5, "reason": "“based on different wave forms which are mixed together” identifies synthesized drum hits."}
+{"item": "Q0121", "choice": "A", "confidence": 5, "reason": "“Short soundscapes generated in the percussion synthesizer” explicitly identifies an artificial ambience."}
+{"item": "Q0122", "choice": "A", "confidence": 4, "reason": "“electronic music snare” suggests an electronic drum sample."}
+{"item": "Q0123", "choice": "B", "confidence": 5, "reason": "“fairground” identifies a public amusement setting."}
+{"item": "Q0124", "choice": "A", "confidence": 5, "reason": "“assemblage of cymbal, percussion and synth loops” identifies multiple instruments."}
+{"item": "Q0125", "choice": "A", "confidence": 4, "reason": "“binaural,field-recording,forest” frames the waterfall as a forest ambience."}
+{"item": "Q0126", "choice": "B", "confidence": 4, "reason": "“movement of the leafs” focuses on a wind-driven natural event."}
+{"item": "Q0127", "choice": "A", "confidence": 5, "reason": "“Muso men row the boat and talk together” explicitly identifies conversation."}
+{"item": "Q0128", "choice": "B", "confidence": 5, "reason": "“cinematic-percussion,metal-percussion” identifies a timed percussion loop."}
+{"item": "Q0129", "choice": "neither", "confidence": 4, "reason": "“My friend Sara discussing her plans” describes one foreground speaker in a pasture."}
+{"item": "Q0130", "choice": "B", "confidence": 5, "reason": "“one continuous take” describes extended storm ambience in trees."}
+{"item": "Q0131", "choice": "A", "confidence": 5, "reason": "“real laughs” identifies a nonspeech human action."}
+{"item": "Q0132", "choice": "A", "confidence": 5, "reason": "“footsteps and talk in a museum” describes a hall with multiple events."}
+{"item": "Q0133", "choice": "A", "confidence": 3, "reason": "“laugh of a huge demon” frames the sound as a fictional creature effect."}
+{"item": "Q0134", "choice": "neither", "confidence": 3, "reason": "“synth loop 112 bpm” describes one metered synth part without evidence of accompaniment or ambience."}
+{"item": "Q0135", "choice": "A", "confidence": 5, "reason": "“slap bass-brass loop” names two instrumental parts."}
+{"item": "Q0136", "choice": "B", "confidence": 5, "reason": "“Seed percussion mid shake” identifies a shaker sample."}
+{"item": "Q0137", "choice": "A", "confidence": 5, "reason": "“baby boy laughing” identifies the bodily sound being restored."}
+{"item": "Q0138", "choice": "B", "confidence": 5, "reason": "“Punch being positioned on a 64 oz plastic container” identifies a hand tool and its target."}
+{"item": "Q0139", "choice": "B", "confidence": 5, "reason": "“muezzin through speaker” identifies a transmitted voice."}
+{"item": "Q0140", "choice": "both", "confidence": 4, "reason": "“female soul singer Janie Joelle, (Freesound #97664), at different speeds and pitches” supports both solo singing and processed voice."}
+{"item": "Q0141", "choice": "A", "confidence": 5, "reason": "“battery powered electric drill” identifies powered machinery."}
+{"item": "Q0142", "choice": "A", "confidence": 5, "reason": "“field recording of a dog (bitch) barking” identifies the focal animal."}
+{"item": "Q0143", "choice": "B", "confidence": 5, "reason": "“This standup bass was sampled” identifies a string instrument sample."}
+{"item": "Q0144", "choice": "A", "confidence": 4, "reason": "“faucet in my studio's bathroom” identifies a particular household fixture."}
+{"item": "Q0145", "choice": "B", "confidence": 4, "reason": "“cheer” describes a human exclamation."}
+{"item": "Q0146", "choice": "A", "confidence": 5, "reason": "“piano,synth,drums” identifies multiple instruments."}
+{"item": "Q0147", "choice": "B", "confidence": 5, "reason": "“automated station announcement” identifies indirect speech."}
+{"item": "Q0148", "choice": "A", "confidence": 5, "reason": "“General ambience of the factory” identifies a factory soundscape."}
+{"item": "Q0149", "choice": "A", "confidence": 5, "reason": "“an auto racing track” places the cyclists and thunder in a built environment."}
+{"item": "Q0150", "choice": "B", "confidence": 5, "reason": "“created on a shruthi 1” identifies a synthesizer as the organ sound source."}
+{"item": "Q0151", "choice": "B", "confidence": 5, "reason": "“automated station announcement” identifies transmitted speech."}
+{"item": "Q0152", "choice": "A", "confidence": 5, "reason": "“drumloop” identifies a sequenced percussion passage."}
+{"item": "Q0153", "choice": "B", "confidence": 5, "reason": "“cosmetics section of David Jones” locates the scene inside a department store."}
+{"item": "Q0154", "choice": "B", "confidence": 5, "reason": "“acoustic-guitar,piano,synth” names multiple instruments in the mix."}
+{"item": "Q0155", "choice": "A", "confidence": 5, "reason": "“Several grackles calling” identifies the animals as the focus."}
+{"item": "Q0156", "choice": "A", "confidence": 3, "reason": "“Distortion guitar note” describes a processed instrumental sample."}
+{"item": "Q0157", "choice": "A", "confidence": 5, "reason": "“Traffic background” places the fish sellers in a street scene."}
+{"item": "Q0158", "choice": "B", "confidence": 5, "reason": "“Robins, Songthrushes and other woodland birds” describes the woodland chorus."}
+{"item": "Q0159", "choice": "A", "confidence": 5, "reason": "“my girlfriend saying a bunch of different words” identifies a single recorded speaker."}
+{"item": "Q0160", "choice": "A", "confidence": 5, "reason": "“car door being closed” identifies a vehicle component."}
+{"item": "Q0161", "choice": "A", "confidence": 4, "reason": "“fragment of voice echoes four times” identifies processed voice."}
+{"item": "Q0162", "choice": "A", "confidence": 5, "reason": "“woman reacts with short laugh” identifies a bodily vocal reaction."}
+{"item": "Q0163", "choice": "B", "confidence": 5, "reason": "“sounding sounds from a broken keyboard” identifies electronic instrument samples."}
+{"item": "Q0164", "choice": "A", "confidence": 5, "reason": "“My sister was really tickled” identifies the human source."}
+{"item": "Q0165", "choice": "A", "confidence": 5, "reason": "“Short loops of two shakers” describes rhythmic performance on percussion."}
+{"item": "Q0166", "choice": "A", "confidence": 5, "reason": "“little percussion track” identifies a percussion-only passage."}
+{"item": "Q0167", "choice": "A", "confidence": 5, "reason": "“electronic piano sound” identifies an electronically generated piano sample."}
+{"item": "Q0168", "choice": "B", "confidence": 5, "reason": "“Messenger Notification Sound Imitation” identifies a designed UI cue."}
+{"item": "Q0169", "choice": "B", "confidence": 5, "reason": "“read for my by Peter Yearsley” credits one reader."}
+{"item": "Q0170", "choice": "A", "confidence": 5, "reason": "“online radio receiver” identifies indirect speech."}
+{"item": "Q0171", "choice": "B", "confidence": 4, "reason": "“another laugh” identifies a human vocal action."}
+{"item": "Q0172", "choice": "B", "confidence": 3, "reason": "“also added some more regular electronic drumsounds” suggests drums layered with the stab parts."}
+{"item": "Q0173", "choice": "B", "confidence": 4, "reason": "“Short button sound” suggests a designed interface effect."}
+{"item": "Q0174", "choice": "B", "confidence": 5, "reason": "“Samples of the small Glockenspiel” identifies acoustic percussion."}
+{"item": "Q0175", "choice": "A", "confidence": 3, "reason": "“Synth Loop” suggests one featured synth part."}
+{"item": "Q0176", "choice": "B", "confidence": 5, "reason": "“bassline f e d d” identifies a pitched musical phrase."}
+{"item": "Q0177", "choice": "A", "confidence": 5, "reason": "“suction vent running freely” identifies a machine operating."}
+{"item": "Q0178", "choice": "A", "confidence": 5, "reason": "“children in the playground” places the birds within a human-built park."}
+{"item": "Q0179", "choice": "B", "confidence": 5, "reason": "“several frogs (Rana temporaria) croaking” identifies the focal animal calls."}
+{"item": "Q0180", "choice": "B", "confidence": 5, "reason": "“knock on the door” identifies the struck object."}
+{"item": "Q0181", "choice": "A", "confidence": 5, "reason": "“snare roll loop” describes a rhythmic percussion passage."}
+{"item": "Q0182", "choice": "A", "confidence": 5, "reason": "“Train arrives and leaves” identifies the vehicle events."}
+{"item": "Q0183", "choice": "A", "confidence": 5, "reason": "“16 samples evenly spread across 5 octaves” describes a pitched electronic multisample."}
+{"item": "Q0184", "choice": "A", "confidence": 5, "reason": "“police helicopter overhead” identifies a particular aircraft."}
+{"item": "Q0185", "choice": "B", "confidence": 4, "reason": "“between two blackberry bushes and left it for a while” describes extended evening ambience."}
+{"item": "Q0186", "choice": "A", "confidence": 3, "reason": "“bassdrum” points to percussion although the title leaves the pattern unclear."}
+{"item": "Q0187", "choice": "A", "confidence": 5, "reason": "“Deep House synth loop” describes a passage on one synth."}
+{"item": "Q0188", "choice": "neither", "confidence": 3, "reason": "“sound of my yamaha CS40M” identifies a synth sample without specifying a musical passage or experimental treatment."}
+{"item": "Q0189", "choice": "A", "confidence": 5, "reason": "“tambourine 140 bpm” identifies timed percussion."}
+{"item": "Q0190", "choice": "A", "confidence": 5, "reason": "“basic synthesized kick” identifies electronic synthesis."}
+{"item": "Q0191", "choice": "B", "confidence": 5, "reason": "“fingers being clicked” identifies a bodily action."}
+{"item": "Q0192", "choice": "B", "confidence": 5, "reason": "“young female voice” identifies one person speaking into a microphone."}
+{"item": "Q0193", "choice": "B", "confidence": 3, "reason": "“short quiet glitch” suggests a brief electronic effect."}
+{"item": "Q0194", "choice": "B", "confidence": 5, "reason": "“A Herring Gull flying by and calling” identifies an individual animal event."}
+{"item": "Q0195", "choice": "A", "confidence": 5, "reason": "“We hear a group of gulls” identifies the focal animals."}
+{"item": "Q0196", "choice": "both", "confidence": 4, "reason": "“people talking in a very busy hall” directly supports both crowd voices and indoor ambience."}
+{"item": "Q0197", "choice": "B", "confidence": 5, "reason": "“Breaking_Glass” identifies an object shattering."}
+{"item": "Q0198", "choice": "B", "confidence": 5, "reason": "“Inside the large reverberating spaces” identifies an indoor soundscape."}
+{"item": "Q0199", "choice": "A", "confidence": 5, "reason": "“Darkscape” frames the long artificial drone as an ambience."}
+{"item": "Q0200", "choice": "B", "confidence": 5, "reason": "“loopable pad of 8 bars” identifies a single chordal part."}
+{"item": "Q0201", "choice": "B", "confidence": 4, "reason": "“Crickets chirp and the Cricket Masters consult and bargain” describes mixed activity at a city market."}
+{"item": "Q0202", "choice": "A", "confidence": 5, "reason": "“clothing on a metal coathanger” identifies handled objects."}
+{"item": "Q0203", "choice": "A", "confidence": 5, "reason": "“Organ - loud - C3” identifies an organ note sample."}
+{"item": "Q0204", "choice": "both", "confidence": 3, "reason": "“a group of black-winged stilts call, a car passes fast” gives comparable evidence for animal calls and a roadside scene."}
+{"item": "Q0205", "choice": "B", "confidence": 5, "reason": "“straight drum beat ending in snare 16ths” identifies a percussion passage."}
+{"item": "Q0206", "choice": "A", "confidence": 4, "reason": "“clip-clop” identifies the approaching horse's hoofbeats."}
+{"item": "Q0207", "choice": "A", "confidence": 4, "reason": "“Human mic” suggests the group's voices repeating speech at the protest."}
+{"item": "Q0208", "choice": "A", "confidence": 5, "reason": "“help me!” identifies a spoken request from the tagged female voice."}
+{"item": "Q0209", "choice": "B", "confidence": 5, "reason": "“recorded in a park” places several games in an outdoor human setting."}
+{"item": "Q0210", "choice": "neither", "confidence": 4, "reason": "“voices of teenagers heavily processed” identifies an imitation made by transforming human voices."}
+{"item": "Q0211", "choice": "A", "confidence": 4, "reason": "“Waldorf Attack VST Drum Synth” supports a rhythmic drum-synth passage."}
+{"item": "Q0212", "choice": "A", "confidence": 5, "reason": "“trumpet extended techniques” identifies samples produced on a wind instrument."}
+{"item": "Q0213", "choice": "B", "confidence": 5, "reason": "“open windows facing out onto Grøndlandsleiret” identifies a street ambience."}
+{"item": "Q0214", "choice": "A", "confidence": 5, "reason": "“automated station announcement” identifies indirect speech."}
+{"item": "Q0215", "choice": "B", "confidence": 5, "reason": "“Water mill” identifies a large mechanism."}
+{"item": "Q0216", "choice": "A", "confidence": 3, "reason": "“Bazaar in Kas” suggests an urban market with enclosure unspecified."}
+{"item": "Q0217", "choice": "A", "confidence": 3, "reason": "“chatter” supports crowd voices while the music is identified as a drum solo."}
+{"item": "Q0218", "choice": "A", "confidence": 5, "reason": "“ambients of the casino hotel quito” identifies an enclosed venue."}
+{"item": "Q0219", "choice": "A", "confidence": 5, "reason": "“chromatic key assignment covering a complete MIDI keyboard” identifies a pitched multisample instrument."}
+{"item": "Q0220", "choice": "B", "confidence": 5, "reason": "“guitar riff with powerful drums” identifies two instrumental parts."}
+{"item": "Q0221", "choice": "A", "confidence": 5, "reason": "“Human Drinking Swallowing” identifies a bodily action."}
+{"item": "Q0222", "choice": "B", "confidence": 5, "reason": "“voices of many people chattering” identifies the foreground crowd."}
+{"item": "Q0223", "choice": "A", "confidence": 5, "reason": "“in the barn” places the animals within an enclosure."}
+{"item": "Q0224", "choice": "both", "confidence": 4, "reason": "“bare bones preset and convoluted it” describes experimental processing of a rhythmic drum-synth loop."}
+{"item": "Q0225", "choice": "A", "confidence": 5, "reason": "“arpeggiated loop” identifies a pitched synth passage."}
+{"item": "Q0226", "choice": "A", "confidence": 4, "reason": "“BabyBeatBox” identifies human vocal percussion."}
+{"item": "Q0227", "choice": "A", "confidence": 5, "reason": "“Cricket lighter lit up” identifies the handled object."}
+{"item": "Q0228", "choice": "A", "confidence": 5, "reason": "“Sequence of connected noise vectors” identifies an experimental sound construction."}
+{"item": "Q0229", "choice": "A", "confidence": 5, "reason": "“playing soccer at a park in a field” frames the cheering as part of a public sports scene."}
+{"item": "Q0230", "choice": "B", "confidence": 5, "reason": "“a little wind and a bird communicating with peers” describes a mixed natural habitat."}
+{"item": "Q0231", "choice": "B", "confidence": 4, "reason": "“a beautiful music box plays this song” identifies one musical device."}
+{"item": "Q0232", "choice": "A", "confidence": 5, "reason": "“inside of one of the Bejing Airport Terminals” locates the ambience indoors."}
+{"item": "Q0233", "choice": "B", "confidence": 5, "reason": "“shock-reaction of a group” identifies a human reaction."}
+{"item": "Q0234", "choice": "A", "confidence": 5, "reason": "“Bottle falls and breaks on the floor” identifies one object event."}
+{"item": "Q0235", "choice": "B", "confidence": 4, "reason": "“Some french kids talking” identifies the speakers as the subject."}
+{"item": "Q0236", "choice": "B", "confidence": 5, "reason": "“Short button click sound” describes an interface cue."}
+{"item": "Q0237", "choice": "B", "confidence": 5, "reason": "“Perfect for film sound effects” identifies the designed monster roar as an effect."}
+{"item": "Q0238", "choice": "A", "confidence": 5, "reason": "“wall-clock” identifies a small household object."}
+{"item": "Q0239", "choice": "B", "confidence": 3, "reason": "“talking,voices” supports several speakers at the household ceremony."}
+{"item": "Q0240", "choice": "A", "confidence": 5, "reason": "“an electric razor” identifies a small domestic appliance."}
+{"item": "Q0241", "choice": "A", "confidence": 4, "reason": "“added some reverb, made it echo, and lowered the pitch” describes transformation into a fictional villain effect."}
+{"item": "Q0242", "choice": "A", "confidence": 5, "reason": "“dock noises, tweeting young seagull, soft talk, a passing vehicle” describes a mixed city waterfront."}
+{"item": "Q0243", "choice": "B", "confidence": 5, "reason": "“nature,river,soundscape” explicitly frames the river as ambience."}
+{"item": "Q0244", "choice": "A", "confidence": 5, "reason": "“experimental glitch and turntable spinning type sound pattern loops” identifies manipulated crowd recordings."}
+{"item": "Q0245", "choice": "A", "confidence": 4, "reason": "“street-noise” locates the events in an urban street."}
+{"item": "Q0246", "choice": "A", "confidence": 5, "reason": "“goatskin tambourine” identifies acoustic percussion."}
+{"item": "Q0247", "choice": "A", "confidence": 4, "reason": "“djembe,drum,loop” identifies rhythmic percussion."}
+{"item": "Q0248", "choice": "B", "confidence": 4, "reason": "“wrong octave chord” describes a single keyboard articulation."}
+{"item": "Q0249", "choice": "A", "confidence": 5, "reason": "“musical sequences played with prepared piano” identifies a solo instrumental passage."}
+{"item": "Q0250", "choice": "A", "confidence": 5, "reason": "“Steel company hall ambience” identifies an enclosed industrial space."}
+{"item": "Q0251", "choice": "B", "confidence": 5, "reason": "“suburban backyard around midnight” frames the intermittent vehicles as part of a residential scene."}
+{"item": "Q0252", "choice": "A", "confidence": 5, "reason": "“Short organ clip” identifies one instrument."}
+{"item": "Q0253", "choice": "B", "confidence": 4, "reason": "“scratching using analog x's scratch program” describes deliberate digital manipulation."}
+{"item": "Q0254", "choice": "B", "confidence": 4, "reason": "“Recording in the port market” frames the family gathering within a city market."}
+{"item": "Q0255", "choice": "B", "confidence": 5, "reason": "“ambience of hospital” describes an indoor medical setting."}
+{"item": "Q0256", "choice": "A", "confidence": 5, "reason": "“A vocal line recorded and treated” identifies processed speech."}
+{"item": "Q0257", "choice": "neither", "confidence": 4, "reason": "“His singing voice has been processed with granular synthesis” describes a single transformed voice without specifying an ambience."}
+{"item": "Q0258", "choice": "B", "confidence": 5, "reason": "“jaguar roaring” identifies an animal vocalization."}
+{"item": "Q0259", "choice": "A", "confidence": 5, "reason": "“synthetic sequencer line” identifies one pitched part."}
+{"item": "Q0260", "choice": "B", "confidence": 4, "reason": "“crowd cheer” identifies a collective vocal reaction."}
+{"item": "Q0261", "choice": "A", "confidence": 5, "reason": "“vacuum cleaner running” identifies a household appliance."}
+{"item": "Q0262", "choice": "A", "confidence": 5, "reason": "“Early morning recording of a place” frames the bay and wind as a location ambience."}
+{"item": "Q0263", "choice": "A", "confidence": 5, "reason": "“real organ slow rotary” identifies a sampled organ."}
+{"item": "Q0264", "choice": "B", "confidence": 5, "reason": "“Constant screeching calls from an Eclectus Parrot” identifies one animal as the subject."}
+{"item": "Q0265", "choice": "B", "confidence": 5, "reason": "“microwave being set and started” identifies a kitchen appliance."}
+{"item": "Q0266", "choice": "B", "confidence": 5, "reason": "“General festival atmosphere” frames distant stages and passing crowds as an outdoor environment."}
+{"item": "Q0267", "choice": "B", "confidence": 5, "reason": "“A guanaco (kind of patagonian llama) calling” identifies a specific animal vocalization."}
+{"item": "Q0268", "choice": "B", "confidence": 5, "reason": "“door to a Southwest British commuter train opening” identifies a vehicle component."}
+{"item": "Q0269", "choice": "B", "confidence": 5, "reason": "“back inside a waiting room” identifies the destination as an enclosed room."}
+{"item": "Q0270", "choice": "B", "confidence": 5, "reason": "“processed with granular synthesis” identifies experimental vocal transformation."}
+{"item": "Q0271", "choice": "A", "confidence": 5, "reason": "“shot glasses clinking together” identifies an isolated object event."}
+{"item": "Q0272", "choice": "A", "confidence": 5, "reason": "“online radio tunner” identifies indirectly received speech."}
+{"item": "Q0273", "choice": "both", "confidence": 4, "reason": "“Pitch curves applied to a melody played with the keys of a mobile phone” supports both a single-source tune and experimental processing."}
+{"item": "Q0274", "choice": "B", "confidence": 5, "reason": "“arpeggiated loop” identifies a pitched instrumental sequence."}
+{"item": "Q0275", "choice": "B", "confidence": 5, "reason": "“Thud bass followed by some Latin percussions” identifies multiple musical parts."}
+{"item": "Q0276", "choice": "A", "confidence": 5, "reason": "“beat + bass” identifies percussion plus accompaniment."}
+{"item": "Q0277", "choice": "A", "confidence": 5, "reason": "“shopping mall (Regent Arcade Adelaide)” identifies an enclosed shopping space."}
+{"item": "Q0278", "choice": "B", "confidence": 5, "reason": "“Synth loop” identifies one featured instrument."}
+{"item": "Q0279", "choice": "A", "confidence": 4, "reason": "“anvil tapped on the horn once with a hammer” identifies a workshop tool impact."}
+{"item": "Q0280", "choice": "A", "confidence": 5, "reason": "“Shoppers in conversation, market ambience in background” explicitly identifies the foreground voices."}
+{"item": "Q0281", "choice": "B", "confidence": 4, "reason": "“2 slow arpeggios” describes a short played passage on one harp."}
+{"item": "Q0282", "choice": "A", "confidence": 5, "reason": "“Zipping and unzipping a bag” identifies a handled object."}
+{"item": "Q0283", "choice": "B", "confidence": 5, "reason": "“grand,piano,steinway” identifies an acoustic keyboard sample."}
+{"item": "Q0284", "choice": "B", "confidence": 5, "reason": "“general ambience of a train compartment” identifies an enclosed passenger space."}
+{"item": "Q0285", "choice": "B", "confidence": 4, "reason": "“I crazy? Me?” identifies words delivered by a single speaker alongside laughter."}
+{"item": "Q0286", "choice": "B", "confidence": 5, "reason": "“Birds and light wind in the bush” describes a habitat with several sources."}
+{"item": "Q0287", "choice": "A", "confidence": 5, "reason": "“Recorded by mouth” identifies a direct recording of the spoken word."}
+{"item": "Q0288", "choice": "A", "confidence": 5, "reason": "“trumpet extended techniques” identifies a wind instrument sample."}
+{"item": "Q0289", "choice": "neither", "confidence": 3, "reason": "“Yelling for someone to catch a ball” describes a directed shout without clear dialogue or city ambience."}
+{"item": "Q0290", "choice": "A", "confidence": 4, "reason": "“motorbike, water. At Noryangjin Fish Market” suggests a public market scene."}
+{"item": "Q0291", "choice": "A", "confidence": 5, "reason": "“home made soft-synth patch” identifies a synthesized instrument."}
+{"item": "Q0292", "choice": "B", "confidence": 5, "reason": "“elektron sfx60's FM DYN machine” identifies the electronic instrument producing the note."}
+{"item": "Q0293", "choice": "B", "confidence": 5, "reason": "“Monologue” identifies one person speaking."}
+{"item": "Q0294", "choice": "A", "confidence": 5, "reason": "“Crash3_Low” identifies a specific cymbal sample."}
+{"item": "Q0295", "choice": "A", "confidence": 5, "reason": "“eruption of Mt. St. Helens” identifies a specific explosive natural event."}
+{"item": "Q0296", "choice": "B", "confidence": 5, "reason": "“Darkscape” frames the reverberant drone as a synthesized ambience."}
+{"item": "Q0297", "choice": "B", "confidence": 5, "reason": "“usual hubbub of the street” places the solo accordionist in an urban scene."}
+{"item": "Q0298", "choice": "A", "confidence": 5, "reason": "“crowd awwing and applauding” identifies collective nonspeech actions."}
+{"item": "Q0299", "choice": "A", "confidence": 5, "reason": "“sounds a little like a spaceship landing” identifies a designed sci-fi effect."}
+{"item": "Q0300", "choice": "A", "confidence": 5, "reason": "“concrete,dada,experimental” frames the mixed snippets as an experimental collage."}
+{"item": "Q0301", "choice": "B", "confidence": 5, "reason": "“people around a table conversing in Spanish” explicitly identifies conversation."}
+{"item": "Q0302", "choice": "A", "confidence": 5, "reason": "“cut up and stretched” identifies experimental editing of the layered material."}
+{"item": "Q0303", "choice": "A", "confidence": 5, "reason": "“loop created with the Waldorf Attack VST Drum Synth” identifies a percussion passage."}
+{"item": "Q0304", "choice": "A", "confidence": 4, "reason": "“bus,engine” identifies the vehicle as the sound source."}
+{"item": "Q0305", "choice": "B", "confidence": 4, "reason": "“Blackcap sings beautifully while dogs bark at some distance” places multiple animals within one spring soundscape."}
+{"item": "Q0306", "choice": "A", "confidence": 4, "reason": "“crunchy metallic footsteps” identifies a foreground human action."}
+{"item": "Q0307", "choice": "B", "confidence": 4, "reason": "“short vocal sample I made of my Horrorcore lyrics” identifies words processed with delay."}
+{"item": "Q0308", "choice": "B", "confidence": 5, "reason": "“Breathing harder and faster” identifies a bodily sound."}
+{"item": "Q0309", "choice": "B", "confidence": 5, "reason": "“4 bar Acoustic Guitar riff” identifies a solo musical passage."}
+{"item": "Q0310", "choice": "B", "confidence": 3, "reason": "“ambient,multisample,organ,pad,soundscape,space” supports an ambient synthetic texture from a sustained keyed sample."}
+{"item": "Q0311", "choice": "A", "confidence": 5, "reason": "“boat sails in the wind” identifies a vessel component."}
+{"item": "Q0312", "choice": "A", "confidence": 4, "reason": "“Wing flaps for a game” identifies a deliberately designed game effect."}
+{"item": "Q0313", "choice": "A", "confidence": 4, "reason": "“manipulations of real drums layered with synth drums” identifies electronically constructed drum samples."}
+{"item": "Q0314", "choice": "neither", "confidence": 4, "reason": "“explosions,fx,gun” describes battle effects without a percussion performance or clear machine event."}
+{"item": "Q0315", "choice": "A", "confidence": 5, "reason": "“Field of spread instrumental grains” identifies an experimental texture."}
+{"item": "Q0316", "choice": "B", "confidence": 4, "reason": "“radio,speech” identifies the speech clip as an indirect recording."}
+{"item": "Q0317", "choice": "neither", "confidence": 4, "reason": "“Wall Street Announcement” identifies an announcement as the subject."}
+{"item": "Q0318", "choice": "A", "confidence": 4, "reason": "“gust” suggests a specific wind event."}
+{"item": "Q0319", "choice": "B", "confidence": 4, "reason": "“recorded in a thunderstorm” frames the succession of thunder as a weather scene."}
+{"item": "Q0320", "choice": "neither", "confidence": 4, "reason": "“synth bass and drum roll” describes a mixed musical loop."}
+{"item": "Q0321", "choice": "A", "confidence": 5, "reason": "“traffic and people on a busy street” identifies urban ambience."}
+{"item": "Q0322", "choice": "A", "confidence": 5, "reason": "“finger-plucked Gretsch Electromatic” identifies a physical string instrument."}
+{"item": "Q0323", "choice": "B", "confidence": 5, "reason": "“Wooden tap against high-pitched glass bowl” identifies two ordinary struck objects."}
+{"item": "Q0324", "choice": "A", "confidence": 3, "reason": "“also added some more regular electronic drumsounds” suggests a combination of stab parts and drums."}
+{"item": "Q0325", "choice": "A", "confidence": 5, "reason": "“Sounds of power drill” identifies powered machinery."}
+{"item": "Q0326", "choice": "B", "confidence": 5, "reason": "“a large crowd talking amongst themselves” identifies collective speech."}
+{"item": "Q0327", "choice": "A", "confidence": 4, "reason": "“electro,electronic,kick” suggests an electronic kick sample."}
+{"item": "Q0328", "choice": "B", "confidence": 5, "reason": "“A tube train arrives and leaves” identifies the train as the focal event."}
+{"item": "Q0329", "choice": "A", "confidence": 5, "reason": "“running truck engine” identifies a vehicle source."}
+{"item": "Q0330", "choice": "B", "confidence": 3, "reason": "“Slide guitar in 'E'” suggests a solo blues phrase in a named key."}
+{"item": "Q0331", "choice": "neither", "confidence": 5, "reason": "“some guys singing along” identifies group singing."}
+{"item": "Q0332", "choice": "A", "confidence": 5, "reason": "“voices and air conditioning” describes the mixed indoor library ambience."}
+{"item": "Q0333", "choice": "B", "confidence": 5, "reason": "“entry hall of the Museum” identifies the enclosed recording space."}
+{"item": "Q0334", "choice": "A", "confidence": 5, "reason": "“techno tune i made with es1, albino, stylus, beast” identifies a composition made with several sound sources."}
+{"item": "Q0335", "choice": "B", "confidence": 5, "reason": "“sizeable fen, meadows and marsh area” identifies a coastal habitat with multiple species."}
+{"item": "Q0336", "choice": "B", "confidence": 3, "reason": "“rhythmic loop” and the bell-like sounds suggest tuned percussion."}
+{"item": "Q0337", "choice": "A", "confidence": 5, "reason": "“2 childrens talking” identifies a conversation."}
+{"item": "Q0338", "choice": "A", "confidence": 5, "reason": "“a freight train headed South out of Portland's industrial area passes by” identifies a specific vehicle event."}
+{"item": "Q0339", "choice": "A", "confidence": 5, "reason": "“An experiment to see how many sounds I could make” explicitly describes experimental manipulation."}
+{"item": "Q0340", "choice": "A", "confidence": 5, "reason": "“on the sidewalk, waiting for the gate of the market to be opened” places vendors and traffic on a city street."}
+{"item": "Q0341", "choice": "A", "confidence": 5, "reason": "“up on a hill in the forest” identifies a woodland environment."}
+{"item": "Q0342", "choice": "A", "confidence": 4, "reason": "“aircraft” identifies the vehicle involved in the firing."}
+{"item": "Q0343", "choice": "A", "confidence": 5, "reason": "“as read by eSpeak voice synthesis software” identifies text-to-speech."}
+{"item": "Q0344", "choice": "A", "confidence": 4, "reason": "“Varying Maniacal Laughter” identifies the human action beneath the echo."}
+{"item": "Q0345", "choice": "B", "confidence": 5, "reason": "“radio” and the remix description point to indirect or processed speech."}
+{"item": "Q0346", "choice": "A", "confidence": 4, "reason": "“fragment of voice echoes four times” describes a manipulated audio fragment."}
+{"item": "Q0347", "choice": "B", "confidence": 5, "reason": "“speech synthesized vocalizations (without glitches)” identifies synthesized voice."}
+{"item": "Q0348", "choice": "A", "confidence": 5, "reason": "“overdriving, short circuiting, bending” identifies experimental recording techniques."}
+{"item": "Q0349", "choice": "A", "confidence": 5, "reason": "“chromatic key assignment covering a complete MIDI keyboard” identifies a pitched electronic multisample."}
+{"item": "Q0350", "choice": "A", "confidence": 5, "reason": "“drums,break,heavy” identifies a percussion break."}
+{"item": "Q0351", "choice": "A", "confidence": 5, "reason": "“oh no !” identifies words spoken by the recordist."}
+{"item": "Q0352", "choice": "A", "confidence": 5, "reason": "“Pearl brass piccolo snare drum” identifies acoustic percussion."}
+{"item": "Q0353", "choice": "A", "confidence": 5, "reason": "“Many -tourist guides- wait and talk” identifies several people talking."}
+{"item": "Q0354", "choice": "A", "confidence": 4, "reason": "“door open and close” identifies a door and lock being operated."}
+{"item": "Q0355", "choice": "both", "confidence": 2, "reason": "“Electronic loop (130 bpm)” provides no clear evidence about the number of instruments."}
+{"item": "Q0356", "choice": "A", "confidence": 5, "reason": "“metal blind” identifies a building fitting as the focal object."}
+{"item": "Q0357", "choice": "B", "confidence": 5, "reason": "“Mixture of oohs and cheers” identifies the crowd's vocal reactions."}
+{"item": "Q0358", "choice": "A", "confidence": 5, "reason": "“Hammering nails into wall” identifies a manual tool action."}
+{"item": "Q0359", "choice": "A", "confidence": 5, "reason": "“restaurant,indoor,Bologna,soundscape” explicitly identifies an indoor ambience."}
+{"item": "Q0360", "choice": "A", "confidence": 5, "reason": "“machine destroying rocks” identifies the focal machinery."}
+{"item": "Q0361", "choice": "A", "confidence": 5, "reason": "“Metal scrapes on sand paper” identifies a physical object action."}
+{"item": "Q0362", "choice": "A", "confidence": 5, "reason": "“people chattering, the sound of the room, and a woman blowing her nose” describes a mixed indoor environment."}
+{"item": "Q0363", "choice": "A", "confidence": 5, "reason": "“spoonbills flapping their wings” identifies animal movement."}
+{"item": "Q0364", "choice": "B", "confidence": 5, "reason": "“Opening and closing a sliding door” identifies a household object."}
+{"item": "Q0365", "choice": "B", "confidence": 5, "reason": "“walked along Danforth Avenue” identifies an outdoor city setting."}
+{"item": "Q0366", "choice": "A", "confidence": 4, "reason": "“departure signal” identifies a notification cue."}
+{"item": "Q0367", "choice": "neither", "confidence": 4, "reason": "“a old guy from morocco singing” describes solo singing as the focus."}
+{"item": "Q0368", "choice": "B", "confidence": 5, "reason": "“catalan,male,speech” identifies a man speaking."}
+{"item": "Q0369", "choice": "A", "confidence": 4, "reason": "“His vision about world society sounds VERY CLEAR” makes the interviewee's speech the focus."}
+{"item": "Q0370", "choice": "B", "confidence": 5, "reason": "“beat with claps and TR909” identifies a percussion passage."}
+{"item": "Q0371", "choice": "B", "confidence": 5, "reason": "“Everyone shouting \"BONSAI\"” identifies a group speaking specific words."}
+{"item": "Q0372", "choice": "A", "confidence": 5, "reason": "“automated station announcement” identifies indirect speech."}
+{"item": "Q0373", "choice": "B", "confidence": 5, "reason": "“6 knocks on wood” identifies repeated object impacts."}
+{"item": "Q0374", "choice": "both", "confidence": 4, "reason": "“Band in the street” supports both an ensemble performance and a city scene with talking and applause."}
+{"item": "Q0375", "choice": "B", "confidence": 4, "reason": "“yamaha CS40M analogue” identifies an analog synth sample."}
+{"item": "Q0376", "choice": "A", "confidence": 5, "reason": "“eight bar techno drum loop” explicitly identifies a percussion passage."}
+{"item": "Q0377", "choice": "A", "confidence": 5, "reason": "“sample of a Viola” identifies a string instrument sample."}
+{"item": "Q0378", "choice": "A", "confidence": 5, "reason": "“Passenger-train coming from the right and passing over junction” identifies a single vehicle movement."}
+{"item": "Q0379", "choice": "A", "confidence": 5, "reason": "“acoustic,button,press,real” identifies a physical switch."}
+{"item": "Q0380", "choice": "A", "confidence": 5, "reason": "“streetnoise” places the construction sounds in an urban environment."}
+{"item": "Q0381", "choice": "A", "confidence": 5, "reason": "“those sparrows came in handy” identifies the birds used as recording subjects."}
+{"item": "Q0382", "choice": "B", "confidence": 4, "reason": "“recording of a blackbird” identifies the bird as the focus."}
+{"item": "Q0383", "choice": "A", "confidence": 4, "reason": "“Drops on paper” identifies discrete water impacts."}
+{"item": "Q0384", "choice": "B", "confidence": 5, "reason": "“wind in the grass with some geese flying overhead” describes multiple natural sources."}
+{"item": "Q0385", "choice": "A", "confidence": 4, "reason": "“annonce en avion” identifies an in-flight announcement."}
+{"item": "Q0386", "choice": "A", "confidence": 5, "reason": "“some 'modified' timpani hits” identifies sampled drum articulations."}
+{"item": "Q0387", "choice": "B", "confidence": 5, "reason": "“piano note sounds” identifies recorded acoustic piano notes."}
+{"item": "Q0388", "choice": "both", "confidence": 2, "reason": "“synth,dance,techno,club” describes electronic music with unclear instrumentation."}
+{"item": "Q0389", "choice": "A", "confidence": 3, "reason": "“firework,bang” identifies the rocket event amid the yelling."}
+{"item": "Q0390", "choice": "A", "confidence": 4, "reason": "“washing machine initial phase” identifies a household appliance."}
+{"item": "Q0391", "choice": "A", "confidence": 4, "reason": "“tuning/warm-up by the jazz band” identifies an ensemble playing in a gym."}
+{"item": "Q0392", "choice": "B", "confidence": 3, "reason": "“Drumbeats (Melodic)” identifies a beat with limited evidence for additional instruments."}
+{"item": "Q0393", "choice": "A", "confidence": 4, "reason": "“this is a pavoreal” singles out the bird as the subject."}
+{"item": "Q0394", "choice": "A", "confidence": 5, "reason": "“used as a bass or lead sound” identifies a pitched synth multisample."}
+{"item": "Q0395", "choice": "B", "confidence": 4, "reason": "“electric guitar certainly not the best sample” identifies a sampled string instrument."}
+{"item": "Q0396", "choice": "A", "confidence": 5, "reason": "“Stonesaw cutting rooftiles” identifies powered machinery."}
+{"item": "Q0397", "choice": "B", "confidence": 5, "reason": "“professional orchestral wooden ratchet percussion instrument” identifies sampled percussion."}
+{"item": "Q0398", "choice": "neither", "confidence": 5, "reason": "“Colorguard girls sing” identifies group singing."}
+{"item": "Q0399", "choice": "A", "confidence": 5, "reason": "“speech synthesized vocalizations (without glitches)” identifies a synthetic voice."}
+{"item": "Q0400", "choice": "B", "confidence": 5, "reason": "“Recording of Williams Time Fantasy pinball machine” identifies a physical machine as the source."}
+{"item": "Q0401", "choice": "B", "confidence": 3, "reason": "“recorded on the contry-side close to Galway” frames the spring birds as a rural field recording."}
+{"item": "Q0402", "choice": "B", "confidence": 5, "reason": "“I ended up laughing this way” identifies a performed human laugh."}
+{"item": "Q0403", "choice": "B", "confidence": 5, "reason": "“spoken by a child's educational toy” identifies a synthetic voice."}
+{"item": "Q0404", "choice": "B", "confidence": 4, "reason": "“She is laughing” describes a performed laugh without stated processing."}
+{"item": "Q0405", "choice": "A", "confidence": 5, "reason": "“walking through into and through a shopping mall” identifies the main enclosed space."}
+{"item": "Q0406", "choice": "A", "confidence": 4, "reason": "“Audience yelling” identifies multiple voices."}
+{"item": "Q0407", "choice": "B", "confidence": 5, "reason": "“announcement in Berlin underground” identifies transmitted speech."}
+{"item": "Q0408", "choice": "neither", "confidence": 4, "reason": "“children singing song” identifies group singing without named accompaniment."}
+{"item": "Q0409", "choice": "B", "confidence": 4, "reason": "“viewing area at the top of St Vitus Cathedral” locates mixed visitor activity at an urban landmark."}
+{"item": "Q0410", "choice": "neither", "confidence": 3, "reason": "“chip tune like collection of comptuer generated sound organized into loops” suggests electronic music without identifying a drum passage or experimental manipulation."}
+{"item": "Q0411", "choice": "A", "confidence": 4, "reason": "“frogs and insects at night” describes a mixed nocturnal habitat."}
+{"item": "Q0412", "choice": "B", "confidence": 5, "reason": "“in the Museum of Modern Art” identifies an indoor recording."}
+{"item": "Q0413", "choice": "B", "confidence": 3, "reason": "“p_garage” and the ambience tag suggest a built environment."}
+{"item": "Q0414", "choice": "A", "confidence": 5, "reason": "“variety of birds, and you can hear the wind high up in the tree tops” describes a natural habitat."}
+{"item": "Q0415", "choice": "A", "confidence": 3, "reason": "“short 30 sec techno clip” suggests a tune with no specific indication of solo drums."}
+{"item": "Q0416", "choice": "both", "confidence": 2, "reason": "“melody” identifies musical material but leaves its instrumentation unclear."}
+{"item": "Q0417", "choice": "A", "confidence": 5, "reason": "“talking people, noise made by passing by cars” describes a mixed parking area scene."}
+{"item": "Q0418", "choice": "A", "confidence": 5, "reason": "“cutlery in a Tupperware box” identifies handled household objects."}
+{"item": "Q0419", "choice": "A", "confidence": 5, "reason": "“me trying to reply the sound of a cat laughing” identifies a human performing the imitation."}
+{"item": "Q0420", "choice": "B", "confidence": 5, "reason": "“Piano, choir and triangle” identifies multiple musical parts."}
+{"item": "Q0421", "choice": "A", "confidence": 5, "reason": "“various LFOs controlling filter and pitch” identifies experimental vocal manipulation."}
+{"item": "Q0422", "choice": "A", "confidence": 4, "reason": "“general bar/restaurant ambiance” frames the chatter as indoor ambience."}
+{"item": "Q0423", "choice": "A", "confidence": 5, "reason": "“old time radio” identifies an indirect voice source."}
+{"item": "Q0424", "choice": "B", "confidence": 5, "reason": "“Kids are laughing” identifies the human reaction."}
+{"item": "Q0425", "choice": "A", "confidence": 5, "reason": "“employees scuttle around cleaning” describes an activity within the restaurant."}
+{"item": "Q0426", "choice": "both", "confidence": 4, "reason": "“Engine from a mini truck, motorbike and traffic” gives evidence for both vehicle engines and the traffic scene."}
+{"item": "Q0427", "choice": "A", "confidence": 5, "reason": "“Squeezing a sponge in a sink” identifies a handled household object."}
+{"item": "Q0428", "choice": "both", "confidence": 5, "reason": "“Crowd talking and singing around a brass band doing a street performance” directly supports both an ensemble and a city scene."}
+{"item": "Q0429", "choice": "B", "confidence": 5, "reason": "“speech voice talking in catalan” identifies a single speaker."}
+{"item": "Q0430", "choice": "B", "confidence": 5, "reason": "“Hammer on Metal” identifies a specific tool impact."}
+{"item": "Q0431", "choice": "A", "confidence": 5, "reason": "“kids shouting while playing” places the birds within a public playground."}
+{"item": "Q0432", "choice": "B", "confidence": 5, "reason": "“basic synthesized kick” identifies an electronically generated sample."}
+{"item": "Q0433", "choice": "neither", "confidence": 2, "reason": "“middle void or block” gives no recognizable experimental technique or instrument source."}
+{"item": "Q0434", "choice": "B", "confidence": 5, "reason": "“1 bar loop at approx 134 BPM” describes a sequenced passage on one synth."}
+{"item": "Q0435", "choice": "A", "confidence": 5, "reason": "“girl laughing” identifies a foreground human action."}
+{"item": "Q0436", "choice": "B", "confidence": 5, "reason": "“Melodic Snippets from recordings of me playing” identifies a solo instrumental passage."}
+{"item": "Q0437", "choice": "A", "confidence": 4, "reason": "“Bathroom sink, short burst of tap water” identifies the household fixture producing the sound."}
+{"item": "Q0438", "choice": "B", "confidence": 4, "reason": "“in a Berlin metro” suggests an enclosed passenger environment."}
+{"item": "Q0439", "choice": "B", "confidence": 5, "reason": "“processed that sound using Buffre, a beat repeater” describes manipulation of an unusual sculpture recording."}
+{"item": "Q0440", "choice": "A", "confidence": 3, "reason": "“also added some more regular electronic drumsounds” suggests stabs and percussion as separate parts."}
+{"item": "Q0441", "choice": "A", "confidence": 5, "reason": "“customer service announcement in Liverpool Station” identifies indirect speech."}
+{"item": "Q0442", "choice": "B", "confidence": 5, "reason": "“Ambient bar noise” frames conversations and games as an indoor environment."}
+{"item": "Q0443", "choice": "A", "confidence": 5, "reason": "“tram,atmospheric,town” places the horses among urban sources."}
+{"item": "Q0444", "choice": "A", "confidence": 5, "reason": "“In the lobby of the Museum” locates the recording indoors."}
+{"item": "Q0445", "choice": "B", "confidence": 5, "reason": "“Vacuum cleaner in action” identifies a household appliance."}
+{"item": "Q0446", "choice": "B", "confidence": 5, "reason": "“classical acoustic guitar” identifies a sampled string instrument."}
+{"item": "Q0447", "choice": "B", "confidence": 5, "reason": "“A horse running” identifies animal movement."}
+{"item": "Q0448", "choice": "A", "confidence": 5, "reason": "“a convolution” identifies experimental combination of a scream and drum loop."}
+{"item": "Q0449", "choice": "B", "confidence": 5, "reason": "“noise of tram marching” identifies the particular vehicle event."}
+{"item": "Q0450", "choice": "B", "confidence": 5, "reason": "“wind,grass,ortf,grassland,crickets” describes a meadow environment with insects."}
+{"item": "Q0451", "choice": "B", "confidence": 4, "reason": "“sustained major chord with dynamic filter sweep” identifies one chordal synth part."}
+{"item": "Q0452", "choice": "B", "confidence": 5, "reason": "“Birds singing in the wood” identifies a woodland setting."}
+{"item": "Q0453", "choice": "both", "confidence": 2, "reason": "“sydney's double bay” names a coastal city location without identifying the audible setting."}
+{"item": "Q0454", "choice": "A", "confidence": 4, "reason": "“one microphone is facing the rainpipe, the other the roof” focuses on rainfall striking specific surfaces."}
+{"item": "Q0455", "choice": "A", "confidence": 5, "reason": "“made by pure error of the instrument itself” identifies an unusual broken-keyboard recording."}
+{"item": "Q0456", "choice": "B", "confidence": 5, "reason": "“4/4 beat 120bpm” identifies a rhythmic drum passage."}
+{"item": "Q0457", "choice": "A", "confidence": 5, "reason": "“experimental,sound-trip,vocal,breath” identifies an experimental vocal effect."}
+{"item": "Q0458", "choice": "B", "confidence": 5, "reason": "“tree while it's being moved by the wind” identifies a natural event."}
+{"item": "Q0459", "choice": "A", "confidence": 5, "reason": "“I don't know what animals make these noises” identifies the focal sounds as animal-derived."}
+{"item": "Q0460", "choice": "neither", "confidence": 4, "reason": "“sings while people laugh in the background” describes a vocalist in a bar."}
+{"item": "Q0461", "choice": "B", "confidence": 5, "reason": "“engine,industry,machine,ventilator” identifies industrial ventilation machinery."}
+{"item": "Q0462", "choice": "B", "confidence": 4, "reason": "“Pad,Drone,Looping,Cinematic” suggests a layered synthetic atmosphere."}
+{"item": "Q0463", "choice": "A", "confidence": 5, "reason": "“another giggle” identifies a human vocal action."}
+{"item": "Q0464", "choice": "B", "confidence": 4, "reason": "“gibberish,backwards,speech,reversed” suggests experimental transformation into a creature effect."}
+{"item": "Q0465", "choice": "B", "confidence": 4, "reason": "“rock scraping on marble” identifies stone friction."}
+{"item": "Q0466", "choice": "A", "confidence": 5, "reason": "“ambience,outdoor,field-recording” frames the parade as a public street scene."}
+{"item": "Q0467", "choice": "B", "confidence": 5, "reason": "“digital,synthesised” identifies an electronic keyboard sound."}
+{"item": "Q0468", "choice": "neither", "confidence": 5, "reason": "“An alarm clock rings” identifies an everyday household object."}
+{"item": "Q0469", "choice": "A", "confidence": 5, "reason": "“overdriving, short circuiting, bending” identifies experimental circuit manipulation."}
+{"item": "Q0470", "choice": "B", "confidence": 5, "reason": "“hand powered high pruning saw” identifies a manual tool."}
+{"item": "Q0471", "choice": "B", "confidence": 5, "reason": "“Calls and movement from Guira Cuckoos” identifies the focal animals."}
+{"item": "Q0472", "choice": "A", "confidence": 5, "reason": "“Harp - B1” identifies a string instrument note."}
+{"item": "Q0473", "choice": "A", "confidence": 5, "reason": "“a pig rooting around, chewing” identifies the foreground animal action."}
+{"item": "Q0474", "choice": "both", "confidence": 4, "reason": "“glitch when the battery was low” identifies an unusual recording of the toy's synthetic speech."}
+{"item": "Q0475", "choice": "B", "confidence": 5, "reason": "“a tractor working in the field” identifies a vehicle engine approaching."}
+{"item": "Q0476", "choice": "A", "confidence": 5, "reason": "“Teens and crowd cheering” identifies a collective nonspeech reaction."}
+{"item": "Q0477", "choice": "B", "confidence": 5, "reason": "“Night time in a residential part of Tokyo” frames the crickets as a city ambience."}
+{"item": "Q0478", "choice": "B", "confidence": 4, "reason": "“a thunderstorm hit our city this evening” describes the weather scene of rain and thunder."}
+{"item": "Q0479", "choice": "B", "confidence": 4, "reason": "“traffic passing over the bridge” describes a roadway environment with multiple vehicles."}
+{"item": "Q0480", "choice": "B", "confidence": 5, "reason": "“vibraphone” identifies a pitched percussion instrument."}
+{"item": "Q0481", "choice": "B", "confidence": 3, "reason": "“Synth Loop 67 - (90 BPM)” and the layering description suggest a musical loop."}
+{"item": "Q0482", "choice": "B", "confidence": 5, "reason": "“Scattered curves of noisy tones” describes an experimental texture."}
+{"item": "Q0483", "choice": "both", "confidence": 4, "reason": "“synth,loop,drone-loop,ambient” supports both a musical pad loop and an artificial ambience."}
+{"item": "Q0484", "choice": "A", "confidence": 4, "reason": "“street acrobat performs a balancing act at the South Bank” places the speaker and onlookers in a street performance."}
+{"item": "Q0485", "choice": "B", "confidence": 5, "reason": "“Knocking on door” identifies the struck object."}
+{"item": "Q0486", "choice": "B", "confidence": 4, "reason": "“remix #3” and the de-essing description identify a processed countdown."}
+{"item": "Q0487", "choice": "B", "confidence": 4, "reason": "“drum,loop” identifies a percussion passage."}
+{"item": "Q0488", "choice": "B", "confidence": 5, "reason": "“spring soundscape of birds in deep woods” explicitly identifies a forest ambience."}
+{"item": "Q0489", "choice": "A", "confidence": 4, "reason": "“Bird manifesto” singles out a bird call."}
+{"item": "Q0490", "choice": "A", "confidence": 5, "reason": "“Ambient Piano Loop” identifies one featured instrument."}
+{"item": "Q0491", "choice": "A", "confidence": 5, "reason": "“acoustic-guitar,piano,synth” names multiple musical parts."}
+{"item": "Q0492", "choice": "A", "confidence": 5, "reason": "“acoustic,press,real,short,switch,button” identifies a physical button press."}
+{"item": "Q0493", "choice": "neither", "confidence": 3, "reason": "“Groove_FM8_E_125BPM” suggests a pitched synth loop without clear percussion or multiple parts."}
+{"item": "Q0494", "choice": "B", "confidence": 4, "reason": "“ambient” and the feedback and reverb description suggest a constructed atmosphere."}
+{"item": "Q0495", "choice": "B", "confidence": 5, "reason": "“high position of the mic” explains how the hall was captured as general crowd ambience."}
+{"item": "Q0496", "choice": "A", "confidence": 5, "reason": "“Close up recording of a bee” identifies the focal animal."}
+{"item": "Q0497", "choice": "A", "confidence": 5, "reason": "“finger being cracked” identifies a human bodily sound."}
+{"item": "Q0498", "choice": "B", "confidence": 5, "reason": "“impression,soundscape,synthesizer,ambient” identifies a composed artificial ambience."}
+{"item": "Q0499", "choice": "A", "confidence": 5, "reason": "“a woman's laughter, my chortling, the sound of a glass bottle” places the fire within a mixed indoor scene."}
+{"item": "Q0500", "choice": "A", "confidence": 5, "reason": "“Glitch Drum loop” identifies a percussion passage."}
+{"item": "Q0501", "choice": "A", "confidence": 4, "reason": "“starts up, accelerates, slows down” identifies the train's actions as the focus."}
+{"item": "Q0502", "choice": "A", "confidence": 5, "reason": "“Recorded at La Paz downtown” locates the roosters and traffic within a city."}
+{"item": "Q0503", "choice": "B", "confidence": 5, "reason": "“Change being dropped into a glass jar” identifies everyday object impacts."}
+{"item": "Q0504", "choice": "B", "confidence": 5, "reason": "“Atmospheric pad, drone, texture samples” identifies an artificial ambient texture."}
+{"item": "Q0505", "choice": "A", "confidence": 4, "reason": "“arpeggio,delay,phrase,piano,reverb” identifies a solo piano phrase."}
+{"item": "Q0506", "choice": "neither", "confidence": 4, "reason": "“beach megaphone announces in French” identifies a transmitted announcement as the focal source."}
+{"item": "Q0507", "choice": "A", "confidence": 5, "reason": "“voicemails that my kids left on my work phone” identifies indirectly recorded voices."}
+{"item": "Q0508", "choice": "B", "confidence": 5, "reason": "“pointed to the beach, the other to the forest” describes a coastal recording spanning beach and forest."}
+{"item": "Q0509", "choice": "B", "confidence": 5, "reason": "“large crowd and bells pealing during Christmas celebrations in Seville” describes a city celebration."}
+{"item": "Q0510", "choice": "B", "confidence": 5, "reason": "“Disposable Camera Forwarding film” identifies a handheld object in use."}
+{"item": "Q0511", "choice": "B", "confidence": 4, "reason": "“Soft mallet hitting a glass bowl” identifies a struck household object."}
+{"item": "Q0512", "choice": "A", "confidence": 5, "reason": "“Sampled in one session from my (now sold) 909” identifies a drum-machine sample."}
+{"item": "Q0513", "choice": "A", "confidence": 5, "reason": "“unknown parrot as it moves around in its cage” identifies the focal animal."}
+{"item": "Q0514", "choice": "B", "confidence": 5, "reason": "“One of the close strikes” identifies a discrete thunder event."}
+{"item": "Q0515", "choice": "A", "confidence": 5, "reason": "“gabber kicks” identifies a passage of electronic percussion."}
+{"item": "Q0516", "choice": "B", "confidence": 3, "reason": "“Percussive rhythm elements created with image synth” describes discrete designed sounds."}
+{"item": "Q0517", "choice": "A", "confidence": 4, "reason": "“wineglass” identifies the object producing the clink."}
+{"item": "Q0518", "choice": "A", "confidence": 5, "reason": "“at Alexanderplatz, Berlin” places competing performances in a city square."}
+{"item": "Q0519", "choice": "A", "confidence": 3, "reason": "“QnA with Kim” suggests an exchange between interviewer and respondent."}
+{"item": "Q0520", "choice": "A", "confidence": 5, "reason": "“Abstract Percussion Loop” identifies the musical function of the found sounds."}
+{"item": "Q0521", "choice": "A", "confidence": 5, "reason": "“One female laughing from the gut” identifies a human vocal reaction."}
+{"item": "Q0522", "choice": "A", "confidence": 5, "reason": "“Highly processed version” identifies experimental manipulation."}
+{"item": "Q0523", "choice": "B", "confidence": 5, "reason": "“Windows being broken with various objects” identifies object impacts."}
+{"item": "Q0524", "choice": "A", "confidence": 5, "reason": "“Noisy French bar” frames the voices as indoor ambience."}
+{"item": "Q0525", "choice": "A", "confidence": 3, "reason": "“exiting the subway” places much of the short recording within the station."}
+{"item": "Q0526", "choice": "B", "confidence": 5, "reason": "“waiters working in a kitchen” identifies a mixed indoor workplace."}
+{"item": "Q0527", "choice": "B", "confidence": 5, "reason": "“highway sounds with rain in the background” identifies a built outdoor environment."}
+{"item": "Q0528", "choice": "B", "confidence": 3, "reason": "“from one train station to another train station” suggests the recordist was inside a moving train."}
+{"item": "Q0529", "choice": "B", "confidence": 5, "reason": "“crowd,field-recording,street” places the festival in a public outdoor setting."}
+{"item": "Q0530", "choice": "B", "confidence": 4, "reason": "“a thai country road” identifies a human-built outdoor setting."}
+{"item": "Q0531", "choice": "B", "confidence": 4, "reason": "“Typing on a typical modern cellular” focuses on a phone being operated."}
+{"item": "Q0532", "choice": "B", "confidence": 5, "reason": "“Dubstep Bass” identifies a pitched rhythmic synth part."}
+{"item": "Q0533", "choice": "B", "confidence": 4, "reason": "“roadhumm_train” places sustained traffic within the wider outdoor ambience."}
+{"item": "Q0534", "choice": "B", "confidence": 5, "reason": "“instrument::trumpet” identifies a brass instrument sample."}
+{"item": "Q0535", "choice": "neither", "confidence": 3, "reason": "“multiple me shouting HEY!” describes one speaker overdubbed saying a word."}
+{"item": "Q0536", "choice": "B", "confidence": 5, "reason": "“Fx_Soundscapes from manipulating samples” explicitly identifies artificial ambience."}
+{"item": "Q0537", "choice": "A", "confidence": 5, "reason": "“Field recording near a hot spring” locates the ambience in a natural habitat."}
+{"item": "Q0538", "choice": "B", "confidence": 5, "reason": "“chromatic key assignment covering a complete MIDI keyboard” identifies an electronic instrument multisample."}
+{"item": "Q0539", "choice": "B", "confidence": 5, "reason": "“Synth melody” identifies one melodic part."}
+{"item": "Q0540", "choice": "B", "confidence": 4, "reason": "“Sounds from the kitchen” adds room activity to the restaurant voices."}
+{"item": "Q0541", "choice": "B", "confidence": 4, "reason": "“Violin,Snickerdoodle,Hop,Harmony,Pad,Chamber,Ensemble” supports an arranged string ensemble."}
+{"item": "Q0542", "choice": "B", "confidence": 5, "reason": "“Strange discordant voices” and the processed tag identify a manipulated vocal texture."}
+{"item": "Q0543", "choice": "B", "confidence": 4, "reason": "“mumble,voice,whisper,words,speech” identifies direct vocal delivery of puzzle words."}
+{"item": "Q0544", "choice": "neither", "confidence": 4, "reason": "“synth loop for techno music” suggests one pitched part without named drums or accompaniment."}
+{"item": "Q0545", "choice": "B", "confidence": 4, "reason": "“electric guitar” and the subsecond duration suggest a string instrument sample."}
+{"item": "Q0546", "choice": "B", "confidence": 5, "reason": "“sounds of a bat from my neighborhood” identifies the actual animal source."}
+{"item": "Q0547", "choice": "B", "confidence": 4, "reason": "“Evil laughter recorded for a production” identifies a performed laugh with added reverb."}
+{"item": "Q0548", "choice": "B", "confidence": 5, "reason": "“Cello Section - tremolo - A3” identifies a single sampled string articulation."}
+{"item": "Q0549", "choice": "B", "confidence": 4, "reason": "“Domestic Bee Hive” identifies one colony as the focal animal source."}
+{"item": "Q0550", "choice": "A", "confidence": 3, "reason": "“ticking sound taken from a big mounted, wooden wall clock” identifies a mechanical source."}
+{"item": "Q0551", "choice": "A", "confidence": 4, "reason": "“a single cicada on a tree, invisible but very loud” identifies the foreground insect."}
+{"item": "Q0552", "choice": "both", "confidence": 4, "reason": "“organ-like sound” supports a pitched solo sequence also described as a designed horror-game cue."}
+{"item": "Q0553", "choice": "B", "confidence": 5, "reason": "“instrument::cello” identifies a sampled string instrument."}
+{"item": "Q0554", "choice": "B", "confidence": 4, "reason": "“Sampled in Ableton using massive” identifies a keyed electronic bass sample with a rhythmic wobble."}
+{"item": "Q0555", "choice": "A", "confidence": 5, "reason": "“automated announcement recorded at Bobadilla station” identifies indirectly delivered speech."}
+{"item": "Q0556", "choice": "B", "confidence": 4, "reason": "“Short button click sound” suggests an interface effect."}
+{"item": "Q0557", "choice": "A", "confidence": 5, "reason": "“Synth Arpeggio” identifies a single pitched instrumental sequence."}
+{"item": "Q0558", "choice": "A", "confidence": 4, "reason": "“spectator's perspective” frames the voices as part of a stadium scene."}
+{"item": "Q0559", "choice": "B", "confidence": 5, "reason": "“speech,voice,warning” identifies the voice retained beneath the overdrive."}
+{"item": "Q0560", "choice": "A", "confidence": 5, "reason": "“hammer hammering workshop strike” identifies a manual tool impact."}
+{"item": "Q0561", "choice": "B", "confidence": 5, "reason": "“fire !” identifies a specific word spoken by the recordist."}
+{"item": "Q0562", "choice": "A", "confidence": 5, "reason": "“Instrumental sample of a Classical-Guitar” identifies a sampled string instrument."}
+{"item": "Q0563", "choice": "A", "confidence": 5, "reason": "“phoneme pronuciations” identifies spoken language sounds."}

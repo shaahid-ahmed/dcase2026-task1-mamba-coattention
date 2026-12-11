@@ -1,0 +1,155 @@
+[NOTE 2026-12-06 22:39:10]
+Phase 1b start: baseline VAL read (#1) and forced-gate branch reads (#2 audio w=1, #3 text w=0).
+[VAL #01] baseline                                 acc=80.60  d=+0.00pts  chg=0  edit=0 scalars | unedited fold-0 'both' head
+[VAL #02] read:gate_forced_audio(w=1)              acc=71.65  d=-8.96pts  chg=341  edit=? scalars | fused=fa (read-only probe, not a candidate)
+[VAL #03] read:gate_forced_text(w=0)               acc=71.88  d=-8.73pts  chg=349  edit=? scalars | fused=ft (read-only probe, not a candidate)
+[NOTE 2026-12-06 22:41:49]
+PHASE-1 HYPOTHESES (written before any edit; evals #1-#3 were read-only).
+Facts: train acc 96.4% / val 80.6%. Branch-only val: audio 71.7, text 71.9; oracle(a|t) 85.3. 340 val errors: 230 have BOTH branches wrong, 110 exactly one right, 0 both right.
+On one-right clips the head is right 76.9% (train: 91.8%); a 'more-confident-branch' rule would be right 71.8% -> head already beats confidence arbitration.
+Training used HATRDataset(aug=True, mask_pct=0.7): each branch has k~U{1..358} of 512 input dims zeroed, NOT rescaled. Under simulated masking all 20 BN layers
+match their running stats (var ratio 0.94-1.02); on clean inputs every BN runs 1.5-1.9x hot (mean shift 0.1-0.3 sd). Mean-field input scale s=0.65 (=E[keep]) restores
+downstream BN stats to 0.8-1.06x (train acc 96.1 vs 96.4).
+H1 (train/eval regime mismatch): un-rescaled input masking => eval activations run hot through every BN. Edit: mean-field rescale via input_norm buffers (s=E[keep]=0.649, a priori;
+   s=0.82 variance-matching alt). Prior full BN-reset (other direction of the same fix) was ~neutral on fold 0 -> expect small effect, sign unknown.
+H2 (held-out class-frequency miscalibration): val predicted/true ratios 0.72 (fx-v), 0.77 (fx-a), 0.79 (fx-el), 0.83 (is-e) ... 1.27 (ss-i), 1.29 (ss-s). Final biases uncorrelated with prior (r=0.13).
+   Edit: label-free equalisation of the 23 final biases so predicted marginals on UNLABELED val inputs match the train prior (val labels not used). Expect +0..0.5.
+H3 (arbitration): headroom from branch selection is at most 110 clips (6.3 pts) and the head already resolves 77%; prior gates failed. Low priority (<=3 evals).
+H4 (memorisation in low singular directions, LASER-style): rank reduction of selected layers may drop train-specific components. Low confidence.
+H5 (overfit readout): NCM / shrinkage-LDA readout of the 32-d bottleneck fit on TRAIN, blended with class_predictor.3. Low confidence (train features are overfit).
+H6 (ceiling): 68% of errors have both branches wrong, 49% of errors are within-group (ss-u<->ss-i, ss-n->fx-n, fx-v->ss-u, m-m->m-sp): embedding-level ambiguity
+   not fixable by re-wiring this head. Realistic target <= +1 pt; with ~57 candidate evals, Bonferroni alpha=0.05/57~9e-4 on val; any single val gain < ~+1.5 pts is within selection noise.
+Fitting policy: edits are fit on TRAIN or are label-free/a-priori; VAL labels are used only to score candidates (acc + per-class + McNemar vs baseline).
+[NOTE 2026-12-06 22:42:47]
+Step 1 (H1): input_norm mean-field rescale, s chosen a priori from the augmentation code (0.649) and from TRAIN variance matching (0.82).
+[VAL #04] H1:input_scale s=0.649                   acc=81.00  d=+0.40pts  chg=41  edit=2048 scalars | input_norm buffers of both branches <- equivalent of feeding s*x (train acc 0.9611)
+[VAL #05] H1:input_scale s=0.82                    acc=80.89  d=+0.29pts  chg=21  edit=2048 scalars | input_norm buffers of both branches <- equivalent of feeding s*x (train acc 0.9628)
+[NOTE 2026-12-06 22:43:02]
+Step 2 (H2): label-free final-bias equalisation (target = TRAIN class prior; statistics = softmax outputs on UNLABELED val inputs).
+[VAL #06] H2:equalise_bias on base                 acc=80.95  d=+0.34pts  chg=86  edit=23 scalars | class_predictor.3.bias += delta (label-free, |delta|max=1.318)
+[VAL #07] H2:equalise_bias on H1s0.649             acc=81.18  d=+0.57pts  chg=92  edit=2071 scalars | class_predictor.3.bias += delta (label-free, |delta|max=1.140)
+[NOTE 2026-12-06 22:44:16]
+Step 3: H1-alt BN recompute on clean TRAIN; H5 LDA readout (TRAIN-fit, shrink 0.5 and 0.1); H4 LASER on both input_projection.0 at 25% and 10% rank.
+[VAL #08] H1alt:bn_recompute_all(clean train)      acc=80.95  d=+0.34pts  chg=47  edit=21760 scalars | all 20 BN running_mean/var recomputed on clean TRAIN inputs, forward order
+[VAL #09] H5:LDA_readout shrink=0.5                acc=79.69  d=-0.91pts  chg=112  edit=759 scalars | class_predictor.3 weight+bias <- TRAIN-fit shrinkage LDA on 32-d bottleneck
+[VAL #10] H5:LDA_readout shrink=0.1                acc=80.26  d=-0.34pts  chg=111  edit=759 scalars | class_predictor.3 weight+bias <- TRAIN-fit shrinkage LDA on 32-d bottleneck
+[VAL #11] H4:LASER input_proj both rank=128        acc=80.72  d=+0.11pts  chg=14  edit=524288 scalars | both input_projection.0 weights -> best rank-128 approximation
+[VAL #12] H4:LASER input_proj both rank=51         acc=80.26  d=-0.34pts  chg=50  edit=524288 scalars | both input_projection.0 weights -> best rank-51 approximation
+[NOTE 2026-12-06 23:00:22]
+Step 4 (H1 mechanism check, pre-committed: s=0.649 remains the H1 candidate whatever these show): s=0.5, s=0.4 dose-response.
+[VAL #13] H1-dose:input_scale s=0.5                acc=81.12  d=+0.51pts  chg=65  edit=2048 scalars | dose-response check (train acc 0.9554)
+[VAL #14] H1-dose:input_scale s=0.4                acc=80.55  d=-0.06pts  chg=94  edit=2048 scalars | dose-response check (train acc 0.9469)
+[NOTE 2026-12-06 23:00:23]
+Step 4b (H1 attribution, pre-committed: candidate stays both-branch s=0.649): one branch rescaled at a time.
+[VAL #15] H1-attr:input_scale sa=0.649 st=1.0      acc=81.46  d=+0.86pts  chg=54  edit=1024 scalars | per-branch attribution of the H1 effect
+[VAL #16] H1-attr:input_scale sa=1.0 st=0.649      acc=80.43  d=-0.17pts  chg=33  edit=1024 scalars | per-branch attribution of the H1 effect
+[NOTE 2026-12-06 23:01:39]
+REVISED HYPOTHESIS H3' (after step 4; evals #4-#16 attribution on already-logged predictions): H1 gains come from re-weighting branches, not from
+regime matching. Baseline audio:text contribution ratio = 1.13 (||fa|| 14.2 vs ||ft|| 13.2, gate .512). Audio is the more memorised branch
+(TRAIN solo 86.1 vs 83.1) but equally accurate held-out (VAL 71.7 vs 71.9; VAL median margin 4.85 vs 3.87 -> audio over-confident).
+All H1 variants gain on text-right/audio-wrong clips and lose on audio-right/text-wrong clips (#15 sa=.649: +24/-1 vs +2/-12; new preds follow the
+text-only prediction 40/54). Prediction: a pure re-weighting toward text (gate-bias shift; or audio output scale) reproduces the gain without any
+input-regime change. Step 5 tests w_a in {0.482 (equal contributions, from TRAIN norms), 0.444 (= #15's contribution ratio 0.86), 0.40} and r=0.76.
+[VAL #17] H3':gate_shift w_a=0.482                 acc=80.83  d=+0.23pts  chg=25  edit=2 scalars | fusion.attention.2.bias += [-0.060,+0.060] (TRAIN mean gate 0.482)
+[VAL #18] H3':gate_shift w_a=0.444                 acc=81.35  d=+0.74pts  chg=56  edit=2 scalars | fusion.attention.2.bias += [-0.137,+0.137] (TRAIN mean gate 0.444)
+[VAL #19] H3':gate_shift w_a=0.4                   acc=81.12  d=+0.51pts  chg=84  edit=2 scalars | fusion.attention.2.bias += [-0.227,+0.227] (TRAIN mean gate 0.400)
+[VAL #20] H3':audio_output_scale r=0.76            acc=81.40  d=+0.80pts  chg=53  edit=256 scalars | audio output_norm weight+bias x0.76 (fa -> 0.76 fa; a/t contribution 1.13 -> 0.86)
+[NOTE 2026-12-06 23:03:20]
+Step 6: (a) H3' gate 0.444 + H2 equalise; (b) H3'' TRAIN-fit class-conditional gate circuit (one repurposed gate unit), kappa from TRAIN gate sd 0.05 / 0.10.
+[VAL #21] H3'+H2: gate w_a=0.444 + equalise_bias   acc=81.23  d=+0.63pts  chg=94  edit=25 scalars | gate bias shift (2) + final bias delta (23), |delta|max=1.274
+[VAL #22] H3'':class-cond gate sd=0.05             acc=81.52  d=+0.91pts  chg=52  edit=261 scalars | unit 77 of fusion.attention.0 repurposed (257) + W2[:,77] (2) + gate bias (2); kappa=0.53 TRAIN gate mean 0.444 sd 0.050
+[VAL #23] H3'':class-cond gate sd=0.1              acc=81.06  d=+0.46pts  chg=58  edit=261 scalars | unit 77 of fusion.attention.0 repurposed (257) + W2[:,77] (2) + gate bias (2); kappa=1.41 TRAIN gate mean 0.444 sd 0.100
+[NOTE 2026-12-06 23:04:40]
+Exploration stopped at 23/60 VAL evals: all gains are within VAL selection noise (best +0.91 pts, uncorrected McNemar p=0.020, Bonferroni over 23 evals ~0.46). Declaring 3 finals; test thresholds: Bonferroni alpha=0.05/3 per candidate. Phase-3 controls: 10 random same-size/same-type edits per candidate (C1: per-dim random-sign log-scale with identical |log s|; C2: same-norm random direction of the 2-scalar gate-bias edit; C3: random circuit direction (same norms) + same-norm random gate-bias direction; plus C3-secondary: random circuit with C3's own global shift), on VAL (logged as controls, not selection) and TEST, + unedited baseline.
+[DECLARE FINALS] {"C1_inputscale_s0.649": {"desc": "H1 (pre-registered, a priori s=E[keep]=0.649 from mask_pct=0.7 code): input_norm running_mean/=s, running_var=(rv+eps)/s^2-eps, both branches. 2048 buffer scalars (0 trainable params); 1 effective DOF.", "val_eval": 4, "file": "/private/tmp/claude-501/-Users-shaah-Documents-Fall2026-Machine-Lsitening-Project/8381d917-1e37-41d1-92b5-bc4b621fc650/scratchpad/exp6/final_C1_inputscale_s0.649.pt", "md5": "55ddd73a0948efba6e3f1f333b8c50ff", "edit": {"n_scalars_changed": 2048, "frac_of_all_float_scalars": 0.0002789706907780163, "n_total": 7341273, "tensors": {"audio_emb_extractor.input_norm.running_mean": 512, "audio_emb_extractor.input_norm.running_var": 512, "text_emb_extractor.input_norm.running_mean": 512, "text_emb_extractor.input_norm.running_var": 512}}, "n_trainable_changed": 0, "n_trainable_total": 7319513}, "C2_gateshift_wa0.444": {"desc": "H3' global re-weighting toward text: fusion.attention.2.bias += [D/2,-D/2], D set label-free so TRAIN mean audio gate = 0.444 (target taken from val eval #15's contribution ratio; selected among w_a in {.482,.444,.40}). 2 scalars; 1 effective DOF.", "val_eval": 18, "file": "/private/tmp/claude-501/-Users-shaah-Documents-Fall2026-Machine-Lsitening-Project/8381d917-1e37-41d1-92b5-bc4b621fc650/scratchpad/exp6/final_C2_gateshift_wa0.444.pt", "md5": "fddc9fbd593dddab63f34ff22a46218d", "edit": {"n_scalars_changed": 2, "frac_of_all_float_scalars": 2.7243231521290654e-07, "n_total": 7341273, "tensors": {"fusion.attention.2.bias": 2}}, "n_trainable_changed": 2, "n_trainable_total": 7319513}, "C3_condgate_sd0.05": {"desc": "H3'' = C2-style global shift (mean gate .444) + TRAIN-fit class-conditional arbitration circuit in repurposed (dead) gate unit 77 (fusion.attention.0.weight[77] 256, .bias[77] 1, fusion.attention.2.weight[:,77] 2, fusion.attention.2.bias 2 = 261 scalars); kappa set label-free (TRAIN gate sd 0.05). Best VAL of all 23 evals (winner's-curse risk).", "val_eval": 22, "file": "/private/tmp/claude-501/-Users-shaah-Documents-Fall2026-Machine-Lsitening-Project/8381d917-1e37-41d1-92b5-bc4b621fc650/scratchpad/exp6/final_C3_condgate_sd0.05.pt", "md5": "2eeb3488ce83f585e3df1fcafdd9fad5", "edit": {"n_scalars_changed": 261, "frac_of_all_float_scalars": 3.55524171352843e-05, "n_total": 7341273, "tensors": {"fusion.attention.0.weight": 256, "fusion.attention.0.bias": 1, "fusion.attention.2.weight": 2, "fusion.attention.2.bias": 2}}, "n_trainable_changed": 261, "n_trainable_total": 7319513}}
+[NOTE 2026-12-06 23:05:28]
+Phase 3 start: VAL controls (logged, not selection), then TEST: baseline once, each declared final once, 10 random controls each.
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed0          acc=80.83  d=+0.23pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed1          acc=80.32  d=-0.29pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed2          acc=79.52  d=-1.08pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed3          acc=80.09  d=-0.51pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed4          acc=80.21  d=-0.40pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed5          acc=80.21  d=-0.40pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed6          acc=79.69  d=-0.91pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed7          acc=80.26  d=-0.34pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed8          acc=80.15  d=-0.46pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C1_inputscale_s0.649:seed9          acc=79.75  d=-0.86pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed0          acc=80.72  d=+0.11pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed1          acc=81.18  d=+0.57pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed2          acc=81.12  d=+0.51pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed3          acc=80.49  d=-0.11pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed4          acc=79.81  d=-0.80pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed5          acc=79.86  d=-0.74pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed6          acc=81.06  d=+0.46pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed7          acc=80.60  d=+0.00pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed8          acc=81.23  d=+0.63pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C2_gateshift_wa0.444:seed9          acc=79.81  d=-0.80pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed0            acc=79.92  d=-0.68pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed1            acc=79.75  d=-0.86pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed2            acc=80.78  d=+0.17pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed3            acc=80.72  d=+0.11pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed4            acc=79.92  d=-0.68pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed5            acc=80.09  d=-0.51pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed6            acc=80.32  d=-0.29pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed7            acc=79.98  d=-0.63pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed8            acc=80.38  d=-0.23pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_condgate_sd0.05:seed9            acc=80.43  d=-0.17pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed0     acc=81.46  d=+0.86pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed1     acc=81.40  d=+0.80pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed2     acc=81.23  d=+0.63pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed3     acc=81.35  d=+0.74pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed4     acc=81.29  d=+0.68pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed5     acc=81.46  d=+0.86pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed6     acc=81.35  d=+0.74pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed7     acc=81.23  d=+0.63pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed8     acc=81.35  d=+0.74pts | random same-size/same-type edit
+[VAL-CTRL] ctrl:C3_secondary_circuit_only:seed9     acc=81.35  d=+0.74pts | random same-size/same-type edit
+[TEST_BASELINE] baseline                                 acc=79.52  d=+0.00pts | unedited
+[TEST_CANDIDATE] C1_inputscale_s0.649                     acc=79.56  d=+0.05pts | H1 (pre-registered, a priori s=E[keep]=0.649 from mask_pct=0.7 code): input_norm running_mean/=s, running_var=(rv+eps)/s
+[TEST_CANDIDATE] C2_gateshift_wa0.444                     acc=79.52  d=+0.00pts | H3' global re-weighting toward text: fusion.attention.2.bias += [D/2,-D/2], D set label-free so TRAIN mean audio gate = 
+[TEST_CANDIDATE] C3_condgate_sd0.05                       acc=79.56  d=+0.05pts | H3'' = C2-style global shift (mean gate .444) + TRAIN-fit class-conditional arbitration circuit in repurposed (dead) gat
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed0          acc=78.88  d=-0.64pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed1          acc=78.88  d=-0.64pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed2          acc=79.06  d=-0.46pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed3          acc=79.43  d=-0.09pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed4          acc=79.01  d=-0.50pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed5          acc=79.01  d=-0.50pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed6          acc=78.60  d=-0.91pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed7          acc=78.79  d=-0.73pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed8          acc=78.56  d=-0.96pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C1_inputscale_s0.649:seed9          acc=78.83  d=-0.68pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed0          acc=79.52  d=+0.00pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed1          acc=79.74  d=+0.23pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed2          acc=79.70  d=+0.18pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed3          acc=79.43  d=-0.09pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed4          acc=79.01  d=-0.50pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed5          acc=79.01  d=-0.50pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed6          acc=79.70  d=+0.18pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed7          acc=79.52  d=+0.00pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed8          acc=79.56  d=+0.05pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C2_gateshift_wa0.444:seed9          acc=78.88  d=-0.64pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed0            acc=79.06  d=-0.46pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed1            acc=78.83  d=-0.68pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed2            acc=79.38  d=-0.14pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed3            acc=79.38  d=-0.14pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed4            acc=79.11  d=-0.41pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed5            acc=79.24  d=-0.27pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed6            acc=79.38  d=-0.14pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed7            acc=79.20  d=-0.32pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed8            acc=79.43  d=-0.09pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_condgate_sd0.05:seed9            acc=79.43  d=-0.09pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed0     acc=79.47  d=-0.05pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed1     acc=79.52  d=+0.00pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed2     acc=79.52  d=+0.00pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed3     acc=79.38  d=-0.14pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed4     acc=79.56  d=+0.05pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed5     acc=79.38  d=-0.14pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed6     acc=79.52  d=+0.00pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed7     acc=79.61  d=+0.09pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed8     acc=79.47  d=-0.05pts | random same-size/same-type edit
+[TEST_CONTROL] ctrl:C3_secondary_circuit_only:seed9     acc=79.52  d=+0.00pts | random same-size/same-type edit
+[NOTE 2026-12-06 23:06:37]
+OUTCOME (phase 3): TEST baseline 79.52. C1 79.56 (+0.05, b/c 17/16, p=1.00); C2 79.52 (+0.00, 20/20, p=1.00); C3 79.56 (+0.05, 18/17, p=1.00).
+Random same-size controls on TEST: C1 -0.61+-0.23, C2 -0.11+-0.30, C3 -0.27+-0.19; C3-secondary (random circuit + C3's global shift): VAL +0.74+-0.08 but TEST -0.02+-0.07.
+=> NULL RESULT. VAL gains (+0.40..+0.91) did not transfer; the 'over-weighted audio branch' pattern was VAL-specific (or VAL noise amplified by selection).
+Cross-fold transfer was not tested (by protocol).

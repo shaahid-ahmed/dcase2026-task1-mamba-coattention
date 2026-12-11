@@ -1,0 +1,23 @@
+Blind weight-reading: command log
+Interpreter: "/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/.venv-bst/bin/python" -I <script>
+Working dir for scripts/outputs: .../scratchpad/agent_work2/   Data read: .../scratchpad/blind_pkg/model_{1,2,3}.npz only.
+
+s01_shapes.py      -> s01_out.txt   shapes/dtypes/summary stats of every array (all 3 models)
+s02_cross.py       -> s02_out.txt   elementwise corr between models (m1~m3, m2~m3, m1A~m1B, m2~m1 head)
+s03_inputbn.py     -> s03_out.txt   input-BN running stats: m1A vs m1B vs m2 (mean/var correlation, norms)
+s04_forward.py     -> s04_out.txt   activation / residual / head-activation hypotheses via BN-stat matching (diag Gaussian inputs)
+s05_spectra.py     -> s05_out.txt   SVD spectra, MP edge outliers, effective/stable rank, kurtosis
+s06_subspace.py    -> s06_out.txt   first-layer input-subspace overlaps across models/branches; layer-to-layer alignment
+s07_gate_head.py   -> s07_out.txt   gate layer (2x128) geometry, branch-output BN beta correlation, classifier geometry
+s08_classsim.py    -> s08_out.txt   23-class similarity structure, cross-model agreement, contiguous block tests
+s10_units.py       -> s10_out.txt   BN gamma/beta per layer, ReLU activity estimates
+net.py                              reconstructed forward pass (library)
+s09_calibrate.py   -> s09_out.txt   fit low-rank+diag input distribution on model_2 BN stats; held-out validation on model_1 branch A
+                                    (saves distA_from_m2.pt)
+s11_fusion.py      -> s11_out.txt   fit branch-B input dist; fusion/gate hypotheses vs post-fusion BN stats; output statistics
+                                    (saves distB_from_m1.pt, outs.pt)
+s12_branchspace.py -> s12_out.txt   branch A/B output-subspace sharing (128-d fused space)
+s13_variants.py    -> s13_out.txt   refits under architecture variants (head ReLUs, post-res ReLU, dropout rates)
+s14_outputs.py     -> s14_out.txt   logits at mean input, model_1 vs model_2 agreement, branch sensitivity, model_3 eval behaviour
+s15_rho.py         -> s15_out.txt   required per-sample branch correlation under softmax/sigmoid/sum gating; raw Gram overlap + permutation null
+s16_groups.py      -> s16_out.txt   coherence of hypothesised taxonomy groups; frequency-order test

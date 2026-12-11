@@ -1,0 +1,71 @@
+{
+ "control": {
+  "dataset_label": 0.789,
+  "other": 0.137,
+  "both": 0.068,
+  "neither": 0.006,
+  "n": 161
+ },
+ "control | annot_conf<=3": {
+  "dataset_label": 0.727,
+  "other": 0.182,
+  "both": 0.073,
+  "neither": 0.018,
+  "n": 55
+ },
+ "control | annot_conf>=4": {
+  "dataset_label": 0.821,
+  "other": 0.113,
+  "both": 0.066,
+  "neither": 0.0,
+  "n": 106
+ },
+ "control | heldout_p<0.8": {
+  "dataset_label": 0.789,
+  "other": 0.137,
+  "both": 0.068,
+  "neither": 0.006,
+  "n": 161
+ },
+ "error": {
+  "dataset_label": 0.279,
+  "other": 0.624,
+  "both": 0.089,
+  "neither": 0.009,
+  "n": 800
+ },
+ "error | annot_conf<=3": {
+  "dataset_label": 0.281,
+  "other": 0.624,
+  "both": 0.089,
+  "neither": 0.006,
+  "n": 495
+ },
+ "error | annot_conf>=4": {
+  "dataset_label": 0.275,
+  "other": 0.623,
+  "both": 0.089,
+  "neither": 0.013,
+  "n": 305
+ },
+ "error | heldout_p<0.8": {
+  "dataset_label": 0.231,
+  "other": 0.564,
+  "both": 0.154,
+  "neither": 0.051,
+  "n": 39
+ },
+ "error | heldout_p>=0.8": {
+  "dataset_label": 0.281,
+  "other": 0.627,
+  "both": 0.085,
+  "neither": 0.007,
+  "n": 761
+ },
+ "label_noise_estimate": 0.487,
+ "ambiguity_excess": 0.021,
+ "weights": {
+  "zero": 244,
+  "half": 326
+ }
+}

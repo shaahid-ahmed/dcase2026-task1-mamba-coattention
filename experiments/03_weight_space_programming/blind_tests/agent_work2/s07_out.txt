@@ -1,0 +1,28 @@
+gate out bias p119: [ 0.0031 -0.0489]
+gate rows: norms 0.4306657019754234 0.43314319461842027  cos(row0,row1)= 0.9738029281627761
+model_3 gate rows cos: 0.04028521278788944 norms [0.5714 0.6207]
+||r0-r1||= 0.09889255398025698  ||r0+r1||= 0.8581329795385629  (init-like norm per row ~ 0.5767731847673457 )
+gate hidden W p116: ||W[:, :128]||= 5.1060692727278685  ||W[:, 128:]||= 5.168517229310352
+per-unit norm A-half mean 0.44742315096779817 B-half mean 0.45223155657868463  corr 0.5536263194032883
+gate diff weights |d| top units: [ 88  69  84  45 108  50  24  51  27  11] [-0.062  0.026 -0.023  0.018  0.017 -0.016  0.015 -0.014 -0.013  0.012]
+cos(vec(WA), vec(WB)) = -0.012626162449922564
+linearized gate-diff readout: ||eA|| 0.08368891685297218 ||eB|| 0.08452885304371033 cos(eA,eB) 0.11201264948117834
+branch-out BN beta: corr(A,B)=+0.878
+branch-out BN gamma: corr(A,B)=-0.083
+branch-out BN rmean: corr(A,B)=-0.237
+branch-out BN rvar: corr(A,B)=+0.223
+model_1 final layer bias p157: [ 0.134   0.1457  0.1031  0.0011  0.0577  0.0898  0.149  -0.0091 -0.0401 -0.1504  0.0023  0.1492  0.0119 -0.1783 -0.0931  0.1495  0.1692  0.1393 -0.1037
+ -0.0034  0.1644  0.0972  0.1676]
+model_2 final layer bias p095: [-0.0302  0.0214  0.1442  0.0306 -0.1842  0.0059 -0.0869 -0.172   0.0896  0.0682 -0.0624 -0.1121 -0.0203 -0.0905  0.1237 -0.0943 -0.0895  0.1688 -0.1691
+  0.1459 -0.1993  0.2155 -0.1479]
+corr(m1 p157, m2 p095) = -0.12394339980990667
+model_1 classifier: row norms [0.85 0.81 0.91 0.77 1.06 1.09 1.03 0.84 0.95 0.9  0.86 0.79 0.97 0.95 0.74 0.93 0.91 0.64 0.7  0.84 0.78 0.68 0.88]
+   off-diag cos: mean +0.070 std 0.227 min -0.454 max +0.627; ||mean row||/mean||row|| = 0.337
+   column sums (mean over classes of each of 32 hidden weights): std=0.0267, mean=-0.0442
+model_2 classifier: row norms [0.8  0.65 0.7  0.75 0.88 1.01 0.94 0.8  0.8  0.88 0.81 0.71 0.76 0.83 0.74 0.85 0.85 0.56 0.6  1.02 0.8  0.62 0.85]
+   off-diag cos: mean +0.040 std 0.212 min -0.439 max +0.654; ||mean row||/mean||row|| = 0.295
+   column sums (mean over classes of each of 32 hidden weights): std=0.0283, mean=-0.0300
+model_3 classifier: row norms [0.55 0.59 0.62 0.65 0.51 0.54 0.52 0.56 0.55 0.62 0.58 0.51 0.54 0.57 0.54 0.52 0.66 0.59 0.57 0.61 0.55 0.5  0.56]
+   off-diag cos: mean -0.001 std 0.173 min -0.404 max +0.643; ||mean row||/mean||row|| = 0.208
+   column sums (mean over classes of each of 32 hidden weights): std=0.0207, mean=+0.0013
+corr of class-similarity matrices (row cosine) m1 vs m2: 0.7379520406693806  m1 vs m3: 0.008674164617665275  m2 vs m3: -0.032862892569282515

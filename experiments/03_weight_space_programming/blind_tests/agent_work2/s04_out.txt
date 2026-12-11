@@ -1,0 +1,78 @@
+
+######## model_2 branch base=0
+meanCorr=0.997 logvarCorr=0.882 |log var ratio|=0.828 act=relu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.996 logvarCorr=0.882 |log var ratio|=0.814 act=lrelu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.991 logvarCorr=0.879 |log var ratio|=0.854 act=gelu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.970 logvarCorr=0.857 |log var ratio|=0.577 act=relu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.968 logvarCorr=0.858 |log var ratio|=0.568 act=lrelu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.949 logvarCorr=0.885 |log var ratio|=0.938 act=silu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.910 logvarCorr=0.854 |log var ratio|=0.579 act=gelu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.879 logvarCorr=0.872 |log var ratio|=0.778 act=relu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.879 logvarCorr=0.872 |log var ratio|=0.766 act=lrelu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.872 logvarCorr=0.869 |log var ratio|=0.782 act=gelu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.845 logvarCorr=0.856 |log var ratio|=0.756 act=relu act_after_proj=True post_res_act=False head_act=False
+meanCorr=0.842 logvarCorr=0.856 |log var ratio|=0.745 act=lrelu act_after_proj=True post_res_act=False head_act=False
+worst few:
+meanCorr=-0.771 logvarCorr=0.855 |log var ratio|=0.823 act=tanh act_after_proj=True post_res_act=True head_act=False
+meanCorr=-0.771 logvarCorr=0.858 |log var ratio|=1.018 act=tanh act_after_proj=False post_res_act=True head_act=True
+meanCorr=-0.776 logvarCorr=0.861 |log var ratio|=0.664 act=tanh act_after_proj=False post_res_act=True head_act=False
+per-BN detail for best:
+   p006 meanCorr=+0.988 relMeanErr=0.561 logvarCorr=+0.745 var ratio(batch/stored)=0.110
+   p011 meanCorr=+0.999 relMeanErr=0.037 logvarCorr=+0.899 var ratio(batch/stored)=0.726
+   p020 meanCorr=+0.997 relMeanErr=0.362 logvarCorr=+0.871 var ratio(batch/stored)=0.314
+   p025 meanCorr=+0.999 relMeanErr=0.038 logvarCorr=+0.924 var ratio(batch/stored)=0.793
+   p034 meanCorr=+0.999 relMeanErr=0.264 logvarCorr=+0.895 var ratio(batch/stored)=0.445
+   p039 meanCorr=+0.999 relMeanErr=0.038 logvarCorr=+0.935 var ratio(batch/stored)=0.785
+   p053 meanCorr=+0.994 relMeanErr=0.251 logvarCorr=+0.902 var ratio(batch/stored)=0.436
+
+######## model_1 branch base=0
+meanCorr=0.997 logvarCorr=0.895 |log var ratio|=0.732 act=relu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.997 logvarCorr=0.895 |log var ratio|=0.720 act=lrelu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.989 logvarCorr=0.895 |log var ratio|=0.763 act=gelu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.970 logvarCorr=0.851 |log var ratio|=0.528 act=relu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.968 logvarCorr=0.851 |log var ratio|=0.521 act=lrelu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.939 logvarCorr=0.899 |log var ratio|=0.863 act=silu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.916 logvarCorr=0.883 |log var ratio|=0.695 act=relu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.916 logvarCorr=0.883 |log var ratio|=0.685 act=lrelu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.909 logvarCorr=0.882 |log var ratio|=0.688 act=gelu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.895 logvarCorr=0.847 |log var ratio|=0.527 act=gelu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.881 logvarCorr=0.848 |log var ratio|=0.714 act=relu act_after_proj=True post_res_act=False head_act=False
+meanCorr=0.878 logvarCorr=0.849 |log var ratio|=0.704 act=lrelu act_after_proj=True post_res_act=False head_act=False
+worst few:
+meanCorr=-0.751 logvarCorr=0.830 |log var ratio|=0.819 act=tanh act_after_proj=True post_res_act=True head_act=False
+meanCorr=-0.761 logvarCorr=0.830 |log var ratio|=0.995 act=tanh act_after_proj=False post_res_act=True head_act=True
+meanCorr=-0.768 logvarCorr=0.833 |log var ratio|=0.657 act=tanh act_after_proj=False post_res_act=True head_act=False
+per-BN detail for best:
+   p006 meanCorr=+0.987 relMeanErr=0.563 logvarCorr=+0.759 var ratio(batch/stored)=0.123
+   p011 meanCorr=+0.999 relMeanErr=0.045 logvarCorr=+0.900 var ratio(batch/stored)=0.814
+   p020 meanCorr=+0.998 relMeanErr=0.366 logvarCorr=+0.874 var ratio(batch/stored)=0.353
+   p025 meanCorr=+0.999 relMeanErr=0.053 logvarCorr=+0.918 var ratio(batch/stored)=0.847
+   p034 meanCorr=+0.999 relMeanErr=0.271 logvarCorr=+0.903 var ratio(batch/stored)=0.482
+   p039 meanCorr=+0.999 relMeanErr=0.069 logvarCorr=+0.986 var ratio(batch/stored)=0.833
+   p053 meanCorr=+0.997 relMeanErr=0.256 logvarCorr=+0.924 var ratio(batch/stored)=0.498
+
+######## model_1 branch base=58
+meanCorr=0.998 logvarCorr=0.880 |log var ratio|=0.708 act=relu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.998 logvarCorr=0.880 |log var ratio|=0.696 act=lrelu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.995 logvarCorr=0.879 |log var ratio|=0.738 act=gelu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.985 logvarCorr=0.878 |log var ratio|=0.838 act=silu act_after_proj=True post_res_act=True head_act=True
+meanCorr=0.974 logvarCorr=0.863 |log var ratio|=0.490 act=relu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.973 logvarCorr=0.863 |log var ratio|=0.482 act=lrelu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.946 logvarCorr=0.861 |log var ratio|=0.486 act=gelu act_after_proj=True post_res_act=False head_act=True
+meanCorr=0.935 logvarCorr=0.865 |log var ratio|=0.663 act=relu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.934 logvarCorr=0.865 |log var ratio|=0.653 act=lrelu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.930 logvarCorr=0.863 |log var ratio|=0.661 act=gelu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.916 logvarCorr=0.863 |log var ratio|=0.687 act=silu act_after_proj=True post_res_act=True head_act=False
+meanCorr=0.894 logvarCorr=0.859 |log var ratio|=0.674 act=relu act_after_proj=True post_res_act=False head_act=False
+worst few:
+meanCorr=-0.777 logvarCorr=0.831 |log var ratio|=1.238 act=tanh act_after_proj=True post_res_act=True head_act=True
+meanCorr=-0.798 logvarCorr=0.839 |log var ratio|=0.717 act=tanh act_after_proj=False post_res_act=True head_act=False
+meanCorr=-0.800 logvarCorr=0.831 |log var ratio|=0.876 act=tanh act_after_proj=True post_res_act=True head_act=False
+per-BN detail for best:
+   p064 meanCorr=+0.994 relMeanErr=0.537 logvarCorr=+0.786 var ratio(batch/stored)=0.126
+   p069 meanCorr=+0.999 relMeanErr=0.044 logvarCorr=+0.924 var ratio(batch/stored)=0.820
+   p078 meanCorr=+0.998 relMeanErr=0.362 logvarCorr=+0.897 var ratio(batch/stored)=0.344
+   p083 meanCorr=+0.999 relMeanErr=0.044 logvarCorr=+0.913 var ratio(batch/stored)=0.887
+   p092 meanCorr=+0.998 relMeanErr=0.282 logvarCorr=+0.908 var ratio(batch/stored)=0.499
+   p097 meanCorr=+0.999 relMeanErr=0.035 logvarCorr=+0.903 var ratio(batch/stored)=0.909
+   p111 meanCorr=+0.997 relMeanErr=0.237 logvarCorr=+0.827 var ratio(batch/stored)=0.494

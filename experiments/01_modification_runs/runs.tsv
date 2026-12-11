@@ -1,0 +1,33 @@
+tag	status	seconds	finished	log	extra
+baseline:build	done	1	2026-11-21 21:25	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/baseline.log	{}
+baseline:train	done	20002	2026-11-22 02:59	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/baseline.log	{}
+baseline	done	0	2026-11-22 02:59	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/baseline.log	{}
+nyu_baseline:build	done	2	2026-11-22 02:59	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_baseline.log	{}
+nyu_baseline:train	done	771	2026-11-22 03:12	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_baseline.log	{}
+nyu_baseline	done	0	2026-11-22 03:12	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_baseline.log	{}
+nyu_mixup03:build	done	1	2026-11-22 03:12	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_mixup03.log	{}
+nyu_mixup03:train	done	1057	2026-11-22 03:29	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_mixup03.log	{}
+nyu_mixup03	done	0	2026-11-22 03:29	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_mixup03.log	{}
+nyu_m02_hl07:build	done	1	2026-11-22 03:29	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_m02_hl07.log	{}
+nyu_m02_hl07:train	done	776	2026-11-22 03:42	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_m02_hl07.log	{}
+nyu_m02_hl07	done	0	2026-11-22 03:42	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_m02_hl07.log	{}
+nyu_bal_med:build	done	4	2026-11-22 03:42	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_bal_med.log	{}
+nyu_bal_med:train	done	851	2026-11-22 03:57	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_bal_med.log	{}
+nyu_bal_med	done	0	2026-11-22 03:57	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_bal_med.log	{}
+nyu_xswap:build	done	1	2026-11-22 03:57	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_xswap.log	{}
+nyu_xswap:train	done	530	2026-11-22 04:05	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_xswap.log	{}
+nyu_xswap	done	0	2026-11-22 04:06	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_xswap.log	{}
+nyu_ensemble	done	19	2026-11-22 04:06	/Users/shaah/Documents/Fall2026/Machine Lsitening/Project/bst-replication/results/logs/nyu_ensemble.log	{}
+s1_lclap_nollm_865021	done	1069	2026-12-07 17:07	/scratch/<netid>/bst-replication/results/logs/s1_lclap_nollm_865021.log	{}
+s1_lclap_c1b_nollm_865021	done	2100	2026-12-07 17:24	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c1b_nollm_865021.log	{}
+s1_lclap_nollm_hlr1e-4_865021	done	1158	2026-12-07 17:27	/scratch/<netid>/bst-replication/results/logs/s1_lclap_nollm_hlr1e-4_865021.log	{}
+s1_lclap_c1b_nollm_hlr1e-4_865021	done	1427	2026-12-07 17:30	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c1b_nollm_hlr1e-4_865021.log	{}
+s1_lclap_c1a_nollm_hlr1e-4_865021	done	1482	2026-12-07 17:31	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c1a_nollm_hlr1e-4_865021.log	{}
+s1_lclap_c1c_nollm_865021	done	3418	2026-12-07 17:46	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c1c_nollm_865021.log	{}
+s1_lclap_c1c_nollm_hlr1e-4_865021	done	3766	2026-12-07 18:10	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c1c_nollm_hlr1e-4_865021.log	{}
+s1_lclap_m1_nollm_865021	done	6018	2026-12-07 18:29	/scratch/<netid>/bst-replication/results/logs/s1_lclap_m1_nollm_865021.log	{}
+s1_lclap_m1_nollm_hlr1e-4_865021	done	5658	2026-12-07 18:41	/scratch/<netid>/bst-replication/results/logs/s1_lclap_m1_nollm_hlr1e-4_865021.log	{}
+s1_lclap_c2_nollm_865021	done	7690	2026-12-07 18:57	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c2_nollm_865021.log	{}
+s1_lclap_m2_nollm_865021	done	7734	2026-12-07 18:57	/scratch/<netid>/bst-replication/results/logs/s1_lclap_m2_nollm_865021.log	{}
+s1_lclap_m2_nollm_hlr1e-4_865021	done	6989	2026-12-07 19:03	/scratch/<netid>/bst-replication/results/logs/s1_lclap_m2_nollm_hlr1e-4_865021.log	{}
+s1_lclap_c2_nollm_hlr1e-4_865021	done	7590	2026-12-07 19:13	/scratch/<netid>/bst-replication/results/logs/s1_lclap_c2_nollm_hlr1e-4_865021.log	{}

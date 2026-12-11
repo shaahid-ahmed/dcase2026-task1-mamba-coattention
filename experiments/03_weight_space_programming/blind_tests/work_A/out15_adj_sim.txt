@@ -1,0 +1,10 @@
+adjacent-index similarity: observed mean 0.175, null mean -0.021 sd 0.065, p(one-sided)=0.0012
+adjacent pairs sims: [ 0.28  0.46 -0.38  0.18  0.47  0.35  0.47 -0.38  0.52  0.41 -0.31  0.24
+  0.52 -0.26  0.29  0.41 -0.34  0.54 -0.36  0.11  0.66 -0.03]
+ce          wd=0.0: mean logit [-1.74, -1.71, -1.97]; shared-row contrib [-1.75, -1.71, -1.97]; bias sum [0.08, 0.0, 0.03]; frac rows with neg sum [1.0, 1.0, 1.0]; mean cos(row,meanrow) [0.17, 0.14, 0.16]; |meanrow|/random-expect [0.81, 0.71, 0.79]
+ce          wd=0.05: mean logit [-1.61, -2.99, -1.93]; shared-row contrib [-1.62, -2.99, -1.93]; bias sum [0.13, 0.02, 0.0]; frac rows with neg sum [1.0, 1.0, 1.0]; mean cos(row,meanrow) [0.13, 0.2, 0.14]; |meanrow|/random-expect [0.63, 0.98, 0.7]
+bce_onehot  wd=0.0: mean logit [-5.52, -5.54, -5.45]; shared-row contrib [-5.44, -5.46, -5.37]; bias sum [-1.85, -1.93, -1.96]; frac rows with neg sum [1.0, 1.0, 1.0]; mean cos(row,meanrow) [0.32, 0.3, 0.33]; |meanrow|/random-expect [1.51, 1.46, 1.6]
+bce_onehot  wd=0.05: mean logit [-5.31, -5.29, -5.24]; shared-row contrib [-5.24, -5.21, -5.16]; bias sum [-1.72, -1.73, -1.76]; frac rows with neg sum [1.0, 1.0, 1.0]; mean cos(row,meanrow) [0.32, 0.3, 0.3]; |meanrow|/random-expect [1.56, 1.42, 1.43]
+bce_multi   wd=0.0: mean logit [-8.1, -8.49, -8.54]; shared-row contrib [-7.95, -8.34, -8.39]; bias sum [-3.48, -3.31, -3.47]; frac rows with neg sum [1.0, 1.0, 1.0]; mean cos(row,meanrow) [0.23, 0.27, 0.25]; |meanrow|/random-expect [1.1, 1.29, 1.22]
+bce_multi   wd=0.05: mean logit [-7.21, -7.35, -7.58]; shared-row contrib [-7.07, -7.22, -7.46]; bias sum [-3.16, -2.9, -2.71]; frac rows with neg sum [1.0, 1.0, 1.0]; mean cos(row,meanrow) [0.25, 0.26, 0.21]; |meanrow|/random-expect [1.2, 1.23, 1.02]
+REAL: m1 shared contrib see s12/s13; m1 |meanrow|/random-expect=1.62, m2=1.41; mean cos(row,meanrow) m1=0.33 m2=0.28

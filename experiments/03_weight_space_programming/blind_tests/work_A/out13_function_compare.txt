@@ -1,0 +1,14 @@
+m1 per-class mean logit: [-2.09 -1.58 -4.38 -0.78 -4.45 -4.52 -5.65 -2.49 -3.   -5.22 -3.5  -0.49 -7.16 -5.52 -1.18 -6.98 -3.29 -1.6  -2.71 -5.14 -3.52 -0.84 -7.46]
+m1 overall mean -3.63, frac>0 0.243, mean #p>0.5 5.58
+gate: corr(wA,wB) across samples=0.858; share wA/(wA+wB) mean 0.503 sd 0.021 min 0.451 max 0.579
+corr of per-class mean logit m1 vs m2: 0.891
+corr of per-class logit SD m1 vs m2: 0.625
+corr between logit-correlation matrices m1 vs m2: 0.841
+cos(mean grad wrt input) m1-branchA vs m2, diagonal: [0.44 0.57 0.6  0.59 0.45 0.48 0.3  0.5  0.58 0.48 0.55 0.51 0.5  0.48 0.6  0.38 0.42 0.63 0.53 0.46 0.56 0.59 0.52]
+  diag mean 0.510 vs offdiag mean -0.009 (sd 0.215); argmax match rate 0.96
+cos m1-branchB grads vs m2 grads diag mean 0.302 offdiag -0.010 (B lives in different input distribution)
+cos m1 branchA-grad vs branchB-grad same class: diag mean 0.293 offdiag -0.001
+logit change when A input shuffled: rms 4.91; when B shuffled: rms 4.87; logit sd 5.76
+per-class rms change A-shuffle: [4.58 4.19 4.98 4.47 6.07 6.93 5.24 4.52 5.65 5.37 4.92 4.97 5.12 5.43 3.4  5.49 4.9  3.47 3.98 5.1  3.53 3.78 5.12]
+per-class rms change B-shuffle: [4.11 5.   4.7  3.84 6.41 6.19 6.14 4.6  5.22 5.02 4.64 5.33 4.73 5.45 3.75 5.22 5.6  3.19 3.36 5.1  3.27 3.21 5.67]
+corr of class-class grad-cos matrices m1A vs m2: 0.658

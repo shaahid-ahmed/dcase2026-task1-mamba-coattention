@@ -1,0 +1,46 @@
+{
+ "C1_inputscale_s0.649": {
+  "val_delta": 0.399315459212779,
+  "test_delta": 0.045620437956206406,
+  "mcnemar": {
+   "gain_b": 17,
+   "loss_c": 16,
+   "p": 1.0
+  },
+  "ctrl_test_mean_delta": -0.6113138686131392,
+  "ctrl_test_sd": 0.2345795644558824,
+  "n_ctrl_ge_cand_test": 0,
+  "n_ctrl_ge_cand_val": 0
+ },
+ "C2_gateshift_wa0.444": {
+  "val_delta": 0.741585852823734,
+  "test_delta": 0.0,
+  "mcnemar": {
+   "gain_b": 20,
+   "loss_c": 20,
+   "p": 1.0
+  },
+  "ctrl_test_mean_delta": -0.10948905109489093,
+  "ctrl_test_sd": 0.30343593336342917,
+  "n_ctrl_ge_cand_test": 6,
+  "n_ctrl_ge_cand_val": 0
+ },
+ "C3_condgate_sd0.05": {
+  "val_delta": 0.912721049629206,
+  "test_delta": 0.045620437956206406,
+  "mcnemar": {
+   "gain_b": 18,
+   "loss_c": 17,
+   "p": 1.0
+  },
+  "ctrl_test_mean_delta": -0.27372262773722733,
+  "ctrl_test_sd": 0.1858717955060494,
+  "n_ctrl_ge_cand_test": 0,
+  "n_ctrl_ge_cand_val": 0
+ },
+ "C3_secondary_circuit_only": {
+  "ctrl_val_mean_delta": 0.7415858528237229,
+  "ctrl_test_mean_delta": -0.022810218978108754,
+  "ctrl_test_sd": 0.06843065693430961
+ }
+}

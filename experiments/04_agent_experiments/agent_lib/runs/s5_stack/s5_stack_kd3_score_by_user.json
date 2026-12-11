@@ -1,0 +1,81 @@
+{
+ "arm": "kd3",
+ "student_vs_base_mean": 0.6402604043332171,
+ "20261210_175045": {
+  "program": "agent_lib/runs/s5_bias/20261210_175045",
+  "theta": [
+   3.0,
+   1.0
+  ],
+  "val_mean_change": 0.1314336378101757,
+  "val_lofo_mean_change": 0.039088132746262716,
+  "test_change_vs_student": 0.21127427973277974,
+  "test_se": 0.12457288839938922,
+  "test_models_positive": 10,
+  "test_fold_mean_change": {
+   "0": -0.15147920776012333,
+   "1": -0.1559600291424251,
+   "2": 0.6127278112617915,
+   "3": 0.26716826780914954,
+   "4": 0.4839145564955061
+  },
+  "pass": false,
+  "student_plus_bias_vs_baseline": 0.8515346840659969,
+  "student_plus_bias_vs_baseline_se": 0.11900519188850231,
+  "student_plus_bias_vs_baseline_positive": 15,
+  "test_per_model_vs_student": {
+   "f0_865021": -0.801,
+   "f0_865022": -0.131,
+   "f0_865023": 0.478,
+   "f1_865021": -0.296,
+   "f1_865022": -0.214,
+   "f1_865023": 0.042,
+   "f2_865021": 0.786,
+   "f2_865022": 0.354,
+   "f2_865023": 0.698,
+   "f3_865021": -0.004,
+   "f3_865022": 0.692,
+   "f3_865023": 0.113,
+   "f4_865021": 1.025,
+   "f4_865022": 0.07,
+   "f4_865023": 0.357
+  }
+ },
+ "s5_reference_R": {
+  "program": "agent_lib/runs/s5_reference_R",
+  "theta": 0.0,
+  "val_mean_change": 0.0,
+  "val_lofo_mean_change": 0.0,
+  "test_change_vs_student": 0.0,
+  "test_se": 0.0,
+  "test_models_positive": 0,
+  "test_fold_mean_change": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0
+  },
+  "pass": false,
+  "student_plus_bias_vs_baseline": 0.6402604043332171,
+  "student_plus_bias_vs_baseline_se": 0.13883860317992,
+  "student_plus_bias_vs_baseline_positive": 14,
+  "test_per_model_vs_student": {
+   "f0_865021": 0.0,
+   "f0_865022": 0.0,
+   "f0_865023": 0.0,
+   "f1_865021": 0.0,
+   "f1_865022": 0.0,
+   "f1_865023": 0.0,
+   "f2_865021": 0.0,
+   "f2_865022": 0.0,
+   "f2_865023": 0.0,
+   "f3_865021": 0.0,
+   "f3_865022": 0.0,
+   "f3_865023": 0.0,
+   "f4_865021": 0.0,
+   "f4_865022": 0.0,
+   "f4_865023": 0.0
+  }
+ }
+}

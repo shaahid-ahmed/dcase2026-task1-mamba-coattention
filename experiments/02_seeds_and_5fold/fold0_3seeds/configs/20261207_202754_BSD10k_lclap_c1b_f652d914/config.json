@@ -1,0 +1,216 @@
+{
+  "dataset": "BSD10k",
+  "include_bsd35k_cs": false,
+  "only_bsd35k_cs": false,
+  "dataset_roots": {
+    "BSD10k": "/scratch/<netid>/bst-replication/external/cpjku/data/BSD10k",
+    "BSD35k-CS": "/scratch/<netid>/bst-replication/external/cpjku/data/BSD35k-CS",
+    "BSD2k": "/scratch/<netid>/bst-replication/external/cpjku/data/BSD2k"
+  },
+  "embedding_model": "lclap_c1b",
+  "init_checkpoint_path": null,
+  "checkpoint_dir": "/scratch/<netid>/bst-replication/external/cpjku/checkpoints",
+  "trust_checkpoint": true,
+  "num_labels": 23,
+  "labels": [
+    {
+      "label_id": 0,
+      "dataset_class_idx": 101,
+      "class_name": "m-sp"
+    },
+    {
+      "label_id": 1,
+      "dataset_class_idx": 102,
+      "class_name": "m-si"
+    },
+    {
+      "label_id": 2,
+      "dataset_class_idx": 103,
+      "class_name": "m-m"
+    },
+    {
+      "label_id": 3,
+      "dataset_class_idx": 201,
+      "class_name": "is-p"
+    },
+    {
+      "label_id": 4,
+      "dataset_class_idx": 202,
+      "class_name": "is-s"
+    },
+    {
+      "label_id": 5,
+      "dataset_class_idx": 203,
+      "class_name": "is-w"
+    },
+    {
+      "label_id": 6,
+      "dataset_class_idx": 204,
+      "class_name": "is-k"
+    },
+    {
+      "label_id": 7,
+      "dataset_class_idx": 205,
+      "class_name": "is-e"
+    },
+    {
+      "label_id": 8,
+      "dataset_class_idx": 301,
+      "class_name": "sp-s"
+    },
+    {
+      "label_id": 9,
+      "dataset_class_idx": 302,
+      "class_name": "sp-c"
+    },
+    {
+      "label_id": 10,
+      "dataset_class_idx": 303,
+      "class_name": "sp-p"
+    },
+    {
+      "label_id": 11,
+      "dataset_class_idx": 401,
+      "class_name": "fx-o"
+    },
+    {
+      "label_id": 12,
+      "dataset_class_idx": 402,
+      "class_name": "fx-v"
+    },
+    {
+      "label_id": 13,
+      "dataset_class_idx": 403,
+      "class_name": "fx-m"
+    },
+    {
+      "label_id": 14,
+      "dataset_class_idx": 404,
+      "class_name": "fx-h"
+    },
+    {
+      "label_id": 15,
+      "dataset_class_idx": 405,
+      "class_name": "fx-a"
+    },
+    {
+      "label_id": 16,
+      "dataset_class_idx": 406,
+      "class_name": "fx-n"
+    },
+    {
+      "label_id": 17,
+      "dataset_class_idx": 407,
+      "class_name": "fx-ex"
+    },
+    {
+      "label_id": 18,
+      "dataset_class_idx": 408,
+      "class_name": "fx-el"
+    },
+    {
+      "label_id": 19,
+      "dataset_class_idx": 501,
+      "class_name": "ss-n"
+    },
+    {
+      "label_id": 20,
+      "dataset_class_idx": 502,
+      "class_name": "ss-i"
+    },
+    {
+      "label_id": 21,
+      "dataset_class_idx": 503,
+      "class_name": "ss-u"
+    },
+    {
+      "label_id": 22,
+      "dataset_class_idx": 504,
+      "class_name": "ss-s"
+    }
+  ],
+  "split": {
+    "fold": 0,
+    "n_splits": 5,
+    "validation_size": 0.2,
+    "split_seed": 566182,
+    "test_dataset": "BSD10k",
+    "validation_dataset": "BSD10k",
+    "clean_train_size": 7011,
+    "noisy_train_size": 0,
+    "bsd35k_pseudo_label_confidence_filter": {
+      "enabled": false,
+      "retention_fraction": null,
+      "bsd35k_before": 0,
+      "bsd35k_after": 0,
+      "bsd35k_unique_retained": 0,
+      "bsd35k_missing_pseudo_labels": 0,
+      "retained_by_pseudo_label_id": {}
+    },
+    "bsd35k_random_filter": {
+      "enabled": false,
+      "retention_fraction": null,
+      "seed": 865022,
+      "bsd35k_before": 0,
+      "bsd35k_after": 0,
+      "bsd35k_unique_retained": 0
+    },
+    "train_size": 7011,
+    "val_size": 1753,
+    "test_size": 2192
+  },
+  "prediction_datasets": {
+    "hidden_test_dataset": "BSD2k",
+    "hidden_test_root": "/scratch/<netid>/bst-replication/external/cpjku/data/BSD2k",
+    "bsd10k_root": "/scratch/<netid>/bst-replication/external/cpjku/data/BSD10k",
+    "bsd35k_root": "/scratch/<netid>/bst-replication/external/cpjku/data/BSD35k-CS"
+  },
+  "training": {
+    "batch_size": 18,
+    "num_workers": 4,
+    "learning_rate": 4e-06,
+    "weight_decay": 0.01,
+    "head_dropout": 0.1,
+    "head_hidden_layers": 1,
+    "head_hidden_dim": 1024,
+    "label_smoothing": 0.0,
+    "pseudo_label_dir": null,
+    "pseudo_label_weight": 0.0,
+    "num_pseudo_labels": 0,
+    "bsd35k_pseudo_label_confidence_retention": null,
+    "bsd35k_random_retention": null,
+    "max_epochs": 30,
+    "early_stopping_patience": 10,
+    "warmup_epochs": 1.0,
+    "warmup_steps": 390,
+    "lr_decay_start_epoch": 1.0,
+    "lr_decay_start_step": 390,
+    "min_learning_rate": 0.0,
+    "train_batches_per_epoch": 390,
+    "update_steps_per_epoch": 390,
+    "total_update_steps": 11700,
+    "gradient_clip_val": 1.0,
+    "accumulate_grad_batches": 1,
+    "freeze_encoder": false,
+    "save_checkpoints": true,
+    "precision": "16-mixed",
+    "devices": "1",
+    "accelerator": "gpu",
+    "sample_rate": 48000,
+    "seed": 865022
+  },
+  "wandb": {
+    "project": "dcase2026-task1",
+    "entity": null,
+    "mode": "disabled",
+    "run_name": "20261207_202754_BSD10k_lclap_c1b_f652d914"
+  },
+  "embedding_checkpoint_cfg": {
+    "arch": "lclap_c1b",
+    "sample_rate": 48000,
+    "checkpoint_path": "/scratch/<netid>/bst-replication/external/cpjku/checkpoints/lclap.pt",
+    "arm": "c1b",
+    "no_llm": true,
+    "no_gpt": true
+  }
+}

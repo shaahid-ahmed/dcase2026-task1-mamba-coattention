@@ -1,0 +1,22 @@
+== Model 2 (single branch)
+ relu_after_branchBN=True head=seq: H1a: meanR2=+0.701 varRatio=0.23 logvar r=+0.91; H1b: meanR2=-0.422 varRatio=0.23 logvar r=+0.65; H2a: meanR2=+0.772 varRatio=0.26 logvar r=+0.90; H2b: meanR2=+0.004 varRatio=0.25 logvar r=+0.61
+ relu_after_branchBN=True head=res: H1a: meanR2=+0.786 varRatio=0.30 logvar r=+0.89; H1b: meanR2=-0.053 varRatio=0.30 logvar r=+0.72; H2a: meanR2=+0.833 varRatio=0.33 logvar r=+0.88; H2b: meanR2=+0.259 varRatio=0.34 logvar r=+0.62
+ relu_after_branchBN=False head=seq: H1a: meanR2=+0.999 varRatio=0.93 logvar r=+0.99; H1b: meanR2=+0.994 varRatio=0.92 logvar r=+0.99; H2a: meanR2=+0.999 varRatio=0.94 logvar r=+0.99; H2b: meanR2=+0.996 varRatio=0.92 logvar r=+0.97
+ relu_after_branchBN=False head=res: H1a: meanR2=+0.998 varRatio=0.91 logvar r=+0.98; H1b: meanR2=+0.994 varRatio=0.91 logvar r=+0.97; H2a: meanR2=+0.998 varRatio=0.92 logvar r=+0.97; H2b: meanR2=+0.994 varRatio=0.89 logvar r=+0.93
+== Model 1 (two branches + gate)
+ relu=True gate=sigmoid: H1a: mR2=+0.690 vR=0.17 r=+0.89; H1b: mR2=-0.259 vR=0.15 r=+0.77; H2a: mR2=+0.748 vR=0.18 r=+0.84; H2b: mR2=+0.138 vR=0.17 r=+0.62
+    gate weights mean [0.555 0.55 ] sd [0.048 0.065] logits mean [0.225 0.205]
+ relu=True gate=softmax: H1a: mR2=+0.645 vR=0.13 r=+0.90; H1b: mR2=-0.390 vR=0.12 r=+0.75; H2a: mR2=+0.720 vR=0.14 r=+0.85; H2b: mR2=+0.013 vR=0.13 r=+0.63
+    gate weights mean [0.505 0.495] sd [0.027 0.027] logits mean [0.225 0.205]
+ relu=True gate=sum: H1a: mR2=+0.894 vR=0.51 r=+0.89; H1b: mR2=+0.506 vR=0.51 r=+0.87; H2a: mR2=+0.879 vR=0.52 r=+0.87; H2b: mR2=+0.688 vR=0.55 r=+0.78
+ relu=True gate=onlyA: H1a: mR2=+0.818 vR=0.30 r=+0.88; H1b: mR2=+0.212 vR=0.29 r=+0.86; H2a: mR2=+0.850 vR=0.32 r=+0.86; H2b: mR2=+0.409 vR=0.30 r=+0.70
+ relu=True gate=onlyB: H1a: mR2=+0.792 vR=0.27 r=+0.88; H1b: mR2=+0.101 vR=0.25 r=+0.71; H2a: mR2=+0.826 vR=0.29 r=+0.85; H2b: mR2=+0.382 vR=0.26 r=+0.73
+ relu=True gate=mean: H1a: mR2=+0.644 vR=0.13 r=+0.89; H1b: mR2=-0.394 vR=0.12 r=+0.75; H2a: mR2=+0.718 vR=0.14 r=+0.85; H2b: mR2=+0.013 vR=0.13 r=+0.62
+ relu=False gate=sigmoid: H1a: mR2=+0.973 vR=0.67 r=+0.95; H1b: mR2=+0.845 vR=0.67 r=+0.92; H2a: mR2=+0.975 vR=0.68 r=+0.93; H2b: mR2=+0.884 vR=0.69 r=+0.82
+    gate weights mean [0.574 0.57 ] sd [0.078 0.1  ] logits mean [0.307 0.301]
+ relu=False gate=softmax: H1a: mR2=+0.929 vR=0.48 r=+0.97; H1b: mR2=+0.641 vR=0.48 r=+0.96; H2a: mR2=+0.943 vR=0.50 r=+0.96; H2b: mR2=+0.709 vR=0.48 r=+0.92
+    gate weights mean [0.501 0.499] sd [0.048 0.048] logits mean [0.307 0.301]
+ relu=False gate=sum: H1a: mR2=+0.793 vR=1.83 r=+0.96; H1b: mR2=+0.234 vR=1.98 r=+0.95; H2a: mR2=+0.877 vR=1.78 r=+0.96; H2b: mR2=+0.523 vR=1.93 r=+0.92
+ relu=False gate=onlyA: H1a: mR2=+0.984 vR=1.12 r=+0.92; H1b: mR2=+0.959 vR=1.18 r=+0.89; H2a: mR2=+0.993 vR=1.08 r=+0.90; H2b: mR2=+0.982 vR=1.10 r=+0.82
+ relu=False gate=onlyB: H1a: mR2=+0.989 vR=1.00 r=+0.94; H1b: mR2=+0.968 vR=0.99 r=+0.90; H2a: mR2=+0.995 vR=1.01 r=+0.93; H2b: mR2=+0.987 vR=1.03 r=+0.92
+ relu=False gate=mean: H1a: mR2=+0.927 vR=0.46 r=+0.96; H1b: mR2=+0.630 vR=0.47 r=+0.95; H2a: mR2=+0.941 vR=0.49 r=+0.96; H2b: mR2=+0.705 vR=0.47 r=+0.91

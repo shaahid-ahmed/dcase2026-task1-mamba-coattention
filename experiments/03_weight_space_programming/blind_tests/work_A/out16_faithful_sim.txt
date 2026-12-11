@@ -1,0 +1,11 @@
+lr=0.0003 ce   : bmean=+0.00/-0.00/+0.00  bsd=+0.02/+0.03/+0.02  meanrow_ratio=+0.94/+1.07/+1.19  cosrow=+0.20/+0.23/+0.27  meanlogit=+0.87/-0.57/-1.75  wstd_ratio=+1.25/+1.23/+1.22 (20s)
+lr=0.0003 bce1 : bmean=-0.03/-0.03/-0.02  bsd=+0.01/+0.01/+0.01  meanrow_ratio=+1.80/+1.85/+1.98  cosrow=+0.38/+0.39/+0.43  meanlogit=-4.94/-4.91/-4.99  wstd_ratio=+1.22/+1.18/+1.16 (38s)
+lr=0.0003 bceML: bmean=-0.03/-0.02/-0.01  bsd=+0.01/+0.02/+0.02  meanrow_ratio=+1.44/+1.40/+1.32  cosrow=+0.31/+0.29/+0.29  meanlogit=-3.09/-2.96/-3.15  wstd_ratio=+1.33/+1.34/+1.28 (66s)
+lr=0.001 ce   : bmean=+0.01/+0.01/+0.01  bsd=+0.03/+0.03/+0.03  meanrow_ratio=+0.91/+1.11/+1.24  cosrow=+0.18/+0.23/+0.27  meanlogit=+0.78/-0.64/-1.90  wstd_ratio=+1.26/+1.20/+1.23 (88s)
+lr=0.001 bce1 : bmean=-0.05/-0.04/-0.03  bsd=+0.01/+0.02/+0.01  meanrow_ratio=+1.77/+1.80/+1.90  cosrow=+0.38/+0.38/+0.41  meanlogit=-5.56/-5.50/-5.46  wstd_ratio=+1.25/+1.19/+1.18 (107s)
+lr=0.001 bceML: bmean=-0.05/-0.03/-0.02  bsd=+0.02/+0.03/+0.03  meanrow_ratio=+1.25/+1.14/+1.18  cosrow=+0.26/+0.23/+0.25  meanlogit=-3.54/-3.42/-3.58  wstd_ratio=+1.35/+1.32/+1.29 (125s)
+lr=0.003 ce   : bmean=+0.02/+0.04/+0.02  bsd=+0.10/+0.14/+0.07  meanrow_ratio=+1.22/+1.60/+2.19  cosrow=+0.26/+0.34/+0.46  meanlogit=+0.37/-0.65/-1.27  wstd_ratio=+1.35/+1.35/+1.34 (144s)
+lr=0.003 bce1 : bmean=-0.11/-0.10/-0.10  bsd=+0.04/+0.05/+0.06  meanrow_ratio=+2.27/+2.29/+2.46  cosrow=+0.48/+0.49/+0.52  meanlogit=-5.60/-5.49/-5.56  wstd_ratio=+1.27/+1.17/+1.19 (163s)
+lr=0.003 bceML: bmean=-0.10/-0.04/-0.10  bsd=+0.06/+0.13/+0.08  meanrow_ratio=+1.15/+1.05/+1.18  cosrow=+0.24/+0.21/+0.25  meanlogit=-3.61/-3.61/-3.49  wstd_ratio=+1.30/+1.27/+1.28 (181s)
+REAL m1: bmean=+0.05 bsd=0.11 meanrow_ratio=1.62 cosrow=0.33 meanlogit(synth)=-3.6 wstd_ratio=1.47
+REAL m2: bmean=-0.02 bsd=0.12 meanrow_ratio=1.41 cosrow=0.28 meanlogit(synth)=-2.1 wstd_ratio=1.35

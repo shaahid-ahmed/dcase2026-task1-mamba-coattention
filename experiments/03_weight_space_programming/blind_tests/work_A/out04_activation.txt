@@ -1,0 +1,17 @@
+m1A blk1 BN1024->act->fc2->BN512 | relu:R2=+0.995,r=+0.999 gelu:R2=+0.844,r=+0.999 silu:R2=+0.556,r=+0.999 leaky0.1:R2=+0.990,r=+0.999 elu:R2=+0.222,r=+0.994 tanh:R2=-0.985,r=-0.943 identity:R2=-1.220,r=-0.945
+m1A blk2 | relu:R2=+0.996,r=+0.999 gelu:R2=+0.891,r=+0.999 silu:R2=+0.718,r=+0.998 leaky0.1:R2=+0.994,r=+0.999 elu:R2=+0.571,r=+0.995 tanh:R2=-0.087,r=-0.735 identity:R2=-0.128,r=-0.734
+m1A blk3 | relu:R2=+0.982,r=+0.999 gelu:R2=+0.908,r=+0.997 silu:R2=+0.738,r=+0.996 leaky0.1:R2=+0.997,r=+0.999 elu:R2=+0.622,r=+0.991 tanh:R2=-0.023,r=+0.142 identity:R2=-0.018,r=+0.150
+m1B blk1 BN1024->act->fc2->BN512 | relu:R2=+0.995,r=+0.999 gelu:R2=+0.820,r=+0.999 silu:R2=+0.500,r=+0.998 leaky0.1:R2=+0.987,r=+0.999 elu:R2=+0.158,r=+0.987 tanh:R2=-1.170,r=-0.851 identity:R2=-1.366,r=-0.852
+m1B blk2 | relu:R2=+0.998,r=+0.999 gelu:R2=+0.880,r=+0.999 silu:R2=+0.705,r=+0.998 leaky0.1:R2=+0.991,r=+0.999 elu:R2=+0.555,r=+0.994 tanh:R2=-0.092,r=-0.758 identity:R2=-0.141,r=-0.757
+m1B blk3 | relu:R2=+0.997,r=+0.999 gelu:R2=+0.863,r=+0.999 silu:R2=+0.679,r=+0.999 leaky0.1:R2=+0.994,r=+0.999 elu:R2=+0.556,r=+0.996 tanh:R2=-0.069,r=-0.183 identity:R2=-0.075,r=-0.174
+m2 blk1 BN1024->act->fc2->BN512 | relu:R2=+0.997,r=+0.999 gelu:R2=+0.863,r=+0.999 silu:R2=+0.602,r=+0.999 leaky0.1:R2=+0.989,r=+1.000 elu:R2=+0.308,r=+0.996 tanh:R2=-0.828,r=-0.936 identity:R2=-1.013,r=-0.938
+m2 blk2 | relu:R2=+0.998,r=+0.999 gelu:R2=+0.899,r=+0.999 silu:R2=+0.736,r=+0.999 leaky0.1:R2=+0.990,r=+0.999 elu:R2=+0.588,r=+0.998 tanh:R2=-0.074,r=-0.859 identity:R2=-0.119,r=-0.863
+m2 blk3 | relu:R2=+0.998,r=+0.999 gelu:R2=+0.894,r=+0.999 silu:R2=+0.720,r=+0.998 leaky0.1:R2=+0.993,r=+0.999 elu:R2=+0.577,r=+0.996 tanh:R2=-0.118,r=-0.478 identity:R2=-0.138,r=-0.486
+m1H hblk1 BN128->act->fc2->BN64 | relu:R2=+0.996,r=+0.999 gelu:R2=+0.848,r=+0.998 silu:R2=+0.568,r=+0.997 leaky0.1:R2=+0.986,r=+0.999 elu:R2=+0.331,r=+0.989 tanh:R2=-0.925,r=-0.021 identity:R2=-0.918,r=-0.024
+m1H hblk2 | relu:R2=+0.999,r=+1.000 gelu:R2=+0.872,r=+0.999 silu:R2=+0.641,r=+0.999 leaky0.1:R2=+0.987,r=+1.000 elu:R2=+0.442,r=+0.994 tanh:R2=-0.592,r=+0.043 identity:R2=-0.593,r=+0.048
+m2H hblk1 BN128->act->fc2->BN64 | relu:R2=+0.997,r=+1.000 gelu:R2=+0.866,r=+0.999 silu:R2=+0.605,r=+0.999 leaky0.1:R2=+0.991,r=+1.000 elu:R2=+0.384,r=+0.994 tanh:R2=-0.805,r=+0.098 identity:R2=-0.793,r=+0.100
+m2H hblk2 | relu:R2=+0.999,r=+0.999 gelu:R2=+0.894,r=+0.999 silu:R2=+0.704,r=+0.998 leaky0.1:R2=+0.989,r=+0.999 elu:R2=+0.544,r=+0.993 tanh:R2=-0.309,r=+0.210 identity:R2=-0.302,r=+0.202
+== input projection p000 after BN_in, compare with recovered E[blk1 input]
+m1A mu(preact) mean=-0.522 sd=0.233; indep-sigma mean=1.132; E[h] recovered mean=0.565; pred(ReLU,indep) mean=0.246 r=0.728; implied sigma mean=1.988 (nan 0); corr(implied,indep)=0.657
+m1B mu(preact) mean=-0.331 sd=0.177; indep-sigma mean=1.093; E[h] recovered mean=0.633; pred(ReLU,indep) mean=0.296 r=0.696; implied sigma mean=1.965 (nan 0); corr(implied,indep)=0.682
+m2 mu(preact) mean=-0.448 sd=0.211; indep-sigma mean=1.085; E[h] recovered mean=0.572; pred(ReLU,indep) mean=0.252 r=0.718; implied sigma mean=1.935 (nan 0); corr(implied,indep)=0.639

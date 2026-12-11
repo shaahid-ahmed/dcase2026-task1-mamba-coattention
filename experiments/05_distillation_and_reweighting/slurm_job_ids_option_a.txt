@@ -1,0 +1,43 @@
+# 2026-12-10 Option A: cross-fitted teacher, lclap, seed 865021, head-lr 1e-4, folds 0-4 x holdout parts 0-4 (training.py --holdout-part)
+2026-12-10  lclap  26232733  head_lr=1e-4 seed=865021 fold=0 holdout=0/5
+2026-12-10  lclap  26232755  head_lr=1e-4 seed=865021 fold=0 holdout=1/5
+2026-12-10  lclap  26232756  head_lr=1e-4 seed=865021 fold=0 holdout=2/5
+2026-12-10  lclap  26232758  head_lr=1e-4 seed=865021 fold=0 holdout=3/5
+2026-12-10  lclap  26232759  head_lr=1e-4 seed=865021 fold=0 holdout=4/5
+2026-12-10  lclap  26232760  head_lr=1e-4 seed=865021 fold=1 holdout=0/5
+2026-12-10  lclap  26232761  head_lr=1e-4 seed=865021 fold=1 holdout=1/5
+2026-12-10  lclap  26232763  head_lr=1e-4 seed=865021 fold=1 holdout=2/5
+2026-12-10  lclap  26232769  head_lr=1e-4 seed=865021 fold=1 holdout=3/5
+2026-12-10  lclap  26232771  head_lr=1e-4 seed=865021 fold=1 holdout=4/5
+2026-12-10  lclap  26232773  head_lr=1e-4 seed=865021 fold=2 holdout=0/5
+2026-12-10  lclap  26232775  head_lr=1e-4 seed=865021 fold=2 holdout=1/5
+2026-12-10  lclap  26232777  head_lr=1e-4 seed=865021 fold=2 holdout=2/5
+2026-12-10  lclap  26232778  head_lr=1e-4 seed=865021 fold=2 holdout=3/5
+2026-12-10  lclap  26232779  head_lr=1e-4 seed=865021 fold=2 holdout=4/5
+2026-12-10  lclap  26232780  head_lr=1e-4 seed=865021 fold=3 holdout=0/5
+2026-12-10  lclap  26232781  head_lr=1e-4 seed=865021 fold=3 holdout=1/5
+2026-12-10  lclap  26232782  head_lr=1e-4 seed=865021 fold=3 holdout=2/5
+2026-12-10  lclap  26232783  head_lr=1e-4 seed=865021 fold=3 holdout=3/5
+2026-12-10  lclap  26232784  head_lr=1e-4 seed=865021 fold=3 holdout=4/5
+2026-12-10  lclap  26232785  head_lr=1e-4 seed=865021 fold=4 holdout=0/5
+2026-12-10  lclap  26232786  head_lr=1e-4 seed=865021 fold=4 holdout=1/5
+2026-12-10  lclap  26232787  head_lr=1e-4 seed=865021 fold=4 holdout=2/5
+2026-12-10  lclap  26232789  head_lr=1e-4 seed=865021 fold=4 holdout=3/5
+2026-12-10  lclap  26232791  head_lr=1e-4 seed=865021 fold=4 holdout=4/5
+# 2026-12-10 distillation students: cross-fitted teacher, lclap, kd weight 0.5, head-lr 1e-4
+2026-12-10  lclap-kd  26235040  head_lr=1e-4 seed=865021 fold=0 kd=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf w=0.5
+2026-12-10  lclap-kd  26235042  head_lr=1e-4 seed=865022 fold=0 kd=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf w=0.5
+2026-12-10  lclap-kd  26235043  head_lr=1e-4 seed=865023 fold=0 kd=/scratch/<netid>/bst-replication/exp789/teachers/f0_cf w=0.5
+2026-12-10  lclap-kd  26235249  head_lr=1e-4 seed=865021 fold=1 kd=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf w=0.5
+2026-12-10  lclap-kd  26235251  head_lr=1e-4 seed=865022 fold=1 kd=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf w=0.5
+2026-12-10  lclap-kd  26235252  head_lr=1e-4 seed=865023 fold=1 kd=/scratch/<netid>/bst-replication/exp789/teachers/f1_cf w=0.5
+2026-12-10  lclap-kd  26235466  head_lr=1e-4 seed=865021 fold=2 kd=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf w=0.5
+2026-12-10  lclap-kd  26235467  head_lr=1e-4 seed=865022 fold=2 kd=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf w=0.5
+2026-12-10  lclap-kd  26235469  head_lr=1e-4 seed=865023 fold=2 kd=/scratch/<netid>/bst-replication/exp789/teachers/f2_cf w=0.5
+# 2026-12-10 distillation students: cross-fitted teacher, lclap, kd weight 0.5, head-lr 1e-4
+2026-12-10  lclap-kd  26235745  head_lr=1e-4 seed=865021 fold=3 kd=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf w=0.5
+2026-12-10  lclap-kd  26235746  head_lr=1e-4 seed=865022 fold=3 kd=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf w=0.5
+2026-12-10  lclap-kd  26235747  head_lr=1e-4 seed=865023 fold=3 kd=/scratch/<netid>/bst-replication/exp789/teachers/f3_cf w=0.5
+2026-12-10  lclap-kd  26236036  head_lr=1e-4 seed=865021 fold=4 kd=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf w=0.5
+2026-12-10  lclap-kd  26236037  head_lr=1e-4 seed=865022 fold=4 kd=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf w=0.5
+2026-12-10  lclap-kd  26236038  head_lr=1e-4 seed=865023 fold=4 kd=/scratch/<netid>/bst-replication/exp789/teachers/f4_cf w=0.5

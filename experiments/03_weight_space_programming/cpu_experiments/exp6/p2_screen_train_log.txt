@@ -1,0 +1,37 @@
+base train acc 0.9639 nll 0.1175
+
+(a) rank reduction: layer | frac -> train acc, nll, frac preds changed
+audio_emb_extractor.input_projection.0             0.50:0.9635/0.119/0.001  0.25:0.9625/0.122/0.003  0.10:0.9561/0.139/0.011
+audio_emb_extractor.residual_blocks.0.linear1      0.50:0.9636/0.118/0.001  0.25:0.9629/0.120/0.002  0.10:0.9612/0.123/0.004
+audio_emb_extractor.residual_blocks.0.linear2      0.50:0.9639/0.118/0.000  0.25:0.9638/0.118/0.000  0.10:0.9631/0.119/0.001
+audio_emb_extractor.residual_blocks.1.linear1      0.50:0.9636/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9636/0.118/0.001
+audio_emb_extractor.residual_blocks.1.linear2      0.50:0.9639/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9639/0.118/0.000
+audio_emb_extractor.residual_blocks.2.linear1      0.50:0.9638/0.118/0.000  0.25:0.9638/0.118/0.000  0.10:0.9636/0.118/0.000
+audio_emb_extractor.residual_blocks.2.linear2      0.50:0.9639/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9639/0.118/0.000
+audio_emb_extractor.output_projection.0            0.50:0.9641/0.118/0.000  0.25:0.9639/0.118/0.001  0.10:0.9641/0.118/0.001
+audio_emb_extractor.output_projection.3            0.50:0.9639/0.118/0.000  0.25:0.9636/0.118/0.001  0.10:0.9632/0.118/0.002
+text_emb_extractor.input_projection.0              0.50:0.9633/0.118/0.001  0.25:0.9628/0.119/0.002  0.10:0.9603/0.126/0.006
+text_emb_extractor.residual_blocks.0.linear1       0.50:0.9638/0.118/0.000  0.25:0.9633/0.119/0.001  0.10:0.9628/0.120/0.002
+text_emb_extractor.residual_blocks.0.linear2       0.50:0.9639/0.118/0.000  0.25:0.9636/0.118/0.000  0.10:0.9638/0.118/0.001
+text_emb_extractor.residual_blocks.1.linear1       0.50:0.9639/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9638/0.118/0.001
+text_emb_extractor.residual_blocks.1.linear2       0.50:0.9639/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9638/0.118/0.000
+text_emb_extractor.residual_blocks.2.linear1       0.50:0.9638/0.118/0.000  0.25:0.9638/0.118/0.000  0.10:0.9639/0.118/0.000
+text_emb_extractor.residual_blocks.2.linear2       0.50:0.9638/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9639/0.118/0.000
+text_emb_extractor.output_projection.0             0.50:0.9642/0.118/0.000  0.25:0.9639/0.118/0.000  0.10:0.9641/0.118/0.002
+text_emb_extractor.output_projection.3             0.50:0.9639/0.118/0.000  0.25:0.9638/0.117/0.001  0.10:0.9642/0.117/0.002
+latent_projector.0                                 0.50:0.9633/0.117/0.001  0.25:0.9635/0.117/0.001  0.10:0.9633/0.118/0.002
+latent_projector.3                                 0.50:0.9636/0.118/0.001  0.25:0.9638/0.118/0.002  0.10:0.9635/0.118/0.005
+latent_projector.6                                 0.50:0.9635/0.117/0.002  0.25:0.9629/0.119/0.006  0.10:0.8743/0.530/0.109
+residual_classifier.0.linear1                      0.50:0.9641/0.117/0.002  0.25:0.9639/0.116/0.004  0.10:0.9643/0.116/0.008
+residual_classifier.0.linear2                      0.50:0.9638/0.117/0.001  0.25:0.9636/0.118/0.003  0.10:0.9622/0.121/0.007
+residual_classifier.1.linear1                      0.50:0.9638/0.117/0.001  0.25:0.9635/0.116/0.004  0.10:0.9615/0.118/0.005
+residual_classifier.1.linear2                      0.50:0.9638/0.117/0.001  0.25:0.9642/0.118/0.002  0.10:0.9626/0.120/0.007
+class_predictor.0                                  0.50:0.9643/0.118/0.010  0.25:0.9241/0.256/0.063  0.10:0.2978/2.018/0.698
+class_predictor.3                                  0.50:0.9494/0.156/0.037  0.25:0.5767/1.414/0.415  0.10:0.0804/4.015/0.920
+
+(b) readouts on TRAIN 32-d features (in-sample)
+LDA shrink=0.0: train acc 0.9599 agree-with-orig 0.9743 | cos(Wl,W3) per class median -0.005
+LDA shrink=0.1: train acc 0.9588 agree-with-orig 0.9725 | cos(Wl,W3) per class median 0.374
+LDA shrink=0.5: train acc 0.9568 agree-with-orig 0.9678 | cos(Wl,W3) per class median 0.486
+LDA shrink=0.9: train acc 0.9544 agree-with-orig 0.9635 | cos(Wl,W3) per class median 0.469
+NCM cosine: train acc 0.9545

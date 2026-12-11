@@ -1,0 +1,34 @@
+{
+ "fold": 1,
+ "n_train_clips": 7012,
+ "seeds": [
+  865021,
+  865022,
+  865023
+ ],
+ "runs": {
+  "part0_seed865021": "20261210_150859_BSD10k_lclap_65ee3ff1",
+  "part0_seed865022": "20261210_183225_BSD10k_lclap_3b1229a3",
+  "part0_seed865023": "20261210_183337_BSD10k_lclap_b22cb944",
+  "part1_seed865021": "20261210_150901_BSD10k_lclap_19213340",
+  "part1_seed865022": "20261210_183326_BSD10k_lclap_16159314",
+  "part1_seed865023": "20261210_183428_BSD10k_lclap_c2022d5b",
+  "part2_seed865021": "20261210_151013_BSD10k_lclap_c4c7c5ae",
+  "part2_seed865022": "20261210_183426_BSD10k_lclap_3baa9568",
+  "part2_seed865023": "20261210_183418_BSD10k_lclap_a21959f3",
+  "part3_seed865021": "20261210_151009_BSD10k_lclap_d1bc7965",
+  "part3_seed865022": "20261210_183416_BSD10k_lclap_bf304fdd",
+  "part3_seed865023": "20261210_184213_BSD10k_lclap_f2c2babc",
+  "part4_seed865021": "20261210_151011_BSD10k_lclap_3fee4ded",
+  "part4_seed865022": "20261210_184803_BSD10k_lclap_66da35d3",
+  "part4_seed865023": "20261210_184801_BSD10k_lclap_f4a2251b"
+ },
+ "oof_train_acc_3seed": 81.41756988020536,
+ "oof_train_acc_per_seed": {
+  "865021": 81.00399315459212,
+  "865022": 80.5904164289789,
+  "865023": 80.70450656018254
+ },
+ "oof_mean_prob_on_label": 0.7697087820571428,
+ "oof_mean_max_prob": 0.8740808999868813
+}

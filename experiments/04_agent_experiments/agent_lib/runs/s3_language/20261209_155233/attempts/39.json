@@ -1,0 +1,98 @@
+{
+  "class_texts": [
+    [
+      "solo percussion music",
+      "drum loop, solo drums, percussion groove, hand drumming, rhythmic pattern"
+    ],
+    [
+      "solo instrument music",
+      "solo melody, instrumental phrase, solo guitar riff, piano piece, unaccompanied performance"
+    ],
+    [
+      "multiple instrument music",
+      "band recording, full arrangement, song excerpt, ensemble, instrumental backing track"
+    ],
+    [
+      "percussion instrument sample",
+      "one shot, drum sample, snare hit, cymbal crash, bell strike, percussion sample pack"
+    ],
+    [
+      "string instrument sample",
+      "single note, bowed violin sample, plucked guitar string, string instrument multisample"
+    ],
+    [
+      "wind instrument sample",
+      "single note, brass, flute, saxophone, woodwind instrument sample"
+    ],
+    [
+      "piano or keyboard instrument sample",
+      "piano key, isolated piano note, harpsichord, sampled keyboard, note velocity"
+    ],
+    [
+      "synth or electronic instrument sample",
+      "synth note, analog synthesizer patch, electronic bass tone, oscillator, multisample"
+    ],
+    [
+      "solo speech",
+      "monologue, spoken sentence, narrator, one speaker, voice recording"
+    ],
+    [
+      "conversation or crowd speech",
+      "conversation, crowd chatter, people talking, dialogue, speech babble"
+    ],
+    [
+      "processed or synthetic speech",
+      "radio voice, telephone speech, vocoder, robot voice, text to speech"
+    ],
+    [
+      "object or house appliance sound",
+      "foley, household object, cupboard door, keys jangling, appliance, cutlery",
+      "a handle turning, a drawer shutting, a spoon on a plate, paper tearing, a kettle clicking"
+    ],
+    [
+      "vehicle sound",
+      "vehicle pass-by, car engine rev, airplane flyover, train passing, motorcycle start"
+    ],
+    [
+      "mechanism, engine or machine sound",
+      "machinery, industrial motor, drill, gears turning, chainsaw, machine running"
+    ],
+    [
+      "human sounds and actions",
+      "body foley, footsteps, cough, breath, hands clapping, person walking"
+    ],
+    [
+      "animal sound",
+      "Sound effect. A particular animal making a call, moving, growling or buzzing."
+    ],
+    [
+      "natural elements and explosions",
+      "Sound effect. A distinct splash, gust, crack, explosion or other single event in nature."
+    ],
+    [
+      "experimental sound effect",
+      "sound experiment, reversed recording, time stretched, granular processing, strange texture"
+    ],
+    [
+      "electronic or designed sound effect",
+      "game sound effect, interface beep, sci-fi laser, cartoon boing, notification"
+    ],
+    [
+      "nature soundscape",
+      "Soundscape. Ambient field recording in a forest, on a beach or in another natural habitat."
+    ],
+    [
+      "indoor soundscape",
+      "interior ambience, room tone, office background, inside a hall, reverberant room"
+    ],
+    [
+      "urban soundscape",
+      "city ambience, street atmosphere, busy road background, outdoor traffic bed"
+    ],
+    [
+      "synthetic or artificial soundscape",
+      "artificial ambience, fantasy atmosphere, space drone, imaginary landscape, synthetic environment"
+    ]
+  ],
+  "use_meta": true
+}

@@ -1,0 +1,5 @@
+sigmoid: total=0.0039 head=0.0006 branches=0.0033  mean per-dim corr(a_i,b_i)=+0.260  gate mean [0.581 0.577] sd [0.069 0.093]  (29s)
+softmax: total=0.0044 head=0.0009 branches=0.0036  mean per-dim corr(a_i,b_i)=+0.558  gate mean [0.502 0.498] sd [0.057 0.057]  (29s)
+mean: total=0.0044 head=0.0009 branches=0.0036  mean per-dim corr(a_i,b_i)=+0.586    (29s)
+sum: total=0.0045 head=0.0008 branches=0.0037  mean per-dim corr(a_i,b_i)=-0.355    (29s)
+DONE

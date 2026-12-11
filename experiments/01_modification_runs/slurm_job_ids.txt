@@ -1,0 +1,15 @@
+# Append one line per `sbatch` submission: date  arm  job_id  (notes)
+# e.g. 2026-12-01  lclap_m1  1234567
+2026-12-07  lclap_m1  25939777
+2026-12-07  lclap_m2  25939778
+2026-12-07  lclap_c2  25939779
+2026-12-07  lclap_c1b  25939780
+2026-12-07  lclap_c1c  25939781
+2026-12-07  lclap  25939782
+2026-12-07  lclap_m1  25941512  head_lr=1e-4
+2026-12-07  lclap_m2  25941513  head_lr=1e-4
+2026-12-07  lclap_c2  25941514  head_lr=1e-4
+2026-12-07  lclap_c1a  25941515  head_lr=1e-4
+2026-12-07  lclap_c1b  25941516  head_lr=1e-4
+2026-12-07  lclap_c1c  25941517  head_lr=1e-4
+2026-12-07  lclap  25941518  head_lr=1e-4
