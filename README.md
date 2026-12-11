@@ -25,18 +25,18 @@ Arm names in runs: `lclap` (baseline), `lclap_m1`, `lclap_m2`, `lclap_c1a`, `lcl
 
 All numbers are test hF1 x 100. Recipe: pretrained CLAP at 4e-6, new layers at 1e-4 (`--head-lr 1e-4`), 30 epochs, no GPT prior, seeds 865021/22/23. Comparisons are paired by fold and seed. Full tables and caveats are in `experiments/`.
 
-**Modifications (fold 0, 3 seeds)** — `experiments/01_modification_runs/`, `experiments/02_seeds_and_5fold/`
+**Modifications (fold 0, 3 seeds)**: `experiments/01_modification_runs/`, `experiments/02_seeds_and_5fold/`
 
 | Arm | Mean | Change vs baseline |
 |---|---|---|
-| baseline | 79.92 | — |
+| baseline | 79.92 | n/a |
 | c1a attention pooling | 80.28 | +0.37 on fold 0, but -0.39 over 5 folds (6 of 15 runs positive); does not replicate |
 | m2 co-attention | 79.67 | -0.25 (not distinguishable from c2, the deep MLP control) |
 | m1 Mamba | 78.73 | -1.18, worse on 3 of 3 seeds; no extra gain on clips longer than 10 s |
 
 Neither modification beat the baseline. A learning-rate change (new layers at 1e-4 instead of 4e-6) mattered more than either.
 
-**What did help (5 folds x 3 seeds = 15 paired runs per arm)** — `experiments/05_distillation_and_reweighting/`
+**What did help (5 folds x 3 seeds = 15 paired runs per arm)**: `experiments/05_distillation_and_reweighting/`
 
 | Method | Change vs baseline (79.42) | Pass rule |
 |---|---|---|
@@ -45,7 +45,7 @@ Neither modification beat the baseline. A learning-rate change (new layers at 1e
 | Re-weighting training clips by a blinded label audit | +0.27 (se 0.16), 3 of 5 folds | fail |
 | Label-free output-bias edit (agent / reference program) | +0.22 / +0.17 | pass, barely |
 | Same bias edit stacked on the distilled students | +0.21 | fail |
-| 3-model logit ensemble (reference) | 79.99 | — |
+| 3-model logit ensemble (reference) | 79.99 | n/a |
 
 A single distilled model (80.04) matches the 3-model ensemble (79.99) at one model's inference cost. The cross-fitted teacher is the point: an ordinary teacher is 99.4% right on its own training clips, so its soft labels carry nothing.
 
